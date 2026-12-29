@@ -470,10 +470,10 @@ async function loadLang(version, lang) {
 function loadContributors() {
   fetch('./contributors.json')
   .then(res => res.json())
-  .then(contributors => {
+  .then(data => {
     const list = document.getElementById('contributors-list');
     const frag = document.createDocumentFragment();
-    contributors.forEach(c => {
+    data.contributors.forEach(c => {
       const li = document.createElement('li');
       li.textContent = c.contribution ? `${c.name} — ${c.contribution}` : c.name;
       frag.appendChild(li);
