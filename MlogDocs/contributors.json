@@ -1,0 +1,16 @@
+{
+    "contributors": [
+        {
+            "name": "apszoldat",
+            "contribution": "for information regarding locale print"
+        },
+        {
+            "name": "Varxalaxiacis",
+            "contribution": "for information regarding transpilers"
+        },
+        {
+            "name": "A4-Tacks",
+            "contribution": "for automatic transpiler data fetching scripts"
+        }
+    ]
+}

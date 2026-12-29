@@ -1,6 +1,4 @@
 ## Translation Contribution
-(v8 are currently in progress, its better to not translate this yet as the english structure might change)
-
 1. Create a new YAML file in the `Languages/v7/` or `Languages/v8/` directory named after the language code (e.g., `fr.yaml` for French)
 2. Copy the structure from the English translation file (`en.yaml`)
 3. Update `index.yaml` to include an entry with:

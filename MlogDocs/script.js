@@ -465,6 +465,24 @@ async function loadLang(version, lang) {
   }
 }
 
+// ###########################################################################################################
+// Load contributors from contributors.json and render them into the Contributors section
+function loadContributors() {
+  fetch('./contributors.json')
+  .then(res => res.json())
+  .then(contributors => {
+    const list = document.getElementById('contributors-list');
+    const frag = document.createDocumentFragment();
+    contributors.forEach(c => {
+      const li = document.createElement('li');
+      li.textContent = c.contribution ? `${c.name} — ${c.contribution}` : c.name;
+      frag.appendChild(li);
+    });
+    list.replaceChildren(frag);
+  })
+  .catch(err => console.error('Failed to load contributors:', err));
+}
+
 function parseTranspilerDataJSON() {
   fetch('./transpiler-datas.json')
   .then(res => res.json())
@@ -562,6 +580,7 @@ window.addEventListener('load', function() {
 
 document.addEventListener('DOMContentLoaded', function() {
     parseTranspilerDataJSON();
+    loadContributors();
 
     function highlightCurrentSection() {
       const centerX = window.innerWidth / 1.5;
