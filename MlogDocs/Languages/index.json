@@ -1,10 +1,18 @@
 {
-    "v7":
-    [   
-        {"language": "English", "lang_code": "en"}
-    ],
-    "v8":
-    [
-        {"language": "English (WIP)", "lang_code": "en"}
-    ]
+  "v7": [
+    {
+      "language": "English",
+      "lang_code": "en"
+    },
+    {
+      "language": "简体中文",
+      "lang_code": "zh_CN"
+    }
+  ],
+  "v8": [
+    {
+      "language": "English (WIP)",
+      "lang_code": "en"
+    }
+  ]
 }
