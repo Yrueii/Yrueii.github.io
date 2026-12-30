@@ -171,6 +171,9 @@ table_of_contents:
     mods:
       title: 模组
       class: indent1
+    other-helper-mods:
+      title: 其他辅助模组
+      class: indent2
     subframe:
       title: 反线程 / 亚帧执行
       class: indent1
@@ -247,7 +250,7 @@ table_of_contents:
       title: 模组物品与绘制图像 (Draw Image)
       class: indent1
     ai-chatbot-doenst-understand-mlog:
-      title: AI 聊天机器人不理解 Mlog
+      title: 聊天机器人并不能保证可靠地写出 Mlog
       class: indent1
     getting-unit-cap:
       title: 获取单位上限
@@ -1010,7 +1013,7 @@ instructions:
       mod:
         title: '%'
         content: |
-          {link:modulo:https://en.wikipedia.org/wiki/Modulo}，类似于除法，但返回的是余数
+          {link:modulo:https://zh.wikipedia.org/wiki/%E6%A8%A1%E9%99%A4}，类似于除法，但返回的是余数
         modulo: 取模运算
       pow:
         title: ^
@@ -1031,7 +1034,7 @@ instructions:
       land:
         title: And
         content: |
-          {link:andgate:https://en.wikipedia.org/wiki/AND_gate}
+          {link:andgate:https://zh.wikipedia.org/wiki/%E4%B8%8E%E9%97%A8}
           {br}输入和输出均为布尔值。
         andgate: 逻辑与门
       lessThan:
@@ -1057,48 +1060,48 @@ instructions:
       log:
         title: log
         content: |
-          {link:logarithm:https://en.wikipedia.org/wiki/Logarithm}，根据给定的底数和真数返回指数。
+          {link:logarithm:https://zh.wikipedia.org/wiki/%E5%AF%B9%E6%95%B0}，根据给定的底数和真数返回指数。
         logarithm: 对数
       log10:
         title: log 10
         content: 以 10 为底的对数。
       abs:
         title: abs
-        content: '{link:Absolute:https://en.wikipedia.org/wiki/Absolute_value}'
+        content: '{link:Absolute:https://zh.wikipedia.org/wiki/%E7%BB%9D%E5%AF%B9%E5%80%BC}'
         Absolute: 绝对值
       floor:
         title: floor
-        content: '{link:Floor:https://en.wikipedia.org/wiki/Floor_and_ceiling_functions}，将指定数字向下取整。'
+        content: '{link:Floor:https://zh.wikipedia.org/wiki/%E5%8F%96%E6%95%B4%E5%87%BD%E6%95%B0}，将指定数字向下取整。'
         Floor: 向下取整函数
       ceil:
         title: ceil
-        content: '{link:Ceiling:https://en.wikipedia.org/wiki/Floor_and_ceiling_functions}，将指定数字向上取整。'
+        content: '{link:Ceiling:https://zh.wikipedia.org/wiki/%E5%8F%96%E6%95%B4%E5%87%BD%E6%95%B0}，将指定数字向上取整。'
         Ceiling: 向上取整函数
       shl:
         title: '<<'
-        content: '{link:Bitwise:https://en.wikipedia.org/wiki/Bitwise_operation}{link:logical_shift:https://en.wikipedia.org/wiki/Logical_shift}（左移）'
+        content: '{link:Bitwise:https://zh.wikipedia.org/wiki/%E4%BD%8D%E6%93%8D%E4%BD%9C}{link:logical_shift:https://zh.wikipedia.org/wiki/%E4%BD%8D%E6%93%8D%E4%BD%9C#%E9%80%BB%E8%BE%91%E7%A7%BB%E4%BD%8D}（左移）'
         Bitwise: 按位
         logical_shift: 逻辑移位
       shr:
         title: '>>'
-        content: '{link:Bitwise:https://en.wikipedia.org/wiki/Bitwise_operation}{link:logical_shift:https://en.wikipedia.org/wiki/Logical_shift}（右移）'
+        content: '{link:Bitwise:https://zh.wikipedia.org/wiki/%E4%BD%8D%E6%93%8D%E4%BD%9C}{link:logical_shift:https://zh.wikipedia.org/wiki/%E4%BD%8D%E6%93%8D%E4%BD%9C#%E9%80%BB%E8%BE%91%E7%A7%BB%E4%BD%8D}（右移）'
         Bitwise: 按位
         logical_shift: 逻辑移位
       or:
         title: or
-        content: '{link:Bitwise:https://en.wikipedia.org/wiki/Bitwise_operation}或'
+        content: '{link:Bitwise:https://zh.wikipedia.org/wiki/%E4%BD%8D%E6%93%8D%E4%BD%9C}或'
         Bitwise: 按位
       band:
         title: b-and
-        content: '{link:Bitwise:https://en.wikipedia.org/wiki/Bitwise_operation}与'
+        content: '{link:Bitwise:https://zh.wikipedia.org/wiki/%E4%BD%8D%E6%93%8D%E4%BD%9C}与'
         Bitwise: 按位
       xor:
         title: XOR
-        content: '{link:Bitwise:https://en.wikipedia.org/wiki/Bitwise_operation}异或'
+        content: '{link:Bitwise:https://zh.wikipedia.org/wiki/%E4%BD%8D%E6%93%8D%E4%BD%9C}异或'
         Bitwise: 按位
       flip:
         title: flip
-        content: '{link:Bitwise:https://en.wikipedia.org/wiki/Bitwise_operation}翻转'
+        content: '{link:Bitwise:https://zh.wikipedia.org/wiki/%E4%BD%8D%E6%93%8D%E4%BD%9C}翻转'
         Bitwise: 按位
       max:
         title: max
@@ -1163,27 +1166,27 @@ instructions:
         content: 生成一个 0 到指定值范围内的随机浮点数
       sin:
         title: sin
-        content: '{link:Sin:https://en.wikipedia.org/wiki/Sine_and_cosine}，单位为度'
+        content: '{link:Sin:https://zh.wikipedia.org/wiki/%E6%AD%A3%E5%BC%A6%E5%92%8C%E4%BD%99%E5%BC%A6}，单位为度'
         Sin: 正弦
       cos:
         title: cos
-        content: '{link:Cos:https://en.wikipedia.org/wiki/Sine_and_cosine}，单位为度'
+        content: '{link:Cos:https://zh.wikipedia.org/wiki/%E6%AD%A3%E5%BC%A6%E5%92%8C%E4%BD%99%E5%BC%A6}，单位为度'
         Cos: 余弦
       tan:
         title: tan
-        content: '{link:Tan:https://en.wikipedia.org/wiki/Sine_and_cosine}，单位为度'
+        content: '{link:Tan:https://zh.wikipedia.org/wiki/%E6%AD%A3%E5%BC%A6%E5%92%8C%E4%BD%99%E5%BC%A6}，单位为度'
         Tan: 正切
       asin:
         title: asin
-        content: '{link:Asin:https://en.wikipedia.org/wiki/Inverse_trigonometric_functions}，单位为度'
+        content: '{link:Asin:https://zh.wikipedia.org/wiki/%E5%8F%8D%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0}，单位为度'
         Asin: 反正弦
       acos:
         title: acos
-        content: '{link:Acos:https://en.wikipedia.org/wiki/Inverse_trigonometric_functions}，单位为度'
+        content: '{link:Acos:https://zh.wikipedia.org/wiki/%E5%8F%8D%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0}，单位为度'
         Acos: 反余弦
       atan:
         title: atan
-        content: '{link:Atan:https://en.wikipedia.org/wiki/Inverse_trigonometric_functions}，单位为度'
+        content: '{link:Atan:https://zh.wikipedia.org/wiki/%E5%8F%8D%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0}，单位为度'
         Atan: 反正切
   select:
     title: '{delete:3:0}'
@@ -1750,6 +1753,22 @@ advanced:
           加速/减速游戏。
           {br}与逻辑调试器配合使用时，你可以慢动作观察每条指令的执行过程，有助于更好地理解代码的工作原理或进行调试。
           {br}可在游戏内的模组浏览器中找到。
+    other_mods:
+      title: 其他辅助模组
+      list:
+        logicsugar:
+          title: LogicSugar
+          poin1: 一款新兴的强大逻辑辅助模组，可在游戏内的模组浏览器中找到。
+          poin2: 单独列出，因为其添加了与原版不同的诸多指令，但依然和原版完全兼容，例如：
+          poin2_sub1: 高级控制流（函数、Switch、For 等）
+          poin2_sub2: 高级数据结构（vector、map 等，基于处理器绑定的内存元（Cell），并提供类 C++ STL 的内置函数（如 {code:sort_code}））
+          poin2_sub3: Expr 函数支持书写类似 {code:expr_code} 的函数。
+          poin2_sub4: 以上函数均通过其内置编译器自动编译为 Mlog，而安装 LogicSugar 的玩家可自动重建 Lowered Code 到 Sugar Code。
+          poin3: 提供了游戏内的代码视图，类似之前提到的文本编辑器，同样具备高亮、查找替换等功能，并内置一套新手教程。
+          poin4: 仓库：{link:link:https://github.com/DeterMination-Wind/LogicSugar}
+          sort_code: sort
+          expr_code: h=q.front()+@unit.@health
+          link: https://github.com/DeterMination-Wind/LogicSugar
   subframe:
     title: 反线程 / 亚帧同步 (Antithreading / Subframe)
     content: |
@@ -2166,7 +2185,7 @@ bleeding_edge:
   title6: 打印字符 (Print char)
   content6: |
     与 print 一样打印一个字符并将其放入文本缓冲区，但接收整数（UTF-16 编码）而非字符串作为输入。
-  httpswikipediaorgwikiascii: https://wikipedia.org/wiki/ASCII
+  httpswikipediaorgwikiascii: https://zh.wikipedia.org/wiki/ASCII
   title7: 控制单位：拆除 (Unit Control deconstruct)
   content7: |
     {code:ucontrol_deconstruct_0_0_0_0_0:unit}
@@ -2495,7 +2514,7 @@ bleeding_edge:
   title25: op emod
   content27: |
     {link:operation:#operation}的新增运算。
-    {br}{link:euclidian_modulo:https://en.wikipedia.org/wiki/Euclidean_division}
+    {br}{link:euclidian_modulo:https://zh.wikipedia.org/wiki/%E5%B8%A6%E4%BD%99%E9%99%A4%E6%B3%95}
     {br}示例：{code:op_emod_result_3_5:op}
     {br}含义：计算 -3 mod 5，返回非负结果。
     {br}结果：result = 2
@@ -2722,9 +2741,13 @@ extras:
     title: 模组物品与绘制图像 (draw image)
     content: 游戏不会为模组物品生成逻辑图标，这意味着你无法使用 draw image 指令将其绘制出来。
   ai_chatbot_doenst_understand_mlog:
-    title: AI 聊天机器人并不理解 Mlog
+    title: 聊天机器人并不能保证可靠地写出 Mlog
     content: |
-      像 ChatGPT / Copilot / Aria 这类 AI 聊天机器人无法编写也不理解 Mlog；据我所知，目前还没有哪个 AI 能够可靠地辅助你编写 Mlog。
+      聊天机器人，此处特指只有搜索网页功能的 Web/App 端 AI。其对 Mlog 的编码能力主要来源于不可靠的世界知识和搜索出来的部分网页。虽然较好的模型可以输出可运行的简单 Mlog，但是复杂的 Mlog 任务目前只有 Agent 可以完成。
+      {br}若考虑使用 Agent 写 Mlog，最好给它 Mindustry 的源码。据此 AI 会自己搭建测试环境。使用已封装的脚手架通常能提升效率，例如 {link:mlogcli:https://github.com/DeterMination-Wind/MlogCli}、{link:mlogdevkit:https://github.com/DeterMination-Wind/MindustryDevKit} 或 {link:mlogskill:https://github.com/nosbhghggg/Mindustry-logic-skill}。
+    mlogcli: MlogCli
+    mlogdevkit: Mlog开发工具集
+    mlogskill: Mlog Skill
   getting_unit_cap:
     title: 获取单位上限
     content: |
@@ -2779,7 +2802,7 @@ extras:
       vectors:
         title: 向量
         content: |
-          {br}{link:Vector:https://en.wikipedia.org/wiki/Euclidean_vector}由两个属性定义：方向（Direction）和模长（大小，Magnitude）
+          {br}{link:Vector:https://zh.wikipedia.org/wiki/%E5%90%91%E9%87%8F}由两个属性定义：方向（Direction）和模长（大小，Magnitude）
           {br}方向表示向量所指的位置
           {br}模长表示向量的长度
           {br}例如：一个方向为 (1, 0) 的向量，由于其 X 分量为 1、Y 分量为 0，

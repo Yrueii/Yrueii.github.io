@@ -212,6 +212,9 @@ table_of_contents:
         mods:
             title: Mods
             class: indent1
+        other-helper-mods:
+            title: Other Helper Mods
+            class: indent2
         subframe:
             title: Antithreading / Subframe
             class: indent1
@@ -312,7 +315,7 @@ table_of_contents:
             title: Modded items and Draw Image
             class: indent1
         ai-chatbot-doenst-understand-mlog:
-            title: AI Chatbot doesn't understand Mlog
+            title: AI chatbots cannot reliably write Mlog
             class: indent1
         getting-unit-cap:
             title: Getting unit cap
@@ -2139,6 +2142,22 @@ advanced:
                     speed up / slow down the game.
                     {br}when used with a logic debugger you can see each instruction execution in slow motion, might give a better understanding how a code works, or debugging.
                     {br}can be found in the game's mods browser
+        other_mods:
+            title: Other Helper Mods
+            list:
+                logicsugar:
+                    title: LogicSugar
+                    poin1: An emerging, powerful logic helper mod that can be found in the game's mod browser.
+                    poin2: "Listed separately because it adds many instructions beyond vanilla while remaining fully compatible with vanilla Mindustry, such as:"
+                    poin2_sub1: Advanced control flow (functions, Switch, For, etc.)
+                    poin2_sub2: Advanced data structures (vector, map, etc., backed by memory cells linked to the processor, with C++ STL-like built-in functions such as {code:sort_code})
+                    poin2_sub3: Expr functions that support writing expressions like {code:expr_code}.
+                    poin2_sub4: All of these are automatically compiled into standard Mlog by its built-in compiler, and players with LogicSugar installed can automatically reconstruct the lowered code back into Sugar Code.
+                    poin3: Provides an in-game code view similar to the text editors mentioned earlier, with syntax highlighting, find & replace, and a built-in beginner tutorial.
+                    poin4: "Repo : {link:link:https://github.com/DeterMination-Wind/LogicSugar}"
+                    sort_code: sort
+                    expr_code: h=q.front()+@unit.@health
+                    link: https://github.com/DeterMination-Wind/LogicSugar
     subframe:
         title: Antithreading / Subframe
         content: |
@@ -2863,9 +2882,13 @@ extras:
         title: "Modded items and draw image"
         content: "the game doesn’t generate logic icons for modded items, this means you cannot draw it using draw image"
     ai_chatbot_doenst_understand_mlog:
-        title: "AI chatbot doesn’t understand Mlog"
+        title: "AI chatbots cannot reliably write Mlog"
         content: |
-            AI chatbot like ChatGPT / Copilot / Aria, can’t do and doesn’t understand Mlog, to my knowledge there is no AI currently that can assist you with Mlog
+            "Chatbots" here specifically refers to web or app-based AI assistants that only have web search capabilities. Their Mlog coding ability mainly relies on unreliable world knowledge and fragments from web search results. While stronger models can produce working simple Mlog, complex Mlog tasks can currently only be completed by coding agents.
+            {br}If you plan to use an AI agent to write Mlog, it is best to provide it with the Mindustry source code so it can set up its own test environment. Using pre-packaged tooling and scaffolds usually improves efficiency, such as {link:mlogcli:https://github.com/DeterMination-Wind/MlogCli}, {link:mlogdevkit:https://github.com/DeterMination-Wind/MindustryDevKit}, or {link:mlogskill:https://github.com/nosbhghggg/Mindustry-logic-skill}.
+        mlogcli: MlogCli
+        mlogdevkit: MindustryDevKit
+        mlogskill: Mlog Skill
     getting_unit_cap:
         title: "Getting unit cap"
         content: |
