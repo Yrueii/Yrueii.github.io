@@ -11,6 +11,10 @@
         {
             "name": "A4-Tacks",
             "contribution": "for automatic transpiler data fetching scripts"
+        },
+        {
+            "name": "DeterMination-Wind",
+            "contribution": "for Simplified Chinese (zh_CN) translation"
         }
     ]
 }

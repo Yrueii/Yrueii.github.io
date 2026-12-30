@@ -1,0 +1,3352 @@
+title: Mlog {hl:documentation:accent}
+documentation: 文档
+by: '{hl:_by:accent}'
+_by: 作者：Yruei
+table_of_contents:
+  title: 目录
+  list:
+    foreword:
+      title: 前言
+      class: sub-title
+    introduction:
+      title: 简介
+      class: sub-title
+    glossary:
+      title: 术语表
+      class: sub-title
+    integers:
+      title: 整数
+      class: indent1
+    float:
+      title: 浮点数
+      class: indent1
+    boolean:
+      title: 布尔值
+      class: indent1
+    strings:
+      title: 字符串
+      class: indent1
+    building-reference:
+      title: 方块或单位引用
+      class: indent1
+    contentname:
+      title: 内容名称
+      class: indent1
+    basic-concept:
+      title: 基础概念
+      class: sub-title
+    processors:
+      title: 处理器
+      class: indent1
+    processors-ui:
+      title: 处理器界面
+      class: indent1
+    how-processor-run-its-code:
+      title: 处理器如何运行代码
+      class: indent1
+    links:
+      title: 连接
+      class: indent1
+    variables:
+      title: 变量
+      class: indent1
+    built-in-variables:
+      title: 内置变量
+      class: indent1
+    constants:
+      title: 常量
+      class: indent1
+    buffers:
+      title: 缓冲区
+      class: indent1
+    blocks:
+      title: 方块
+      class: sub-title
+    message:
+      title: 信息板
+      class: indent1
+    switch:
+      title: 开关
+      class: indent1
+    display:
+      title: 逻辑显示屏
+      class: indent1
+    cell:
+      title: 内存元 / 内存库
+      class: indent1
+    instructions:
+      title: 指令
+      class: sub-title
+    read:
+      title: 读取 (Read)
+      class: indent1
+    write:
+      title: 写入 (Write)
+      class: indent1
+    draw:
+      title: 绘图 (Draw)
+      class: indent1
+    draw-flush:
+      title: 打印绘图 (Draw Flush)
+      class: indent1
+    print:
+      title: 打印 (Print)
+      class: indent1
+    print-flush:
+      title: 打印文本 (Print Flush)
+      class: indent1
+    get-link:
+      title: 获取连接 (Get link)
+      class: indent1
+    control:
+      title: 控制建筑 (Control)
+      class: indent1
+    radar:
+      title: 建筑雷达 (Radar)
+      class: indent1
+    sensor:
+      title: 获取数据 (Sensor)
+      class: indent1
+    set:
+      title: 赋值 (Set)
+      class: indent1
+    operation:
+      title: 运算 (Operation)
+      class: indent1
+    select:
+      title: 条件选择 (Select)
+      class: indent1
+    lookup:
+      title: 查询 (Lookup)
+      class: indent1
+    pack-color:
+      title: 打包颜色 (Pack Color)
+      class: indent1
+    unpack-color:
+      title: 解包颜色 (Unpack Color)
+      class: indent1
+    wait:
+      title: 等待 (Wait)
+      class: indent1
+    stop:
+      title: 停止 (Stop)
+      class: indent1
+    end:
+      title: 结尾 (End)
+      class: indent1
+    jump:
+      title: 跳转 (Jump)
+      class: indent1
+    controlling-units:
+      title: 控制单位
+      class: sub-title
+    unit-bind:
+      title: 绑定单位 (Unit Bind)
+      class: indent1
+    unit-control:
+      title: 控制单位 (Unit Control)
+      class: indent1
+    unit-radar:
+      title: 单位雷达 (Unit Radar)
+      class: indent1
+    unit-locate:
+      title: 单位搜寻 (Unit Locate)
+      class: indent1
+    simple-logic-examples:
+      title: 简单逻辑示例
+      class: sub-title
+    universal-switch:
+      title: 通用开关
+      class: indent1
+    shuttle-logic:
+      title: 单位搬运逻辑 (Shuttle Logic)
+      class: indent1
+    thorium-reactor-fail-safe:
+      title: 钍反应堆防爆保护
+      class: indent1
+    counter-array:
+      title: '@counter 数组'
+      class: indent1
+    lookup-array:
+      title: 查询数组 (Lookup Array)
+      class: indent1
+    advanced:
+      title: 进阶
+      class: sub-title
+    writing-in-text-editor:
+      title: 在文本编辑器中编写
+      class: indent1
+    transpiler:
+      title: 转译器
+      class: indent1
+    mods:
+      title: 模组
+      class: indent1
+    subframe:
+      title: 反线程 / 亚帧执行
+      class: indent1
+    world-logic:
+      title: 世界逻辑（编写中）
+      class: sub-title
+    how-to-get-world-processor:
+      title: 如何获取世界处理器
+      class: indent1
+    query:
+      title: 范围查询 (Query)
+      class: indent1
+    get-block:
+      title: 获取地块 (Get Block)
+      class: indent1
+    set-block:
+      title: 设置地块 (Set Block)
+      class: indent1
+    spawn-unit:
+      title: 生成单位 (Spawn Unit)
+      class: indent1
+    apply-status:
+      title: 施加状态 (Apply Status)
+      class: indent1
+    weather-sense:
+      title: 检查天气 (Weather Sense)
+      class: indent1
+    weather-set:
+      title: 设置天气 (Weather Set)
+      class: indent1
+    spawn-wave:
+      title: 生成波次 (Spawn Wave)（编写中）
+      class: indent1
+    set-rule:
+      title: 设置规则 (Set Rule)（编写中）
+      class: indent1
+    flush-message:
+      title: 显示消息 (Flush Message)
+      class: indent1
+    cutscene:
+      title: 镜头控制 (Cutscene)
+      class: indent1
+    effect:
+      title: 粒子效果 (Effect)
+      class: indent1
+    explosion:
+      title: 爆炸效果 (Explosion)
+      class: indent1
+    set-rate:
+      title: 设置速率 (Set Rate)
+      class: indent1
+    fetch:
+      title: 获取对象 (Fetch)
+      class: indent1
+    sync:
+      title: 网络同步 (Sync)（编写中）
+      class: indent1
+    get-flag:
+      title: 获取 flag (Get Flag)
+      class: indent1
+    set-flag:
+      title: 设置 flag (Set Flag)
+      class: indent1
+    set-prop:
+      title: 设置属性 (Set Prop)
+      class: indent1
+    play-sound:
+      title: 播放音效 (Play Sound)
+      class: indent1
+    make-marker:
+      title: 创建地图标记 (Marker)
+      class: indent1
+    set-marker:
+      title: 设置地图标记 (Marker)
+      class: indent1
+    locale-print:
+      title: 本地化输出 (Locale Print)
+      class: indent1
+    bleeding-edge:
+      title: BE 版 / 前沿版（编写中）
+      class: sub-title
+    extras:
+      title: 补充内容
+      class: sub-title
+    mindustry-coordinate-system:
+      title: Mindustry 坐标系
+      class: indent1
+    configure-turns-to-config:
+      title: configure 会变成 config
+      class: indent1
+    you-cannot-spawn-scathe-missile:
+      title: '{delete}'
+      class: indent1
+    modded-items-and-draw-image:
+      title: 模组物品与绘制图像 (Draw Image)
+      class: indent1
+    ai-chatbot-doenst-understand-mlog:
+      title: AI 聊天机器人不理解 Mlog
+      class: indent1
+    getting-unit-cap:
+      title: 获取单位上限
+      class: indent1
+    v6-unit-control-with-logic:
+      title: v6 逻辑单位控制
+      class: indent1
+    damage-calculation:
+      title: 伤害计算
+      class: indent1
+    math:
+      title: 数学
+      class: indent1
+    self-linking-processor:
+      title: 自连接处理器
+      class: indent1
+    self-promotion:
+      title: 自我推广
+      class: sub-title
+    appendix:
+      title: 附录
+      class: sub-title
+    mloginvention:
+      title: Mlog 创意作品集
+      class: indent1
+    built-in-variables-full:
+      title: 内置变量
+      class: indent1
+    global:
+      title: 全局
+      class: indent2
+    environment:
+      title: 环境
+      class: indent2
+    sensors:
+      title: 可读取属性
+      class: indent2
+    blocks-and-items:
+      title: 方块与物品
+      class: indent2
+    units:
+      title: 单位
+      class: indent2
+    building-groups:
+      title: 建筑分组 (Building Groups)
+      class: indent1
+    text-form-instruction:
+      title: 文本格式指令
+      class: indent1
+    normal-processor:
+      title: 普通处理器
+      class: indent2
+    world-processor:
+      title: 世界处理器
+      class: indent2
+    lookup-ids:
+      title: 查询 ID 列表
+      class: indent1
+    dblockbehaviour:
+      title: 禁用方块的行为
+      class: indent1
+    Contributors:
+      title: 贡献者
+      class: sub-title
+foreword:
+  title: 前言
+  content1: |
+    这份文档主要由我个人编写，因此可能存在不准确或遗漏之处。
+    由于英语并非我的母语，若有任何拼写或语法错误，敬请见谅。
+    如果你有任何修正、补充或建议，欢迎随时联系我进行讨论。
+    你可以通过以下方式私信我：
+    {br} Discord (Yruei)
+    {br} Reddit（{link:redditlink:https://www.reddit.com/user/Far_Kale588/}）
+    {br} 或者在 {link:linkhere:https://github.com/Yrueii/Yrueii.github.io/issues} 提交 Issue
+    {br}
+    {br} 如果你对 mlog 有任何疑问（无论是技术求助还是一般性问题），都可以前往
+    {br} {link:discordlink:https://discord.gg/mindustry} 的 #logic 频道提问（我也经常在那里）
+    {br} 那里会有很多人愿意帮助你。
+    {br}
+    {br} 本文档中仍有部分内容尚未补全，它们均以 {code:toadd:yel} 标出；
+    {br} 如果你想参与贡献并完善这些内容，可以按下 {code:ctrl:key} + {code:f:key} 搜索，在移动设备上则可使用 {code:findinpage:yel}。
+  redditlink: u/Far_Kale558
+  discordlink: Mindustry 官方 Discord
+  toadd: TO ADD#
+  ctrl: CTRL
+  linkhere: 此处
+  f: f
+  findinpage: 在页面中查找
+introduction:
+  title: 简介
+  title2: 什么是 Mindustry 逻辑？
+  content1: |
+    Mindustry 逻辑（mlog）是在 v6 中加入的脚本语言，旨在为游戏引入更高级的自动化与策略功能。
+    它深受汇编语言的启发，因此属于底层语言，理解起来相对困难（“底层”是指更接近机器语言（如汇编、C 等）而远离人类语言，
+    高级语言的例子有 Python、JavaScript、C# 等）。
+    如果你有编程经验，学起来会非常轻松；但对编程完全陌生的玩家可能会觉得有点令人困惑。
+  content2: |
+    有趣的冷知识：它是图灵完备的（这意味着从理论上讲，它能做到真正计算机能做的任何事情，虽然实用性存疑）。
+    它通常用于实现更高级的自动化（比如给单位下达指令、启用/禁用方块等）。
+    对于进阶玩家来说，他们还喜欢纯粹为了好玩而折腾一些对战役其实没什么用的东西，比如小游戏、模拟器、画面渲染等。
+  content3: |
+    通关战役并不需要用到 mlog，它完全是可选的——写代码花的时间往往比手动做还长……
+glossary:
+  title: 术语表
+  title2: 数据类型
+  integers:
+    title: 整数
+    content1: 指没有小数部分的数，例如 1、2、3 是整数，而 1.001 不是。
+    intlimit: 整数范围限制
+    content2: |
+      在 Mindustry（双精度浮点数格式）中，单个数值能够精确表示的最大整数是 {hl:maxpower:yel}，即 {hl:maxvalue:yel}；
+      最小整数是 {hl:minpower:yel}，即 {hl:minvalue:yel}。
+      超出这一范围后，由于浮点数的舍入机制，数值表示可能会出现精度误差。
+    maxpower: 2^53
+    maxvalue: '9007199254740992'
+    minpower: -2^53
+    minvalue: '-9007199254740992'
+  float:
+    title: 浮点数
+    content: 与整数相反，即带有小数部分的数，例如 1.001 就是浮点数。
+  boolean:
+    title: 布尔值
+    content: 一种只有两种状态的数据类型：true（真）或 false（假），即 0 或 1。
+  strings:
+    title: 字符串
+    content: 一串字符序列，与{link:variables:#variables}不同。在 mlog 中，字符串使用 "（引号）括起来（"Hello, world" 就是一个字符串）。
+    variables: 变量
+  blreference:
+    title: 方块或单位引用
+    content: "每个方块和单位都有一个唯一的引用，因此可以彼此区分开来，\n在内部它们看起来像 {code:messagere_ference} 或 {code:poly_reference}，\n这些在原版中通常无法直接查看，但会出现在 {link:vars_tab:#vars-tab} 中，右侧一列会以关键字“building”标示，不过你无法看到具体的引用编号（即 {code:refnum} 部分）。\n{br}在游戏中，这些引用存储在类似 {link:building_variable:#links} \n或 {link:unit:#unit} 的变量中，\n也可以写入普通变量。\n"
+    messagere_ference: message#98257
+    poly_reference: poly#49178
+    vars_tab: vars 变量栏
+    refnum: '#982...'
+    building_variable: 建筑变量
+    unit: '@unit'
+  contentname:
+    title: 内容名称
+    content: |
+      游戏内的内容/物品名称，例如 {code:copper:content-name}、{code:surge:content-name}、{code:antumbra:content-name}，采用短横线命名法（kebab-case），且区分大小写。{br}它们{b:not}变量，而是可以存储在变量中的{b:values}。
+      {br}
+      {br}内容名称可以在{link:appendix:#appendix}中查阅。
+    copper: '@copper'
+    surge: '@surge-alloy'
+    antumbra: '@antumbra'
+    not: 并非
+    values: 值
+    appendix: 附录
+basic_concept:
+  title: 基础概念
+  processors:
+    title: 处理器
+    content: 共有 3 种逻辑处理器：微型处理器、逻辑处理器和超核处理器，它们各自拥有不同的运行速度和连接范围（相关信息可在游戏内的信息菜单中查看）。
+  processors_ui:
+    title: 处理器界面
+    content: "点击铅笔图标打开处理器后：\n{br} {img:image/ui3.png:left130} \n{br} 你会看到如下界面：\n{br} {img:image/ui.png:false}\n{br} {code:add} 按钮（{img:image/ui7.png:top15 width120}）会打开用于添加指令的菜单：\n{br} {img:image/ui1.png:false}\n{br} {code:vars} 按钮（{img:image/vars.png:top15 width120}）会打开一个菜单，显示你所有的变量及其类型。\n{br}\n{br} 这个菜单在调试时非常有用。\n{br} {img:image/data types.png:width800}\n{br} {code:Number:field} 可以是{link:integer:#integers}或{link:float:#float}。\n{br} {code:String:field} 是由字符组成的{link:string:#strings}。\n{br} {code:Content:field} 是{link:Content_name:#contentname}。\n{br} {code:Building:field} 是{link:Building_Reference:#building-reference}。\n{br} {code:Building:field} 是{link:Unit_Reference:#building-reference}。\n{br} {code:edit} 按钮（{img:image/ui5.png:top15 width120}）会打开用于导出 / 导入代码的菜单。\n{br} {img:image/ui2.png:width300 left160 mtop20}\n{br} 点击“复制到剪贴板”会把处理器里的代码复制到你的剪贴板。与蓝图不同，mlog 代码是纯可读文本，{link:more_info:#writing-in-text-editor}。\n{br} 这段 mlog 代码也可以通过“从剪贴板导入”重新粘贴回处理器中。\n"
+    add: add
+    vars: vars
+    edit: edit
+    more_info: 点击此处了解更多
+    integer: 整数
+    float: 浮点数
+    Number: Number
+    String: String
+    string: 字符串
+    Content: Content
+    Content_name: 内容名称
+    Building: Building
+    Building_Reference: 建筑引用
+    Unit_Reference: 单位引用
+  how_processor_run_its_code:
+    title: 处理器如何运行代码
+    content: |
+      它们总是从上到下每次运行 1 条指令。
+      你只能使用跳转和等待，例如不能让它从下到上运行。
+      以下是可视化演示：
+      {br} {video:image/print1.mp4:width700}
+      {br} 带有跳转的情况：
+      {br} {video:image/vis jump.mp4:_}
+      {br} 当处理器运行到指令末尾时，它会回到第 0 行，无限循环重复执行。
+  links:
+    title: 连接
+    content: |
+      你可以先点击处理器（此时会出现一个圆圈，这就是处理器的连接范围），再点击目标建筑，从而将该建筑连接到处理器。
+      {br} {img:image/link.png:width600}
+
+      {br} {code:display1:variable} 现在是一个可在处理器中使用的变量，它存储了一个{link:builref:#building-reference}，有时也被称为“建筑变量”。
+      {br}建筑变量无法通过任何方式被覆盖。
+      {br}换句话说，你不能将此变量用作任何指令的输出目标。
+      {br}不过，你可以将其内容复制到另一个变量中，例如 {code:example1:op}。
+      {br}此时变量 {code:mybuild:variable} 与 {code:display1:variable} 的内容相同，这意味着你可以用同样的方式使用它。
+      {br}然而，{code:mybuild:variable} 现在是一个独立的变量（你自己的变量），这意味着它的行为也与普通变量一致。
+      例如，如果连接到处理器的逻辑显示屏被摧毁，变量 {code:display1:variable} 会变为 null，但 {code:mybuild:variable} 仍会保留它上次被赋予的值，因此你依然可以从中读取属性，例如 {code:dead:content-name}。
+    builref: 建筑引用
+    display1: display1
+    example1: set myBuilding = display1
+    mybuild: myBuilding
+    dead: '@dead'
+  variables:
+    title: 变量
+    content: |
+      变量是编程的基础。简单来说，它们就是用来存放数据的具名“容器”，例如 {code:set:op} 指令可以用来设置变量：
+      {br} {img:image/set x 10.png:_}
+      {br}
+      {br} 这会创建一个变量 {code:x:variable}，它可以用于各种不同的用途，例如 {code:operation:op} 指令：
+      {br}
+      {br} {img:image/operation.png:_}
+      {br}
+      {br} 因为 {code:x:variable op} 的值是 {hl:ten:yel}，这个运算就相当于 {hl:ten:yel} + {hl:five:yel}，其结果会被写入变量 {code:result:variable op} 中，也就是说 {code:result:variable op} 现在等于 {hl:fifteen:yel}。当然，变量名不一定要叫“result”，你可以随意命名。不同的人编写变量的习惯不同：有些人喜欢用随意的单词或字母，比如“peach”；另一些人则直接写成“x+5”。怎么命名完全取决于你，只要记得住就行。
+      {br}
+      {br} {hl:undefined:red} 变量的默认值为 {hl:null:red}，在计算时会被强制转换为 {hl:zero:yel}。
+      {br}
+      {br} 处理器对变量数量没有限制，但每个处理器最多只能包含 1000 条指令。
+    set: set
+    op: op
+    x: x
+    ten: '10'
+    five: '5'
+    fifteen: '15'
+    result: result
+    undefined: 未定义
+    null: 'null'
+    zero: '0'
+    operation: Operation
+    increment:
+      title: 变量自增
+      content: |
+        自增是指数值不断增加的行为或过程。
+        {br} {img:image/increment.png:_}
+        {br} 由于处理器会循环执行，每次循环都会将 {code:x:variable op} 增加 {hl:one:yel}。随着时间推移，x 会变得越来越大。这就是所谓的变量自增。
+      x: x
+      one: '1'
+  built_in_vars:
+    title: 内置变量
+    content: |
+      内置变量是由游戏决定数值的变量，但其值也可能会随状态变化。它们以“@”开头。以下是内置变量列表（如果你刚入门，不必把这些全部读完，以后随时可以回来查阅）：
+    list:
+      counter:
+        title: '@counter'
+        content: |
+          @counter 显示处理器当前正在运行的行号，
+          {br}除了在调试时为你提供关键信息外，
+          你还可以通过向其写入来改变它的值，使用示例：
+          {br} {img:image/set counter 10.png:mwidth85vw}
+          {br}
+          {br} 这类似于 {code:jump_always:jump}，会跳转到第 10 条指令；如果读取它，则会返回下一行的行号：
+          {br}
+          {br} {img:image/set x @counter.png:mwidth85vw}
+          {br} 由于这条 {code:set:op} 指令位于第 10 行，变量 {code:x:variable} 的值将为 11。
+          另一个使用示例：{link:counter_array:#counter-array}
+        jump_always: jump always
+        set: set
+        x: x
+        counter_array: '@counter 数组'
+      this:
+        title: '@this'
+        content: |
+          {b:this} 显示该处理器的{link:buil_ref:#building-reference}，
+          例如：任何使用建筑引用的地方都可以用它替换，所以对于当前处理器，
+          你可以用 {code:this:variable} 来代替 {code:proc1:variable}
+        this: '@this'
+        buil_ref: 建筑引用
+        proc1: processor1
+      unit:
+        title: '{link:unit:#unit}'
+        unit: '@unit'
+        content: |
+          {b:unit} 显示处理器中通过 {code:unit_bind:unit} 指令
+          当前绑定存储的单位。
+          更多信息请前往{link:control_unit:#controlling-units}
+        unit_bind: unit bind
+        control_unit: 控制单位
+      thisxy:
+        title: '@thisx 与 @thisy'
+        content: 顾名思义，两者分别显示处理器所在的坐标位置
+      mapwh:
+        title: '@mapw 与 @maph'
+        content: |
+          它们显示地图的宽度和高度，例如，如果你的地图宽度为 300，则 {code:mapw:variable} 将等于 300
+        mapw: '@mapw'
+      link:
+        title: '@links'
+        content: |
+          {b:links} 显示处理器拥有的连接数量，例如：如果你有 3 个建筑连接到处理器
+          {code:display1:variable}、{code:display2:variable}、{code:display3:variable}，那么 {code:links:variable} 将为 {hl:three:yel}
+        links: '@links'
+        display1: display1
+        display2: display2
+        display3: display3
+        three: '3'
+      ipt:
+        title: '@ipt'
+        content: |
+          ipt 代表每刻指令数（instruction per tick），显示处理器在单个
+          tick（游戏刻）内运行的指令数量，1 秒 = 60 ticks
+      time:
+        title: '@time、@tick、@second 与 @minute'
+        content: |
+          显示当前存档的游玩时长，该值每帧（指游戏逻辑更新的刻/tick，非画面渲染帧）更新一次，而不是在处理器每次读取时更新。
+          {br} {code:time:variable} 以毫秒为单位
+          {br} {code:tick:variable} 以刻（tick，1/60 秒）为单位
+          {br} {code:second:variable} 以秒为单位
+          {br} {code:minutes:variable} 以分钟为单位
+        time: '@time'
+        tick: '@tick'
+        second: '@second'
+        minutes: '@minutes'
+      long:
+        content: 由于这份列表很长，你可以直接查阅 {link:appendix:#appendix}。
+        appendix: 附录
+  constant:
+    title: 常量
+    content: |
+      常量类似于变量，但你无法向其写入值，它们的值是预先确定的。
+      例如 {code:pi:variable}，顾名思义就是圆周率 π（3.14159…）。以下是常量列表
+      （如果你刚入门，不必把这些全都看完，随时都可以回来查阅）：
+    pi: '@pi'
+    list:
+      _null:
+        title: '{b:__null}'
+        __null: 'Null'
+        content: null 表示“无”，即没有任何值。
+      truefalse:
+        title: '{b:_true} 和 {b:_false}'
+        _true: 'true'
+        _false: 'false'
+        content: true 和 false 是布尔值，在逻辑中分别被解释为 1 和 0。
+      pi:
+        title: '{b:_pi}'
+        _pi: '@pi'
+        content: π，约 3.14159…
+      e:
+        title: '{b:_e}'
+        _e: '@e'
+        content: 数学常数 e（2.71828…）
+      degtorad:
+        title: '{b:_degtorad}'
+        _degtorad: '@degToRad'
+        content: 将角度转换为弧度，将数值乘以此常量即可。
+      radtodeg:
+        title: '{b:_radtodeg}'
+        _radtodeg: '@radToDeg'
+        content: '@degToRad 的反向转换常量（弧度转角度）。'
+  buffers:
+    title: 缓冲区
+    content: |
+      每个处理器内部都有一个文本缓冲区和一个绘图缓冲区。
+      当你使用 print 或 draw 且处理器执行到该指令时，内容会先存入对应的缓冲区中。
+      例如：如果你执行 {code:printfrog:draw}，单词 {code:frog} 会被存入文本缓冲区；
+      接着要将这段文字输出到信息板上，就必须使用 {code:printflush:draw}，将文本缓冲区中的内容传输到信息板中。
+      {br}
+      {br} {img:image/print.png:width700}
+      {br} {img:image/darw ex.png:width700}
+      {br} draw 的工作方式也是如此。
+      {br}
+      {br}
+      绘图缓冲区的上限为 {hl:_256:yel} 项，这意味着你最多只能排队 {hl:_256:yel} 条绘图操作，之后必须刷新绘图缓冲区；
+      否则超出 {hl:_256:yel} 项的额外绘图操作会被丢弃。
+      此外，逻辑显示屏在每次画面更新时有 {hl:_1024:yel} 条操作的缓冲区上限。
+      由于逻辑显示屏在可见时每刻（tick）更新一次，
+      在单个 tick 内刷新超过 {hl:_1024:yel} 项会导致超出部分丢失。
+      然而，当逻辑显示屏处于屏幕外（滚出视野）时，它完全不会更新。
+      这意味着如果程序在逻辑显示屏位于屏幕外时仍持续绘图，缓冲区可能会被填满，
+      即使在逻辑显示屏可见时操作速率保持在每 tick {hl:_1024:yel} 项的限制以内，仍会导致部分绘图操作丢失。
+      {br}
+      {br}
+      文本缓冲区的上限为 {hl:_400:yel} 个字符，例如“frog”占 4 个字符。
+    printfrog: print "frog"
+    frog: frog
+    printflush: Print Flush
+    _256: '256'
+    _1024: '1024'
+    _400: '400'
+blocks:
+  title: 方块
+  message:
+    title: 信息板
+    content: |
+      配合 Print 和 Print Flush 使用，也可以通过点击信息板再点击铅笔图标来手动输入内容。
+      {br}字符上限为 400 个（包含空格）
+      {br}仅在鼠标悬停时显示文本
+  switch:
+    title: 开关
+    content: |
+      拥有两种状态：启用与禁用（即 1 和 0）。可以通过获取数据 (Sensor) 指令读取其状态，也可以使用控制建筑 (Control) 指令来控制它。
+  display:
+    title: 逻辑显示屏与大型逻辑显示屏
+    content: |
+      配合 Draw 和 Draw Flush 指令使用。
+      {br}普通逻辑显示屏的分辨率为 88 * 88
+      {br}大型逻辑显示屏的分辨率为 176 * 176
+      {br}边框宽度为 8 像素
+  cell:
+    title: 内存元与内存库
+    content: |
+      内存元最多可存储 64 个值（但仅限数字），而内存库最多可存储 512 个值。
+      {br} 工作原理：
+      {br} 我们以内存元为例，将其想象成一排带有编号的储物格：
+      {img:image/cell.png:mwidth85vw}
+      {br} {br}
+          下方的数字被称为地址。由于一个内存元最多可存储 64 个值，这意味着其中共有 64 个地址，范围为 #0 到 #63。
+          你可以按地址在这一排格子中存储数字，例如，如果你想在 #3 号格中存入一个数字，可以这样写：
+      {br} {br}
+      {img:image/ex write.png:mwidth85vw}
+      {br} {br}
+          这会将数字 {hl:_1838:yel} 存入 #3 号格，随后你可以使用 {code:read:draw} 将其再次读取出来：
+      {br} {br}
+      {img:image/read 1.png:mwidth85vw}
+      {br} {br}
+          这会读取 #3 号格中的内容（{hl:_1838:yel}），并将其放入名为 {code:result:variable draw} 的变量中，因此 {code:result:variable draw} 现在的值为 {hl:_1838:yel}。
+          {br} {br}
+          单个地址中可存储的最大整数与{link:integerlimitations:#integers}有关。
+      {br}
+    _1838: '1838'
+    read: read
+    result: result
+    integerlimitations: 整数限制
+instructions:
+  title: 指令
+  read:
+    title: 读取 (Read)
+    content: |
+      从指定对象中读取一个值。该指令可以：
+      {br}从内存元中读取值。
+      {br}从其他处理器中读取变量值。
+      {br}直接读取字符串，并返回对应字符的 UTF-16 十进制编码值。
+      {br}
+      {img:image/read.png:mwidth85vw}
+      {br}
+      {code:result:variable draw} 是你用于接收结果的变量名。
+      {br} {code:cell1:variable draw} 是要读取的目标对象，即 {link:builref:#building-reference}；例如内存库填 {code:bank1:variable}，处理器填 {code:processor1:variable}。
+      {br}{code:at:field} 是所读取对象内部的位置。
+      {br}例如，一个内存元最多可存储 64 个值，这意味着有 64 个可用地址，从 {hl:_0:yel} 开始，即 {hl:_0:yel} - {hl:_63:yel}。如果 {code:cell1:variable draw} 的地址 {hl:_0:yel} 处存有值 {hl:_10:yel}，那么在 {code:at:field} 参数中填入 {hl:_0:yel} 后，{code:result:variable draw} 变量的值就会变为 {hl:_10:yel}。
+      {br}若要从其他处理器读取变量，必须将该变量名作为字符串填入 {code:at:field} 参数中。例如，如果 {code:processor1:variable} 中有一个名为 {code:that_variable:variable} 的变量，你需要在第二个参数填入 {code:processor1:variable}，在 {code:at:field} 参数填入 {code:that_variable1:variable draw}（带引号），这样 {code:result:variable draw} 就会返回 {code:processor1:variable} 中 {code:that_variable:variable} 的当前值。
+      {br}若要读取字符串，只需在第二个参数（即上图中 {code:cell1:variable draw} 所在的位置）填入 {code:strings:variable}，并在 {code:at:field} 参数中填入索引即可。例如，填入 {code:strings:variable} 并在 {code:at:field} 参数填入 {hl:_0:yel}，{code:result:variable draw} 就会返回 {hl:_115:yel}，因为 "s" 的 UTF-16 十进制编码值是 {hl:_115:yel}。
+    result: result
+    cell1: cell1
+    bank1: bank1
+    processor1: processor1
+    that_variable: that_variable
+    that_variable1: '"that_variable"'
+    strings: '"strings"'
+    builref: 建筑引用
+    _0: '0'
+    at: at
+    _63: '63'
+    _115: '115'
+    _10: '10'
+  write:
+    title: 写入 (Write)
+    content: |
+      将某个值写入指定对象。该指令可以：
+      {br}向内存元写入数值。
+      {br}写入或修改另一个处理器上的变量值。
+      {br}
+      {img:image/write.png:mwidth85vw}
+      {br}
+      {code:result:variable draw} 是你的变量名
+      {br} {code:cell1:variable draw} 是要写入的目标对象，即一个{link:builref:#building-reference}，例如内存库用 {code:bank1:variable}，处理器用 {code:processor1:variable}。
+      {br}{code:at:field} 是目标对象中的写入位置。
+      {br}例如，一个内存元最多可存储 64 个值，这意味着有 64 个可用地址，从 {hl:_0:yel} 开始，即 {hl:_0:yel} - {hl:_63:yel}。如果你在 {code:at:field} 字段填入 {hl:_0:yel}，该内存元中对应位置的值就会被修改为 {code:result:variable draw} 变量当前的值。
+      {br}如果要向另一个处理器写入变量，你必须将该变量名作为字符串填入 {code:at:field} 字段。例如，{code:processor1:variable} 中有一个名为 {code:that_variable:variable} 的变量，你需要在第二个字段填入 {code:processor1:variable}，并在 {code:at:field} 字段填入 {code:that_variable1:variable draw}（带引号），这样 {code:that_variable:variable} 的值就会被修改为 {code:result:variable draw} 当前的值。
+    result: result
+    cell1: cell1
+    bank1: bank1
+    processor1: processor1
+    that_variable: that_variable
+    that_variable1: '"that_variable"'
+    strings: '"strings"'
+    builref: 建筑引用
+    _0: '0'
+    at: at
+    _63: '63'
+    _115: '115'
+    _10: '10'
+  draw:
+    title: 绘图 (Draw)
+    content: 向绘图{link:buffer:#buffers}添加一条指令。
+    buffer: 缓冲区
+    clear:
+      title: 清屏 (Clear)
+      content: |
+        将整个屏幕设置为特定颜色{br}
+        {img:image/draw clear.png:mwidth80vw}{br}
+        RGB 代表红（Red）、绿（Green）、蓝（Blue）{br}
+        取值范围为 0（最暗）到 255（最亮）{br}
+        示例：255, 255, 255 代表白色
+    color:
+      title: 颜色 (Color)
+      content: |
+        设置下一条绘图指令的颜色{br}
+        {img:image/draw color.png:mwidth80vw}{br}
+        RGBA 代表红（Red）、绿（Green）、蓝（Blue）、透明度（Alpha）
+        {br}简单来说，Alpha 就是不透明度，决定下一条绘图指令的不透明程度
+        {br}0 表示 0% 不透明，255 表示 100% 不透明
+        {br}取值范围为 0（最暗）到 255（最亮）
+    col:
+      title: 打包颜色 (col)
+      content: |
+        与 color 相同，但使用十六进制颜色代码而非 RGB 颜色代码
+        {br}通常与 {link:packcolor:#pack-color} 指令配合使用
+      packcolor: 打包颜色 (Pack Color)
+    stroke:
+      title: 线宽 (Stroke)
+      content: 设置后续所有绘图操作的线条宽度
+    line:
+      title: 直线 (Line)
+      content: |
+        从一个坐标绘制一条直线到另一个坐标{br}
+        {img:image/draw line.png:mwidth80vw}{br}
+        {code:x:field}、{code:y:field} 是第一组坐标{br}
+        {code:x2:field}、{code:y2:field} 是第二组坐标
+      x: x
+      x2: x2
+      y: y
+      y2: y2
+    rect:
+      title: 矩形 (Rect)
+      content: |
+        在指定坐标处绘制一个矩形，以矩形左下角为原点{br}
+        {img:image/draw rect.png:mwidth80vw}{br}
+        {code:x:field}、{code:y:field} 是矩形坐标{br}
+        {code:width:field} 和 {code:height:field} 分别是矩形的宽度和高度
+      x: x
+      y: y
+      width: width
+      height: height
+    linerect:
+      title: 空心矩形 (Line Rect)
+      content: 与 rect 相同，但仅绘制矩形的轮廓
+    poly:
+      title: 多边形 (Poly)
+      content: "绘制一个以中心为原点的多边形{br}\n{img:image/draw poly.png:mwidth80vw}{br}\n{code:x:field}、{code:y:field} 是多边形坐标{br}\n{code:sides:field} 是多边形的边数{br}\n{code:radius:field} 是多边形的半径{br}\n{code:rotation:field} 将旋转多边形，单位为度 \n"
+      x: x
+      y: y
+      sides: sides
+      radius: radius
+      rotation: rotation
+    linepoly:
+      title: 多边形轮廓 (Line Poly)
+      content: 与 poly 相同，但仅绘制多边形的轮廓
+    triangle:
+      title: 三角形 (Triangle)
+      content: |
+        使用 3 组不同的坐标作为顶点绘制三角形{br}
+        {img:image/draw triangle.png:mwidth80vw}
+        {br}{code:x:field}、{code:y:field} 是第一组坐标{br}
+        {code:x2:field}、{code:y2:field} 是第二组坐标{br}
+        {code:x3:field}、{code:y3:field} 是第三组坐标
+      x: x
+      x2: x2
+      x3: x3
+      y: y
+      y2: y2
+      y3: y3
+    print:
+      title: 绘制文本 (Print)
+      content: |
+        从文本缓冲区绘制文本。仅支持 ASCII 字符。执行后会清空文本缓冲区，但仍需要刷新绘图缓冲区才能显示。
+        {img:image/drawprint.png:mwidth80vw}
+        {br}{code:x:field} 文本原点在 X 轴上的位置。
+        {br}{code:y:field} 文本原点在 Y 轴上的位置。
+        {br}{code:align:field} 文本相对于原点的绘制对齐方式。
+        {br}例如，对于 {code:bottomleft:content-name}，文本会相对于原点位于左上方，也就是说原点在文本的左下角，这意味着文本会向右延伸。
+        {br}对于 {code:center:content-name}，原点会位于文本正中，这意味着文本会向左右两侧均等延伸。
+        {br}据我所知，目前没有直接放大字号的选项，不过你可以使用 draw scale（缩放坐标系），但这只是把文字放大，并不会提高文字的分辨率。
+      x: x
+      y: y
+      align: align
+      bottomleft: '@bottomLeft'
+      center: '@center'
+    printchar:
+      Title: 打印字符 (Print Char)
+      content: |
+        与 print 一样打印一个字符并将其放入文本缓冲区，但接收整数（UTF-16 编码）而非字符串作为输入。
+    image:
+      title: 图像 (Image)
+      content: |
+        通过{link:contentname:#contentname}（如 {code:dagger:content-name} 或 {code:copper:content-name}）以物体中心为原点绘制游戏内物体的图像。
+        {br}也可以将要复制的显示屏的建筑引用填入 {code:image:field} 字段，从而将一个显示屏的内容复制到另一个显示屏。
+        {br}如果画出了“oh no”图像，说明你要绘制的内容不存在或不受支持，唯一的替代办法是手动绘制。
+        {br}{img:image/draw image.png:mwidth80vw}{br}
+        {code:x:field}、{code:y:field} 为坐标。{br}
+        {code:image:field} 为要绘制的图像，在此填入物体名称，如 {code:dagger:content-name}。{br}
+        {code:size:field} 为图像的尺寸。{br}
+        {code:rotation:field} 将旋转图像，单位为度。{br}
+        {b:nomod}
+      drawflush: drawflush
+      draw_image_0_0_display1_32_0_0: draw image 0 0 display1 32 0 0
+      drawflush_display2: drawflush display2
+      contentname: 内容名称
+      nomod: 无法绘制模组物品！
+      dagger: '@dagger'
+      copper: '@copper'
+      be: BE 版
+      x: x
+      y: y
+      image: image
+      size: size
+      rotation: rotation
+    translate:
+      title: 平移坐标系 (Translate)
+      content: |
+        平移/偏移显示屏坐标系。该指令具有累加效果，意味着每次刷新（flush）都会按指定数值进行偏移。
+        {br}示例：你在 (20, 20) 处绘制了图形，执行并刷新 translate 10, 10 会将显示屏坐标系偏移 10，因此原本绘制在 (20, 20) 的内容现在看起来就像绘制在 (30, 30) 处一样。
+        {br}如上所述，它是累加的：如果你再次执行并刷新 translate 10, 10，它将再次偏移 10，因此原本绘制在 (20, 20) 的内容现在看起来就像绘制在 (40, 40) 处一样。
+        {br}它与其他任何绘图指令一样存储在显示屏中，这意味着如果其他处理器向该显示屏绘图，也会受到相同的平移偏移。
+        {br}如需重置，请使用 draw reset。
+    scale:
+      title: 缩放坐标系 (Scale)
+      content: |
+        缩放显示屏坐标系（放大/缩小）。与 translate 一样，该指令也具有累加效果，并存储在显示屏中。
+        {br}示例：你在 (20, 20) 处绘制了一个宽高均为 20 的矩形，如果执行 draw scale 2, 2，矩形将会显示为原来的 2 倍大（看起来就像宽高均为 40 一样）。
+        {br}如果你再次执行并刷新 scale 2, 2，它会在此基础上再次放大 2 倍。
+        {br}执行 scale 1, 2 也会如预期那样工作，仅缩放 Y 轴而不缩放 X 轴。
+    rotate:
+      title: 旋转坐标系 (Rotate)
+      content: |
+        将显示屏坐标系按指定角度旋转，与 translate 和 scale 一样，该操作同样是累加的，并存储在显示屏中。
+    reset:
+      title: 重置变换 (Reset)
+      content: 重置此前所有的平移、缩放和旋转变换，使显示屏坐标系恢复到像新建时一样的正常状态。
+  drawflush:
+    title: 打印绘图 (Draw Flush)
+    content: 通过建筑引用，将绘图缓冲区中排队的绘图指令输出到指定的逻辑显示屏。
+  print:
+    title: 打印 (Print)
+    content: |
+      将指定的值打印到文本缓冲区，可以打印文本和变量。{br}但你不能在 1 条指令中同时打印文本和变量，必须使用多条指令。
+    list:
+      linebreak:
+        title: \n
+        content: |
+          写入 \n 会将后续文本换行输出，例如：
+          {br}
+          {img:image/new line.png:mwidth80vw}
+      colors:
+        title: 打印颜色“{b:brackets}”
+        content: |
+          你可以使用 [ ] 更改打印颜色，例如{br}
+          {img:image/print color.png:mwidth80vw}{br}
+          你可以填入颜色名称或十六进制颜色代码。{br}
+          十六进制颜色代码的示例是代表红色的 {code:FF0000}，你可以在搜索引擎上搜索“hex color picker”来挑选自己喜欢的颜色。
+        brackets: ' [ ] '
+        FF0000: '#FF0000'
+      format:
+        title: 格式化 (Formats)
+        content: |
+          允许你直接在字符串中打印变量，而无需使用多条 print 指令
+          {br}占位符格式为 \{0-9\}
+          {br}
+          {br}示例：
+          {br}{img:image/format.png:_}
+          {img:image/format 1.png:_}
+          {br}第一个格式化参数会替换 \{0\}，第二个会替换 \{1\}。
+          {br}最多只能到 9。
+          {br}格式化指令也可以直接传入字符串。
+      emoji:
+        title: 表情符号 / 图标
+        content: "虽然与 Mlog 关系不大，但也值得一提。\n{br}\nMindustry 使用了 Unicode 私用区（Private Use Area）中的特定范围，这些字符可以在源代码中找到：\n{link:link_text:https://github.com/Anuken/Mindustry/blob/9eb8492f4ab8daf15685128229489b7229cc1048/core/assets/icons/icons.properties#L4}\n{br}\n具体如下：{br}\n                                               \n                                                \n                                                \n                                                \n                                                \n                                                \n                                                \n                                                \n                                                \n                                                \n                                                \n                                                \n                                                \n                             \n{br}\n这些字符在你眼中可能只显示为方框，但在粘贴到游戏里时实际上是有效字符。\n{br}除此之外，Mindustry 也支持部分公开的 Unicode 字符，但具体包含哪些以及范围尚不明确；尝试粘贴不受支持的字符时将什么都不会显示。\n{br}以下是它们在游戏中的效果：\n{br}{img:image/unicode.png:mwidth75vw}\n"
+        link_text: https://github.com/Anuken/Mindustry/blob/9eb8492f4ab8daf15685128229489b7229cc1048/core/assets/icons/icons.properties#L4
+  printflush:
+    title: 打印文本 (Print Flush)
+    content: |
+      将文本{link:buffer:#buffers}中排队的打印指令内容输出到通过建筑引用指定的目标信息板，这{b:will_erase}信息板原有的消息。
+    buffer: 缓冲区
+    will_erase: 会覆盖清除
+  getlink:
+    title: 获取连接 (Get Link)
+    content: |
+      {code:getlink:control} 用于获取连接到处理器的建筑{br}
+      示例：假设你有两个连接到处理器的建筑，{code:duo1:variable} 和 {code:duo2:variable}{br}
+      getlink {code:result:variable} #0 会获取 {code:duo1:variable}，而{br}
+      getlink {code:result:variable} #1 会获取 {code:duo2:variable}{br}
+      顺序取决于你连接建筑的先后顺序{br}
+      获取到的建筑引用随后会存入 {code:result:variable}{br}
+      {img:image/getlink.png:height400}{img:image/getlink 2.png:height400}{br}
+      直接用固定数字调用意义不大，它通常配合递增变量作为索引使用，
+      这样你就可以获取多个建筑，而无需逐一写出每个建筑引用（message1、2、3……）
+    getlink: Get Link
+    duo1: duo1
+    duo2: duo2
+    result: result
+  control:
+    title: 控制建筑 (Control)
+    content: |
+      控制 {code:of:field} 指定的{link:buildreference:#building-reference}
+    of: of
+    buildreference: 建筑引用或单位引用
+    list:
+      enabled:
+        title: 启用 (Enabled)
+        content: |
+          启用或禁用建筑，取值可以是 0 或 1，或者 true 和 false
+          {br}{img:image/control enabled.png:_}
+          {br}{code:of:field} 一个{link:blockref:#building-reference}
+          {br}{code:to:field}（状态），{hl:_1:yel} / {hl:_true:yel} 表示启用，{hl:_0:yel} / {hl:_false:yel} 表示禁用，
+          {br}禁用处理器时，它会暂停代码执行直到重新启用，并从被禁用时的行号处恢复运行
+          {br}{link:disabledblocks:#dblockbehaviour}
+        of: of
+        blockref: 建筑引用
+        to: to
+        _1: '1'
+        _true: 'true'
+        _0: '0'
+        _false: 'false'
+        disabledblocks: 此处列出了各方块在被禁用时的行为
+      shoot:
+        title: 射击 (Shoot)
+        content: |
+          向指定坐标位置射击，
+          {br}{img:image/control.png:mwidth80vw}
+          {br}{code:x:field} 和 {code:y:field} 是要瞄准/射击的坐标位置
+          {br}{code:shoot:field} {hl:_0:yel} 或 {hl:_1:yel}、{hl:_true:yel} 或 {hl:_false:yel}，如果为 true 则命令炮塔/单位射击，如果为 false 则停止射击
+        x: x
+        y: y
+        shoot: shoot
+        _0: '0'
+        _1: '1'
+        _true: 'true'
+        _false: 'false'
+      shootp:
+        title: 预先射击 (Shootp)
+        content: |
+          带速度预测地向单位/建筑射击
+          {br}{img:image/control shootp.png:mwidth80vw}
+          {br}{code:unit:field}，要瞄准/射击的目标对象，虽然这里写着“unit”，但你也可以填入建筑引用。
+          {br}{code:shoot:field} 0 或 1、true 或 false，如果为 true 则命令炮塔/单位射击，如果为 false 则停止射击
+        unit: unit
+        shoot: shoot
+      config:
+        title: 配置 (Config)
+        content: |
+          更改建筑的配置，
+          {br}例如：
+          {br}配置分类器时，在 {code:to:field} 参数中填入 {link:itemname:#contentname}，例如 {code:copper:content-name}、{code:lead:content-name}、{code:surgealloy:content-name}；
+          {br}配置单位工厂时，在 {code:to:field} 参数中填入 {link:unitname:#contentname}，例如 {code:flare:content-name}、{code:dagger:content-name}。
+          单位工厂仅支持其本身可以生产的单位；如果填入它无法生产的单位名称，它只会取消选择所有单位。
+        itemname: 物品名称
+        to: to
+        copper: '@copper'
+        lead: '@lead'
+        surgealloy: '@surge-alloy'
+        unitname: 单位名称
+        flare: '@flare'
+        dagger: '@dagger'
+      color:
+        title: 颜色 (Color)
+        content: |
+          更改照明器方块的颜色。
+          通常与 {link:packcolor:#pack-color} 指令搭配使用。
+        packcolor: 打包颜色 (Pack Color)
+  radar:
+    title: 建筑雷达 (Radar)
+    content: |
+      扫描建筑射程范围内的单位。
+      {br}{img:image/radar.png:mwidth88vw}
+      {br}{code:from:field} 为 {link:builref:#building-reference}。
+      {br}{code:target:field} 为筛选条件，例如 target enemy 表示仅扫描敌方单位。
+      {br}{code:order:field} 为排序方式（升序或降序），只能填写 0 或 1。
+      {br}{code:sort:field} 为排序依据的指标，例如 sort distance 表示按距离获取单位。
+      {br}在此示例中，由于 {code:order:field} 为 1 且 {code:sort:field} 为 distance，
+      返回的单位是距离该建筑最近的单位。
+      {br}无法同时获取多个单位。
+      {br}无法通过修改 {code:order:field}（例如 0.5）来筛选处于中间位置的单位。
+      {br}会将获取到的 {link:unitref:#building-reference} 输出至 {code:result:variable control}。
+    from: from
+    builref: 建筑引用
+    target: target
+    order: order
+    sort: sort
+    unitref: 单位引用
+    result: result
+  sensor:
+    title: 获取数据 (Sensor)
+    content: |
+      从某个对象（通常是带有引用的建筑或单位）中探测/获取/读取数据。
+      {br}{img:image/sensor.png:mwidth88vw}
+      {br}{code:result:variable control} 是你命名的变量
+      {br}{code:copper:content-name} 是要从指定对象中获取的数据类型，对象可以是单位或建筑。（点击旁边的铅笔图标可查看所有可读取的数据列表，或者也可以查阅{link:Sensors:#sensors}获取带说明的完整列表）
+      {br}{code:block1:variable control} 是建筑引用，即要从中获取数据的对象，也可以是{link:unitref:#controlling-units}
+      {br}示例：
+      {br}{img:image/sensor 1.png:mwidth88vw}
+      {br}这会获取 {code:vault1:variable control} 中的铜数量，并将数值存入变量 {code:result:variable control}。假设该仓库中有 10 个铜，那么 {code:result:variable control} 的值就会是 10。
+    result: result
+    copper: '@copper'
+    Sensors: 可读取属性
+    block1: block1
+    unitref: 单位引用
+    vault1: vault1
+  set:
+    title: 赋值 (Set)
+    content: 给变量赋值，既可以直接赋数字，也可以赋另一个变量的值（包括单位引用或建筑引用）。
+  operation:
+    title: 运算 (Operation)
+    content: |
+      对两个变量（或直接对数字）执行单次运算，示例：
+      {br}{img:image/operation1.png:mwidth88vw}
+      {br}假设 {code:a:variable op} 的值为 {hl:_10:yel}，那么该运算就相当于 {hl:_10:yel} + {hl:_5:yel}
+      {br}{code:result:variable op} 的结果就会是 {hl:_15:yel}
+    a: a
+    _10: '10'
+    _5: '5'
+    result: result
+    _15: '15'
+    list:
+      add:
+        title: +
+        content: 加法
+      sub:
+        title: '-'
+        content: 减法
+      mul:
+        title: '*'
+        content: 乘法
+      div:
+        title: /
+        content: 除法
+      idiv:
+        title: //
+        content: 整除，类似于除法，但会将结果向下取整
+      mod:
+        title: '%'
+        content: |
+          {link:modulo:https://en.wikipedia.org/wiki/Modulo}，类似于除法，但返回的是余数
+        modulo: 取模运算
+      pow:
+        title: ^
+        content: 幂运算 / 乘方
+      sqrt:
+        title: Sqrt
+        content: 平方根
+      equal:
+        title: ==
+        content: |
+          判断两个变量是否相等
+          {br}返回 1 或 0（true 或 false）
+      not:
+        title: not
+        content: |
+          逻辑非，判断两个变量是否不相等
+          {br}返回 1 或 0（true 或 false）
+      land:
+        title: And
+        content: |
+          {link:andgate:https://en.wikipedia.org/wiki/AND_gate}
+          {br}输入和输出均为布尔值。
+        andgate: 逻辑与门
+      lessThan:
+        title: <
+        content: |
+          小于，检查第一个变量是否小于第二个变量。
+          {br}返回 1 或 0 / true 或 false。
+      lessThanEq:
+        title: <=
+        content: |
+          小于等于，检查第一个变量是否小于或等于第二个变量。
+          {br}返回 1 或 0 / true 或 false。
+      greaterThan:
+        title: '>'
+        content: |
+          大于，检查第一个变量是否大于第二个变量。
+          {br}返回 1 或 0 / true 或 false。
+      greaterThanEq:
+        title: '>='
+        content: |
+          大于等于，检查第一个变量是否大于或等于第二个变量。
+          {br}返回 1 或 0 / true 或 false。
+      log:
+        title: log
+        content: |
+          {link:logarithm:https://en.wikipedia.org/wiki/Logarithm}，根据给定的底数和真数返回指数。
+        logarithm: 对数
+      log10:
+        title: log 10
+        content: 以 10 为底的对数。
+      abs:
+        title: abs
+        content: '{link:Absolute:https://en.wikipedia.org/wiki/Absolute_value}'
+        Absolute: 绝对值
+      floor:
+        title: floor
+        content: '{link:Floor:https://en.wikipedia.org/wiki/Floor_and_ceiling_functions}，将指定数字向下取整。'
+        Floor: 向下取整函数
+      ceil:
+        title: ceil
+        content: '{link:Ceiling:https://en.wikipedia.org/wiki/Floor_and_ceiling_functions}，将指定数字向上取整。'
+        Ceiling: 向上取整函数
+      shl:
+        title: '<<'
+        content: '{link:Bitwise:https://en.wikipedia.org/wiki/Bitwise_operation}{link:logical_shift:https://en.wikipedia.org/wiki/Logical_shift}（左移）'
+        Bitwise: 按位
+        logical_shift: 逻辑移位
+      shr:
+        title: '>>'
+        content: '{link:Bitwise:https://en.wikipedia.org/wiki/Bitwise_operation}{link:logical_shift:https://en.wikipedia.org/wiki/Logical_shift}（右移）'
+        Bitwise: 按位
+        logical_shift: 逻辑移位
+      or:
+        title: or
+        content: '{link:Bitwise:https://en.wikipedia.org/wiki/Bitwise_operation}或'
+        Bitwise: 按位
+      band:
+        title: b-and
+        content: '{link:Bitwise:https://en.wikipedia.org/wiki/Bitwise_operation}与'
+        Bitwise: 按位
+      xor:
+        title: XOR
+        content: '{link:Bitwise:https://en.wikipedia.org/wiki/Bitwise_operation}异或'
+        Bitwise: 按位
+      flip:
+        title: flip
+        content: '{link:Bitwise:https://en.wikipedia.org/wiki/Bitwise_operation}翻转'
+        Bitwise: 按位
+      max:
+        title: max
+        content: 返回两个数中的较大值
+      min:
+        title: min
+        content: 返回两个数中的较小值
+      angle:
+        title: angle
+        content: |
+          {link:vector:#vectors}的角度（单位为度），通常用法：Angle = ((x1-x2) (y1-y2))
+          {br}内部代码执行逻辑如下：
+          {br}ang1 = atan2(a,b) * 180/π（转换为角度）
+          {br}{hl:_result:aq} = {
+              如果 ang1 < 0 = ({hl:_ang1360:yel})，
+              否则 = ({hl:_ang1:yel})
+          }
+          {br}其中 {hl:_a:yel} 是第一个变量，{hl:_b:yel} 是第二个变量
+        _result: result
+        _ang1360: ang1 + 360
+        _ang1: ang1
+        _a: a
+        _b: b
+        vector: 向量
+      angleDiff:
+        title: angle diff
+        content: |
+          两个角度之间的绝对差值（单位为度），通常用法：angdiff = (ang1)(ang2)
+          {br}内部代码执行逻辑如下：
+          {br}a = a % 360
+          {br}b = b % 360
+          {br}d1 = (a - b + 360) % 360
+          {br}d2 = (b - a + 360) % 360
+          {br}{hl:_result:aq} = min(d1, d2)
+          {br}其中 {hl:_a:yel} 是第一个变量，{hl:_b:yel} 是第二个变量
+        _result: result
+        _a: a
+        _b: b
+      len:
+        title: len
+        content: |
+          {link:vector:#vectors}的长度，通常用法：len = ((x1-x2) (y1-y2))。
+          {br}内部代码执行逻辑如下：
+          {br}{hl:_result:aq} = {hl:formula:yel}
+          {br}其中 {hl:_a:yel} 是第一个变量，{hl:_b:yel} 是第二个变量
+        _result: result
+        formula: √ (a * a + b * b)
+        _a: a
+        _b: b
+        vector: 向量
+      noise:
+        title: noise
+        content: |
+          二维单形噪声
+          {br}接收 2 个值作为坐标，并输出 -1 到 1 之间的值
+          {br}与 rand 不同，noise 是确定性的，这意味着同一对坐标始终输出相同的结果
+          {br}关于其内部工作原理的更多信息，请查看 {link:link:https://github.com/Anuken/Arc/blob/master/arc-core/src/arc/util/noise/Simplex.java}
+          中的“raw2d”函数/方法
+        link: https://github.com/Anuken/Arc/blob/master/arc-core/src/arc/util/noise/Simplex.java
+      rand:
+        title: rand
+        content: 生成一个 0 到指定值范围内的随机浮点数
+      sin:
+        title: sin
+        content: '{link:Sin:https://en.wikipedia.org/wiki/Sine_and_cosine}，单位为度'
+        Sin: 正弦
+      cos:
+        title: cos
+        content: '{link:Cos:https://en.wikipedia.org/wiki/Sine_and_cosine}，单位为度'
+        Cos: 余弦
+      tan:
+        title: tan
+        content: '{link:Tan:https://en.wikipedia.org/wiki/Sine_and_cosine}，单位为度'
+        Tan: 正切
+      asin:
+        title: asin
+        content: '{link:Asin:https://en.wikipedia.org/wiki/Inverse_trigonometric_functions}，单位为度'
+        Asin: 反正弦
+      acos:
+        title: acos
+        content: '{link:Acos:https://en.wikipedia.org/wiki/Inverse_trigonometric_functions}，单位为度'
+        Acos: 反余弦
+      atan:
+        title: atan
+        content: '{link:Atan:https://en.wikipedia.org/wiki/Inverse_trigonometric_functions}，单位为度'
+        Atan: 反正切
+      sign:
+        title: sign
+        content: |
+          仅当操作数严格等于 0 时返回 0；负数返回 -1，正数返回 1。
+      logn:
+        title: logn
+        content: |
+          示例：{code:op_logn_result_1000_10:op}
+          {br}计算以 10 为底 1000 的对数
+          {br}结果：3
+          {br}因为 10^3 = 1000
+        op_logn_result_1000_10: op logn result 1000 10
+      round:
+        title: round
+        content: |
+          将数值四舍五入为最接近的整数。
+      emod:
+        title: emod
+        content: |
+          {link:euclidian_modulo:https://en.wikipedia.org/wiki/Euclidean_division}
+          {br}示例：{code:op_emod_result_3_5:op}
+          {br}含义：计算 -3 mod 5，并返回非负结果。
+          {br}结果：result = 2
+          {br}因为在标准取模下 -3 mod 5 = 2（即 -3 ≡ 2 (mod 5)）。
+        op_emod_result_3_5: op emod result -3 5
+        euclidian_modulo: 欧几里得取模（标准取模）
+      ushr:
+        title: ushr
+        content: |
+          示例：{code:op_ushr_result_8_1:op}
+          {br}{hl:_8:yel} >>> {hl:_8bin:yel}
+          {br}无符号右移 1 位：
+          {br}{hl:_8binshift:yel} = {hl:_2147483644:yel}
+        op_ushr_result_8_1: op ushr result -8 1
+        _8: '-8'
+        _8bin: 11111111 11111111 11111111 11111000
+        _8binshift: 11111111 11111111 11111111 11111000
+        _2147483644: '2147483644'
+  select:
+    title: 条件选择 (Select)
+    content: |
+      三元运算符。
+      {br}{img:image/select.png:_}
+      {br}根据条件是否为真来为变量赋值；若不为真，则赋予另一个值。
+      {br}{code:result:variable op} 是该指令要设置的变量。
+      {br}{code:if:field} 是判断条件。
+      {br}{code:then:field} 是当条件为 {hl:_true:yel} 时赋给 {code:result:variable op} 的值。
+      {br}{code:else:field} 是当条件为 {hl:_false:yel} 时赋给 {code:result:variable op} 的值。
+    result: result
+    if: if
+    then: then
+    else: else
+    _true: 'True'
+    _false: 'False'
+  lookup:
+    title: 查询 (Lookup)
+    content: |
+      根据 ID 查询物品、液体、单位、方块或队伍类型。
+      {br}每种类型的总数可以通过以下内置常量获取：
+      {br}{code:unitcount:content-name} / {code:itemCount:content-name} / {code:liquidCount:content-name} / {code:blockCount:content-name}，它们分别是：
+      {br}{hl:_56:yel} / {hl:_20:yel} / {hl:_11:yel} / {hl:_261:yel}（截至 v146），均为常量。
+      {br}若要进行反向操作（由对象获取 ID），请读取该对象的 {code:id:content-name} 属性。
+      {br}示例：
+      {br}{img:image/lookup1.png:mwidth85vw}
+      {br}该操作正在查询 ID 为 1 的物品，即铅，因此 {code:result:variable op} 将变为 {code:lead:content-name}，它是一个{link:contentname:#contentname}，可用于获取数据（sensor）等指令：
+      {br}{img:image/lookup.png:mwidth85vw}
+      {br} {code:lead_count:variable control} 现在是一个包含 {code:vault1:variable control}（仓库）中铅数量的变量。
+      {br}查询指令通常与{link:incremetvar:#incrementing-variable}配合使用。
+      {br}ID 列表可在{link:appendix:#appendix}中查看。
+    unitcount: '@unitcount'
+    itemCount: '@itemCount'
+    liquidCount: '@liquidCount'
+    blockCount: '@blockCount'
+    _56: '56'
+    _20: '20'
+    _11: '11'
+    _261: '261'
+    id: '@id'
+    result: result
+    lead: '@lead'
+    contentname: 内容名称
+    lead_count: lead_count
+    vault1: vault1
+    incremetvar: 递增变量
+    appendix: 附录
+  packcolor:
+    title: 打包颜色 (Pack Color)
+    content: |
+      将 RGBA 颜色打包为单个数字，通常与 {code:drawcollink:draw} 和 {link:controlcolor:#control-color} 配合使用。
+      {br} 由于它是单个数字，只需存储在 {link:cells:#cell} 中的 1 个地址里，而不需要像通常的 RGBA 那样占用 4 个地址，读写起来也方便得多。
+      {img:image/pack color.png:mwidth85vw}
+      {br} {link:RGBA:#draw} 分别代表对应的颜色分量，也可以直接填写数字，取值范围为 0（最暗）到 1（最亮）。
+      你可以通过将打包后的颜色除以 {hl:_00000001:yel} 来解包，这会返回一个 32 位无符号整数，每个分量占 8 位。例如：颜色 {hl:_255:yel} 解包后会返回 {hl:_4294967295:yel}（即 32 位无符号整数的最大值），将其转换为二进制会得到 {hl:_1:yel}（每个分量 8 位）。使用 {code:shr:op} 和 {code:bitnop:op} 即可手动提取出各个颜色分量的值。
+      {br} 或者直接使用 {code:unpackcolor:op}。
+    drawcollink: '{link:drawcol:#draw-col}'
+    drawcol: draw col
+    controlcolor: control color
+    cells: 内存元 / 内存库
+    RGBA: RGBA
+    _00000001: '%00000001'
+    _255: 255,255,255,255
+    _4294967295: '4294967295'
+    _1: '11111111111111111111111111111111'
+    shr: 按位右移运算
+    bitnop: 按位与运算
+    unpackcolor: unpackcolor
+  unpackcolor:
+    title: 解包颜色 (Unpack Color)
+    content: |
+      将打包后的颜色解包为各自独立的颜色分量值。
+      {br}{img:image/unpackcolor.png:_}
+      {br}{code:r:variable op}：存放打包颜色中红色分量值的变量。
+      {br}{code:g:variable op}：存放打包颜色中绿色分量值的变量。
+      {br}{code:b:variable op}：存放打包颜色中蓝色分量值的变量。
+      {br}{code:a:variable op}：存放打包颜色中不透明度（Alpha）分量值的变量。
+      {br}{code:unpack:field}：输入的打包颜色，通常来自 {code:packcolor:op} 指令。
+    r: r
+    g: g
+    b: b
+    a: a
+    unpack: unpack
+    packcolor: packcolor
+  wait:
+    title: 等待 (Wait)
+    content: 等待指定的秒数，换句话说，就是让处理器暂停执行相应的秒数。
+  stop:
+    title: 停止 (Stop)
+    content: |
+      完全停止处理器运行，除了重建或刷新代码外无法以任何方式恢复。如果想暂停处理器，请改用 {code:link:control} 将其禁用。
+    link: '{link:control:#control} enable'
+    control: control
+  end:
+    title: 结尾 (End)
+    content: |
+      结束当前流程。当处理器执行到这一行时，会像到达{link:eoi:#how-processor-run-its-code}一样返回第 0 行，类似于 {code:jump0:jump}。
+    eoi: 指令末尾
+    jump0: jump always 0
+  jump:
+    title: 跳转 (Jump)
+    content: |
+      在满足条件时跳转到处理器中的指定行号。
+      {br}如果条件为真，则跳转到指定行；如果为假，则不跳转（继续执行其下方的指令）。
+    list:
+      equal:
+        title: ==
+        content: 检查两个变量是否相等。
+      not:
+        title: Not
+        content: 逻辑非（不等于），检查两个变量是否不相等。
+      lessThan:
+        title: <
+        content: 小于，检查第一个变量是否小于第二个变量。
+      lessThanEq:
+        title: <=
+        content: 小于等于，检查第一个变量是否小于或等于第二个变量。
+      greaterThan:
+        title: '>'
+        content: 大于，检查第一个变量是否大于第二个变量
+      greaterThanEq:
+        title: '>='
+        content: 大于等于，检查第一个变量是否大于或等于第二个变量
+      strictEqual:
+        title: ===
+        content: |
+          严格相等，通常用于检查是否为 null，示例：
+          {br}0 == null 为 true，而 0 === null 为 false
+      always:
+        title: Always
+        content: 无论条件如何始终跳转
+controlling_units:
+  title: 控制单位
+  list:
+    unit:
+      title: '@unit'
+      content: |
+        任意时刻只能存储 1 个单位，存放的是单位引用，
+        与建筑引用类似，即使单位类型相同，不同单位的引用也互不相同
+        {br} {code:unit:variable} 是处理器在执行 {code:ucontrol:unit} 时所操作的单位，更多说明请见 {link:ucontrol:#unit-control} 章节
+      ucontrol: unit control
+      unit: '@unit'
+    binding:
+      title: 绑定
+      content: |
+        与名称所暗示的不同，{code:ubind:unit} 指令本身并不会真正绑定单位，
+        {code:ucontrol:unit}、{code:uradar:unit}、{code:ulocate:unit} 才是实际绑定单位的指令。
+
+        {br}{code:ubind:unit} 只是获取一个单位的{link:reference:#building-reference}，并将其存入名为 {code:unit:variable} 的变量中
+
+        {br}{img:image/bind.png:mwidth85vw}
+        {img:image/bind2.png:mwidth85vw}
+
+        {br}如果你将鼠标悬停在单位或处理器上，
+        会看到一个黄色方框，显示处理器当前绑定了哪些单位，
+        或该单位被绑定到了哪个处理器，这称为“已绑定（Bound）”。
+        {br}“已绑定”不同于存储在 {code:unit:variable} 变量中。
+        {br}一个处理器可以同时绑定多个单位，但 {code:unit:variable} 变量中同时只能存放一个单位。
+        {br}已绑定的单位意味着处理器现在完全控制了该单位，你无法再使用 RTS 指令向其下达命令，
+        收回单位控制权的唯一方式是手动接管控制（附身），
+        或者通过摧毁处理器、刷新/修改处理器代码来解除绑定；
+        此外，如果单位连续 10 秒没有收到 {code:ucontrol:unit}、{code:uradar:unit} 和 {code:ulocate:unit} 指令，
+        也会自动解除绑定，无论该单位当时是否仍在执行某项任务。
+
+        {br}当前由玩家手动接管控制（附身）的单位也可以被“绑定”，但仅能从中读取数据，无法进行控制。
+      ubind: unit bind
+      ucontrol: unit control
+      uradar: unit radar
+      ulocate: unit locate
+      reference: 引用
+      unit: '@unit'
+    boosting:
+      title: 助推
+      content: |
+        部分地面单位具备助推能力，开启助推后它们可以像空中单位一样飞越地形障碍（只是速度稍慢）。这些单位包括：新星、恒星、耀星和灾星。
+    payload:
+      title: 载荷
+      content: |
+        载荷指的是尚未实际放置在地图上的方块或单位——它们要么正位于传送带上，要么已被其他单位拾取。
+        {br}不过，如果你在它变成载荷之前保存了它的引用，你依然可以从它身上读取属性数据，例如 {code:x:content-name} 和 {code:y:content-name}，只是 {code:dead:content-name} 会返回 true。
+        {br}单位的载荷容量可以在游戏内的信息菜单中查看。
+        {br}示例：3x3 表示该单位可以装载 9 个 1x1 的方块、2 个 2x2 的方块或 1 个 3x3 的方块。
+        {br}对于单位也是同理：战锤的尺寸为 1.25 x 1.25，这意味着作为载荷时它将占用 1.5625 格方块的空间。
+      x: '@x'
+      y: '@y'
+      dead: '@dead'
+  unit_bind:
+    title: 绑定单位 (Unit Bind)
+    content: |
+      绑定 1 个单位，并将其引用存入 {code:unit:variable} 变量。
+      {br}按 {code:type:content-name}（使用 {link:contentname:#contentname}）绑定单位时，会按固定顺序依次绑定。
+      {br}绑定顺序由单位的存活时长决定：最先诞生的存活单位会最先被绑定，最新生成的单位排在最后。
+      {br}当循环执行（即再次运行 {code:unitbind:unit} 指令）时，它会按顺序绑定下一个单位；到达末尾后，又会回到开头重新绑定第一个单位。
+      {br}下面是一个可视化演示：红框表示当前保存在 {code:unit:variable} 变量中的单位。
+      {br}{video:image/vis bind.mp4:mwidth85vw}
+      {br}不用在意第 1、2、3 行指令，它们只是为了避免代码只有 1 条指令，方便更直观地演示绑定过程。
+      {br}假设第一个巨像的引用是 {code:mega1}，当 {code:mega1} 被绑定时，它的引用会存入 {code:unit:variable}，即此时 {code:unit:variable} 的值就是 {code:mega1}；随后的 {code:mega2}、3、4……也依此类推。
+      {br}
+      {br}绑定单位指令也可以直接传入一个保存了单位引用的变量，从而直接绑定那个特定单位。
+      {br}例如 {code:radar:control} 指令可以将扫描到的单位引用输出到一个变量中，你就可以把那个变量交给 {code:ubind:unit} 使用。
+      {br}再比如，在使用 {code:ubind:unit} 绑定某个 {code:type:content-name} 之后，你可以把 {code:unit:variable} 保存到另一个变量里，之后再用那个变量重新绑定该单位。
+    unit: '@unit'
+    type: '@[type]'
+    contentname: 内容名称
+    unitbind: unit bind
+    mega1: mega#1
+    mega2: mega#2
+    radar: radar
+    ubind: ubind
+  unit_control:
+    title: 控制单位 (Unit Control)
+    content: |
+      控制单位指令只会控制存储在 {code:unit:variable} 变量中的{b:one}单位，
+      它并不会控制所有已绑定的单位。
+      {br}之所以看起来像同时控制了所有单位，是因为处理器在循环运行：每次循环执行到 {code:ubind:unit} 时都会绑定一个新的单位并对其发号施令。由于执行速度极快，看上去就像是同时在控制全部单位一样。
+      {br}它也不会在执行下一条 {code:unitcontrol:unit} 指令前等待当前任务完成（例如，发出移动指令后，不要指望后面的指令会等到单位到达目的地才执行）。
+      正如你在上面的演示中所看到的，处理器根本不管你写了什么指令，只会照单全收地逐条执行；它并不聪明，一切逻辑都需要你自己明确指定。
+    one: 一个
+    unit: '@unit'
+    ubind: ubind
+    unitcontrol: Unit control
+    list:
+      move:
+        title: 移动到 (Move)
+        content: |
+          控制单位沿直线移动到指定坐标。
+          该指令一旦执行，即使你立刻删掉它，单位仍会继续前往目标坐标。这类似于即时战略游戏（RTS）的操作方式（按住 Shift 点击并左键点击将单位移动到光标位置）。
+          {br}{img:image/ucontrol move.png:mwidth80vw}
+      approach:
+        title: 靠近 (Approach)
+        content: |
+          与“移动到”类似，但增加了一个半径参数，单位会在到达该半径范围时停下来。
+          {br}{video:image/approach.mp4:mwidth80vw}
+          {br}{img:image/unit control1.png:mwidth80vw}
+      pathFind:
+        title: 敌式寻路 (pathFind)
+        content: |
+          寻路前往指定位置。
+          通常用于地面单位，因为 {code:Move:unit} 只会让单位走直线，地面单位很容易卡在建筑里。
+          如果指定的位置位于建筑内部或无效，单位将不会移动，而是停留在原地。
+        Move: Move
+      autoPathFind:
+        title: 自动寻路 (autoPathFind)
+        content: |
+          自动寻路至最近的敌方核心或敌人出生点。{br}
+          这与标准波次敌人的寻路逻辑相同。
+      idle:
+        title: 待机 (Idle)
+        content: 停止移动，但保持建造/采矿行为（默认状态）。
+      stop:
+        title: 停止 (Stop)
+        content: 停止移动、采矿和建造。
+      boost:
+        title: 助推 (Boost)
+        content: |
+          启用或关闭{link:boosting:#boosting}（布尔值：1 = 开启助推，0 = 关闭助推）。如果处于助推状态的单位当前无法降落（例如正位于方块/建筑上方），则无法关闭助推。
+        boosting: 助推
+      target:
+        title: 瞄准 (Target)
+        content: |
+          向指定坐标位置射击（布尔值：1 = 射击，0 = 停止射击）。
+          {br}{img:image/unit control.png:mwidth80vw}
+      targetP:
+        title: 根据提前量瞄准 (TargetP)
+        content: 与 target 相同，但改为射击一个单位引用，并带有速度预判（提前量）。
+      itemDrop:
+        title: 将物品放入建筑 (ItemDrop)
+        content: |
+          将单位当前携带的物品放入指定位置。
+          {br}{img:image/unit control itemdrop.png:mwidth80vw}
+          {br}{code:to:field} 为一个{link:builref:#building-reference}。
+          {br}{code:amount:field} 为放入的数量。
+          {br}单位必须处于目标方块中心 ({hl:within_range:yel}) 格范围内，否则不会执行任何操作。
+          {br}也可以放入 {code:air:content-name}，这会在任意位置丢弃该物品。
+          {br}如果要放下所有物品，只需填入一个较大的数字，例如 999。
+          {br}单位有 1.5 秒的交互冷却限制，即每 1.5 秒只能取出/放入一次物品。
+        to: to
+        builref: 建筑引用
+        amount: amount
+        within_range: 5.625 + [方块尺寸] / 2
+        air: '@air'
+      itemTake:
+        title: 从建筑取出物品 (ItemTake)
+        content: |
+          从指定建筑取出物品交给单位，单位的物品携带上限可在游戏内的信息菜单中查看。
+          {br}{code:from:field} 为一个{link:builref:#building-reference}。
+          {br}{code:amount:field} 为取出的数量。
+          {br}每个单位同一时间只能携带 1 种物品。
+          {br}单位必须处于目标方块中心 {hl:within_range:yel} 格范围内，否则不会执行任何操作。
+          {br}如果要取出单位所能携带的最大数量，只需填入一个较大的数字，例如 999。
+          {br}单位有 1.5 秒的交互冷却限制，即每 1.5 秒只能取出/放入一次物品。
+        from: from
+        amount: amount
+        builref: 建筑引用
+        within_range: 5.625 + [方块尺寸] / 2
+      payDrop:
+        title: 卸下载荷 (PayDrop)
+        content: |
+          在当前位置卸下{link:payload:#payload}。
+        payload: 载荷
+      payTake:
+        title: 拾取载荷 (PayTake)
+        content: |
+          在当前位置拾取一个方块或单位，并将其转化为{link:payload:#payload}。
+          {br}如果拾取者位置下方有多个方块/单位，它将拾取距离拾取者位置（拾取者的 {code:x:content-name} 和 {code:y:content-name}）最近的那个方块/单位。
+          {br}例如，拾取单位的坐标恰好为 (10, 10)，其下方有 2 个单位分别位于 (9.8, 10) 和 (9.9, 10)，使用 paytake 时将拾取位于 (9.9, 10) 的单位。
+        payload: 载荷
+        x: '@x'
+        y: '@y'
+      payEnter:
+        title: 进入载荷 (PayEnter)
+        content: 降落/进入单位正下方接受载荷的建筑，例如重构厂。
+      mine:
+        title: 采集矿物 (Mine)
+        content: 采集指定坐标位置的矿物；如果超出范围或无法采集，则不执行任何操作。
+      build:
+        title: 建造建筑 (Build)
+        content: |
+          在指定位置建造一个方块，如果超出范围或位置无效则不会执行任何操作
+          {br}{img:image/unit control build.png:mwidth80vw}
+          {br}{code:x:field}、{code:y:field} 是建造位置
+          {br}{code:block:field} 是要建造的方块类型，见{link:contentname:#contentname}
+          {br}{code:rotation:field} 是方块的建造朝向，0 为向右，1 为向上，2 为向左，3 为向下
+          {br}{code:Config:field} 是方块的配置，例如建造分类器时填入 {code:copper:content-name} 会将其设为 {code:copper:content-name}。
+          此外也可以是建筑引用，例如建造处理器时填入 {code:this:content-name} 会将 {code:this:content-name} 处理器的代码复制到新建的处理器中
+        x: x
+        y: y
+        block: block
+        rotation: rotation
+        Config: Config
+        copper: '@copper'
+        this: '@this'
+        contentname: 内容名称
+      getBlock:
+        title: 用坐标获取类型 (getBlock)
+        content: |
+          获取指定位置的方块信息，如果超出范围则输出为 null
+          {br}{img:image/ucontrol getblock.png:mwidth80vw}
+          {br}{code:x:field}、{code:y:field} 是要获取方块的坐标位置
+          {br}{code:type:field} 是输出项，会将方块类型输出到该变量
+          {br}{code:building:field} 是输出项，会将{link:builref:#building-reference}输出到该变量
+          {br}{code:floor:field} 是输出项，会将地表/地板类型输出到该变量
+          {br}
+          {br}getBlock 的有效范围为 max(27.5, [单位射程])
+          {br}即取两者中的较大值
+          {br}
+          {br}使用 getBlock 获取内存元、内存库或逻辑显示屏后，即使单位已离开，你仍然可以向它们写入数据或绘图，
+          这些方块只需要建筑引用即可操作，这意味着你只需获取一次引用，之后就可以解绑或移走单位，
+          你的 {code:building:variable unit} 变量会一直保留，直到你覆盖它或处理器重置。
+          {br}不过，你无法启用/禁用或配置通过 getBlock 获取的建筑，
+        x: x
+        y: y
+        type: type
+        building: building
+        builref: 建筑引用
+        floor: floor
+      within:
+        title: 接近目标？ (Within)
+        content: |
+          检查单位是否位于指定坐标的一定半径范围内。
+          {br}{img:image/unit control within.png:mwidth80vw}
+          {br}{code:x:field}、{code:y:field} 是要检查的目标坐标位置。
+          {br}{code:radius:field} 是检测半径。
+          {br}返回布尔值。
+          {br}{code:result:field} 是检测结果，取值 0 / 1 或 true / false。
+          {br}示例：（图中所示的巨像即为 @unit 变量）
+          {br}{img:image/ucontrol within.png:mwidth80vw}
+          {br}{img:image/vis ucontrol within.png:mwidth80vw}
+          {img:image/vis ucontrol within 1.png:mwidth80vw}
+          {br}在这两种场景中，第一张图的变量 {code:result:variable} 为 true，因为单位位于圆圈范围内；而第二张图为 false，因为单位在圆圈范围外。
+        x: x
+        y: y
+        radius: radius
+        result: result
+      unbind:
+        title: 取消控制 (Unbind)
+        content: 立即{link:unbind:#binding}单位
+        unbind: 取消控制（解控）
+      flag:
+        title: 赋予单位 flag (Flag)
+        content: |
+          赋予单位一个数字标记，本质上是给单位分配一个数字。这个数字除了被读取之外没有其他内置用途，如何使用它完全由你决定。
+          {br}该标记“存放在”单位自身，也就是说即使处理器被摧毁，单位也会永久保留其标记，直到被重新写入。
+          {br}单位的默认标记为 0。
+          {br}每个单位只能存储 1 个数字标记。
+          {br}单个标记能存储的最大整数与{link:intlimit:#integers}有关。
+        intlimit: 整数限制
+      deconstruct:
+        title: 解构 (Deconstruct)
+        content: |
+          {code:ucontrol_deconstruct_0_0_0_0_0:unit}
+          {br}尝试命令 {code:unit:variable} 解构指定坐标处的建筑（前提是该单位位于射程内且具备解构能力）；
+          {br}否则不做任何操作。
+          {br}请注意，如果在世界 / 地图规则设置中禁用了“逻辑单位解构（Logic Unit Deconstruction）”，则此指令将无法生效。
+        ucontrol_deconstruct_0_0_0_0_0: ucontrol deconstruct 0 0 0 0 0
+        unit: '@unit'
+  unit_radar:
+    title: 单位雷达 (Unit Radar)
+    content: |
+      {img:image/unit radar.png:_}
+      {br}{code:Unit_radar:unit} 会在 {code:unit:content-name} 单位的射程范围内搜寻其他单位（射程信息可在游戏内的单位信息面板中查看）。
+      {br}{code:target:field} 是雷达筛选目标类别的过滤条件，enemy 表示仅搜寻敌方单位。
+      {br}{code:order:field} 是排序顺序（升序或降序），只能为 0 或 1。
+      {br}{code:sort:field} 是用于结果排序的指标，distance 表示按距离获取单位。
+      {br}由于 order 为 1，因此获取到的将是距离 {code:unit:content-name} 最近的单位。
+      {br}该指令会将目标单位的引用输出到 {code:result:variable unit}。
+      {br}按 distance（距离）排序时，order 为 1 = 最近，0 = 最远。
+      {br}按 health（生命值）、maxHealth（最大生命值）、armor（护甲）、shield（护盾）排序时，order 为 1 = 最高，0 = 最低。
+    Unit_radar: Unit radar
+    unit: '@unit'
+    target: target
+    order: Order
+    sort: sort
+    result: result
+  unit_locate:
+    title: 单位搜寻 (Unit Locate)
+    content: |
+      搜寻距离单位最近的建筑、矿脉或敌人出生点，无需目标处于单位射程内，但可搜寻的目标类型有限。
+    list:
+      building:
+        title: 建筑 (Building)
+        content: |
+          搜寻指定分组的建筑，此处以核心（core）为例：
+          {br}{img:image/unit locate.png:_}
+          {br}{code:Find:field}：要搜寻的目标类型。
+          {br}{code:group:field}：要搜寻的建筑分组，各分组及其包含的具体建筑可在 {link:building_groups:#building-groups} 中查看。
+          {br}{code:Enemy:field}：是否搜寻敌方建筑；true 表示搜寻敌方建筑，false 表示搜寻友方建筑。
+          {br}{code:outX:field} 与 {code:outY:field}：输出该建筑的坐标。
+          {br}{code:Found:field}：输出是否找到该建筑（即地图中是否存在）；true 表示已找到，false 表示未找到。
+          {br}{code:Building:field}：输出该建筑的引用。如果搜寻的是敌方地块，仅当该建筑位于单位的 {hl:formula:yel} 范围内时才会返回；如果搜寻的是友方地块，则无论距离如何都会返回该建筑；否则返回 null。
+        Find: find
+        group: group
+        TOADD: TO ADD#
+        Enemy: Enemy
+        outX: outX
+        outY: outY
+        Found: Found
+        Building: Building
+        formula: max(27.5, [单位射程])
+        building_groups: 建筑分组
+      ore:
+        title: 矿物 (ore)
+        content: |
+          搜寻指定类型的矿石，此处以 {code:copper:content-name} 为例：
+          {br}{img:image/unit locate 2.png:mwidth80vw}
+          {br}{code:Find:field}：要搜寻的目标类型。
+          {br}{code:Ore:field}：要搜寻的矿石，接收{link:Content_name:#contentname}。
+          {br}{code:outX:field} 与 {code:outY:field}：输出该地块的坐标。
+          {br}{code:Found:field}：输出是否找到该地块（即地图中是否存在）；true 表示已找到，false 表示未找到。
+          {br}可能不会每次都稳定返回最近的单个矿石地块，但始终会返回最近的“矿脉”。
+        copper: '@copper'
+        Find: Find
+        Ore: Ore
+        outX: outX
+        outY: outY
+        Found: Found
+        Content_name: 内容名称
+      spawn:
+        title: 敌人出生点 (spawn)
+        content: 搜寻敌方敌人出生点，可能是一个核心或某个位置。
+      damaged:
+        title: 受损建筑 (Damaged)
+        content: 搜寻友方受损建筑。
+logic_examples:
+  title: 简单逻辑示例
+  content: null
+  list:
+    universal_switch:
+      title: 总控开关
+      content: |
+        {video:image/vis getlink.mp4:_} {img:image/getlink ex.jpg:_}
+        {br} 第 0 行：{link:sensor:#sensor} {code:switch1:variable} 的 @enabled 属性，将状态存入变量 {code:switch:variable}
+        {br} 第 1 行：使用作为{link:incrementing_variable:#incrementing-variable}的 {code:link:variable} 执行{link:getlink:#get-link}
+        {br} 第 2 行：{link:sensor:#sensor} {code:block:variable} 的 @type 属性供后续判断
+        {br} 第 3 行：{link:increment:#incrementing-variable}变量 {code:link:variable}
+        {br} 第 4 行：使用 % 运算符在 {code:link:variable} 达到 @links 时将其重置
+        {br} 第 5 行：如果 {code:type:variable} 为 @switch 则{link:jump:#jump}，确保开关建筑本身不会被控制
+        {br} 第 6 行：将 getlink 返回的 {code:block:variable} 的启用状态{link:control:#control}为 {code:switch:variable}
+      incrementing_variable: 递增变量
+      sensor: 读取属性
+      switch1: switch1
+      switch: switch
+      getlink: 获取连接
+      link: link
+      increment: 递增
+      jump: 跳转
+      type: type
+      control: 控制
+      block: block
+    shuttle_logic:
+      title: 单位搬运逻辑
+      content: |
+        {video:image/vis shuttle.mp4:_}
+        {br} 第 0 行：{link:bind:#unit-bind}一架星辉
+        {br} 第 1 行：{link:locate:#unit-locate}一座己方核心，将其坐标输出到 {code:cx:variable}、{code:cy:variable}，建筑引用输出到 {code:core:variable}
+        {br} 第 2-3 行：使用{link:sensor:#sensor}获取所连接仓库的坐标
+        {br} 第 4 行：从 {code:unit:content-name} {link:sensoring:#sensor} {link:totalItems:#totalitems}，获取单位当前携带的物品数量
+        {br} 第 5 行：条件{link:jump:#jump}，如果单位当前携带的物品数量为 0，则跳转到“移动到核心并拿取物品”
+        {br} 否则跳转到“移动到仓库并放下物品”
+        {br} 第 6-7 行：{link:move:#unit-control-move}到仓库并放下/转移物品
+        {br} 第 8 行：{link:end:#end}，确保“移动到核心”和“移动到仓库”不会在同一轮中同时执行
+        {br} 第 9-10 行：{link:move:#unit-control-move}到核心并从核心拿取 @copper
+        {br}
+        {br} 关键点在于不要让处理器可以“同时”执行 2 条或更多移动指令，换句话说，不要让单位“同时”前往 2 个或更多位置。
+        {br} 应根据条件在“移动到核心”和“移动到仓库”之间二选一。
+      end: 结束
+      bind: 绑定
+      locate: 搜寻
+      cx: cx
+      cy: cy
+      core: core
+      sensor: 读取属性
+      sensoring: 读取
+      totalItems: '@totalItems'
+      unit: '@unit'
+      jump: 跳转
+      move: 移动
+    thorium_reactor_fail_safe:
+      title: 钍反应堆防爆保护
+      content: |
+        第 0 行：使用 {link:incrementing_variable:#incrementing-variable} {code:i:variable} 执行 {link:getlink:#get-link}，并将结果写入 {code:block:variable}
+        {br}第 1 行：{link:sensor:#sensor} {code:block:variable} 中的冷冻液余量，并将结果写入 {code:cryo:variable}
+        {br}第 2 行：{link:compare:#jump} {code:cryo:variable} 是否 >（大于）15；如果成立，{code:fail:variable} 为 true，否则 {code:fail:variable} 为 false
+        {br}第 3 行：将 {code:block:variable} {link:control:#control} 为 {code:fail:variable}，即按 {code:fail:variable} 的值控制钍反应堆；若第 2 行成立，则 {code:fail:variable} 为 true，从而启用钍反应堆
+        {br}第 4 行：{link:incrementing_the_variable:#incrementing-variable} {code:i:variable}
+        {br}第 5 行：使用 % 运算符，在 {code:i:variable} 达到 {code:links:content-name} 时将其重置
+      i: i
+      block: block
+      cryo: cryo
+      fail: fail
+      links: '@links'
+      getlink: 获取连接
+      incrementing_variable: 递增变量
+      sensor: 读取属性
+      compare: 比较
+      control: 控制
+      incrementing_the_variable: 递增变量
+    counter_array:
+      title: '@counter 数组'
+      content: |
+        这个例子比前面的稍微进阶一些，但它非常实用，尤其是在需要同时绑定多个单位（multibind）的时候。假设你已经了解什么是数组，你就可以利用 @counter 变量来模拟数组。
+        {br}
+        {video:image/Counter_Array.mp4:width700}
+        {br}变量“array”现在就是一个数组了。这是一个静态数组，也就是说数组的大小是固定的，不过你可以根据需要随意扩展它的容量。
+    lookup_array:
+      title: 查询数组 (Lookup Array)
+      content: |
+        查询数组（lookup array）是 mlog 中的另一种数组形式，它利用 {code:read:draw} 指令读取处理器中变量值的能力来实现。
+        {br}{video:image/lookup_array.mp4:width800}
+        {br}第 0 行：定义查询数组所需的变量。这里使用 {code:draw:draw}，因为它是单条指令中定义变量数量最高效的指令。刚定义出来的变量值为 null，这没关系，因为我们稍后会自行写入数值。
+        {br}第 1 行：将 {code:i:variable op} 设为 0，这是用于访问数组的索引变量。
+        {br}第 2 行：通过 lookup 从索引变量获取一个内容名称。
+        {br}第 3 行：递增索引变量。
+        {br}第 4 行：获取刚才从 lookup 得到的内容名称所对应的字符串；因为使用 {code:read:draw} 指令读取处理器中的变量时，{code:at:field} 字段的值必须是字符串，而对内容名称读取属性 {code:name:content-name} 即可得到对应的字符串。这将作为我们的数组键名。
+        {br}第 5 行：向数组中索引为 {code:i:variable} 的位置写入一个值，这一步是可选的；在实际使用中，你可以在这里填入任何想存入数组的内容，例如单位引用。
+        {br}第 6 行：利用由索引 {code:i:variable} 推导出的键名字符串，从 {code:this:variable} 处理器（这样就不需要额外的处理器）中读取对应的值。
+        {br}第 7 行：至此查询数组的核心部分就完成了，你可以按需使用数组中的值，这里我们只是将它打印出来。
+        {br}第 8 行：{code:printflush:draw} 输出该值。
+        {br}
+        {br}这种方法也存在缺点，主要是无法在同一个处理器中拥有超过 1 个这样的数组。可以通过将第二个数组的索引偏移一定数值来解决，例如第一个数组使用索引 0-9，如果需要另一个数组，则让第二个数组使用索引 10-20。或者改用其他 lookup 类型，比如液体或单位，它们的长度没有方块那么长。
+      draw: '{link:_draw:#draw}'
+      _draw: draw triangle
+      read: '{link:_read:#read}'
+      _read: read
+      i: i
+      at: at
+      name: '{link:_name:#built_in_variables_full-sensors-name}'
+      _name: '@name'
+      this: '{link:_this:#built-in-variables}'
+      _this: '@this'
+      printflush: '{link:_printflush:#print-flush}'
+      _printflush: printflush
+advanced:
+  title: 进阶
+  writing_in_text_editor:
+    title: 在文本编辑器中编写
+    content: |
+      mlog 本质上就是纯文本，这意味着你可以用任何文本编辑器来编写 mlog，包括记事本。
+      {br}以下是一些能让纯文本编写更轻松的特性：
+      {br}在这些示例中，我将使用安装了“Mindustry Logic”扩展的 Visual Studio Code。
+      {br}
+      {br}目前有一款新的 VS Code mlog 扩展，可在“{link:mindustry_logic_for_vscode:https://marketplace.visualstudio.com/items?itemName=JeanJPNM.mlogls-vscode}”获取，由 JeanJPNM 开发。
+      该扩展为 mlog 提供了真正的语言支持，包括语法高亮、智能提示（IntelliSense）、错误诊断信息等。如果你使用 VS Code 编写代码，推荐试试看。
+    mindustry_logic_for_vscode: Mindustry Logic for VSCode
+    title2: 标签
+    content2: 标签用于替代跳转行号，这样你就可以自由地编写代码，而不必担心跳转目标的行号变动。
+    title3: 注释
+    content3: 将代码导入游戏时，注释会被自动移除。
+    title4: 合并行
+    content4: 你可以使用“;”将多行合并为一行。
+    title5: 制表符与换行符
+    content5: 制表符和换行符在导入游戏时也会被移除，它们只是为了提高代码的可读性。
+    content6: mlog {link:instruction_in_text_form:#text-form-instruction}列表
+    instruction_in_text_form: 文本形式指令
+  transpiler:
+    title: 转译器
+    content: 转译器是一种将某一种编程语言翻译为另一种编程语言的程序。
+  mods:
+    title: 模组
+    content: 这些模组几乎不添加新的游戏内容，它们的目的只是增强逻辑功能体验，而不是扩充新的逻辑指令。
+    list:
+      yr2:
+        title: yr2 Logic Debugger
+        content: |
+          一款常见且广受欢迎的选择，可在游戏内的模组浏览器中找到。
+          {br}这是一个非常全面的模组，大幅增强了逻辑界面的体验，并提供了许多优秀的额外功能，例如：
+        poin1: 实时查看内存元内容
+        poin2: 实时查看处理器的所有变量
+        poin3: 通过一条指向单位的红线实时查看当前绑定的单位
+        poin4: 以及更多实用功能
+      dn:
+        title: Logic Debugger By DeltaNedas
+        content: 可在游戏内的模组浏览器中找到 {br} 功能特性：
+        poin1: 单步调试逻辑指令
+        poin2: 实时查看内存元内容
+        poin3: 实时查看处理器的所有变量
+      dn_extended:
+        title: Logic Debugger Extended
+        content: |
+          由 zxtej 基于 Logic Debugger By DeltaNedas 开发的扩展版本。
+          {br}仓库地址：{link:link:https://github.com/zxtej/ldb}
+        link: https://github.com/zxtej/ldb
+      infinite:
+        title: Infinite/logics
+        content: |
+          提供更快的处理器和世界处理器，其最大 IPT（每刻指令数）可达 600 万（6,000,000），而原版世界处理器仅为 500。
+          {br} 提供更大且无边框的逻辑显示屏。
+          {br} 可在游戏内的模组浏览器中找到。
+      new_console:
+        title: New Console
+        content: 提供优于内置控制台的全新控制台界面。{br} 可在游戏内的模组浏览器中找到。
+      time_control:
+        title: Time Control
+        content: |
+          加速/减速游戏。
+          {br}与逻辑调试器配合使用时，你可以慢动作观察每条指令的执行过程，有助于更好地理解代码的工作原理或进行调试。
+          {br}可在游戏内的模组浏览器中找到。
+  subframe:
+    title: 反线程 / 亚帧同步 (Antithreading / Subframe)
+    content: |
+      利用游戏的更新顺序，将多个处理器强制同步为一个整体运行。
+      {br}游戏在每一帧（指游戏逻辑更新的刻/tick，非画面渲染帧）都会按从左到右、从下到上的顺序更新方块；如果你刚刚放置了方块，这一顺序未必立即生效，重新加载存档即可修正。
+      {br}`wait 1e-3` 或直接写 `wait 0.001` 会让处理器精确等待一帧后再继续执行后面的指令，这同时也取决于你的游戏 FPS。
+      {br}借助这些特性，你可以让多个处理器在同一时间执行指令。
+      {br}这一技巧的使用场景非常有限（我当然并不了解它的每一个细节；我自己用它来让多个处理器同时向同一块逻辑显示屏绘图而不产生闪烁）。
+world_logic:
+  title: 世界逻辑
+  content: |
+    世界处理器是用于控制世界行为的处理器，它拥有普通处理器的所有指令以及额外的世界指令。
+    {br}它们拥有无限连接范围。
+    {br}它们可以连接并控制所有建筑，包括敌方建筑。
+    {br}它们可以绑定并控制所有单位，包括敌方单位。
+    {br}世界处理器的最大 IPT（每刻指令数）为 500，可通过 {code:setrate:wp} 进行设置。
+  setrate: 设置速率 (Set Rate)
+  how_to_get_world_processor:
+    title: 如何获取世界处理器
+    content: |
+      世界处理器是仅限编辑器使用的方块。打开编辑器并选择一张地图——
+      在左上角有一个汉堡菜单按钮 {img:image/hamburger.png:_}，
+      点击它并进入“在游戏中编辑（Edit In-Game）” {img:image/wp.png:_}，世界处理器、
+      世界内存元和世界信息板就会出现在处理器菜单中。
+      不过该模式相当于暂停模式，包括处理器在内的任何逻辑都不会运行；
+      请返回编辑器，重新打开汉堡菜单并改选“测试（Playtest）” {img:image/playtest.png:_}，这样就可以实时编辑并运行处理器了（但无法放置新的世界处理器）。
+      {br}{br}
+      或者，你也可以在编辑器中打开“地图信息（Map info）”，进入“规则（Rules）”，在“资源与建筑（Resources & Building）”一栏中开启“允许编辑世界处理器（Allow Editing World Processors）”。这样即使在编辑器之外也能使用世界处理器。
+      {br}
+      {br}
+      对于没有编辑器权限的地图（例如战役模式），你可以使用控制台（“设置” > “游戏” > “启用控制台”，桌面端按 {code:f8:key} 打开）来启用世界处理器：输入
+      {br}{code:show_wp} 可让世界处理器出现在菜单中，输入
+      {br}{code:enable_testing} 则允许你编辑它们
+      （即让地图进入测试模式）。这本质上与前一种方法相同，只是改用控制台操作而已。不过要注意，当你退出该地图时，游戏会误以为你处于编辑器中，从而把你退回编辑器且不保存任何更改；
+      好在自动保存仍然有效，因此你可能需要调低自动保存间隔，或者在退出地图前先输入：
+      {br}{code:disable_testing} 来关闭测试模式。
+      {br}{br}
+    show_wp: Blocks.worldProcessor.buildVisibility = BuildVisibility.shown
+    enable_testing: Vars.state.playtestingMap=Vars.state.map
+    disable_testing: Vars.state.playtestingMap=null
+    f8: F8
+    mod: mod
+  query:
+    title: 范围查询 (Query)
+    content: |
+      查询指定区域内的单位/建筑。
+      {br}{img:image/query.png:_}
+      {br}{code:circle:variable wp} 区域模式，可选 circle（圆形）或 rect（矩形），用于决定查询区域的形状，并获取该区域内的所有单位/建筑（取决于查询模式）。
+      {br}{code:unit:variable wp} 查询模式，可选 unit（单位）或 building（建筑）。
+      {br}{code:team:field} 队伍筛选，仅获取该队伍的对象；填 null 则获取所有队伍。
+      {br}{code:x:field} 要查询的 X 坐标。
+      {br}{code:y:field} 要查询的 Y 坐标。
+      {br}{code:radius:field}（圆形模式下）以 {code:x:field} {code:y:field} 为圆心的圆形区域半径。
+      {br}{code:width:field}（矩形模式下）以 {code:x:field} {code:y:field} 为左下角的矩形区域宽度。
+      {br}{code:height:field}（矩形模式下）以 {code:x:field} {code:y:field} 为左下角的矩形区域高度。
+      {br}获取指定区域内的所有单位/建筑引用，并以索引列表的形式存入 {code:_queries:variable} 变量，索引从 {hl:_0:yel} 开始。
+      {br}可以使用 {code:read:draw} 从 {code:_queries:variable} 中读取引用：在第二个字段填入 {code:_queries:variable}，在 {code:at:field} 字段填入索引。
+      {br}返回常规的单位/建筑{link:reference:#building-reference}。
+    circle: circle
+    unit: unit
+    team: team
+    radius: radius
+    width: width
+    height: height
+    x: x
+    y: y
+    _queries: '@queries'
+    _0: '0'
+    read: '{link:_read:#read}'
+    _read: read
+    at: at
+    reference: 引用
+  get_block:
+    title: 获取地块 (Get block)
+    content: 获取指定坐标处的地块信息
+    content2: |
+      {code:result:field} 输出结果
+      {br}{code:get:field} 要获取的内容，可以是：
+      {br}{span:codefloorfield_get_the_floor_name_of_the:spin}
+      {br}{code:at:field} 分别为 x 和 y 坐标
+    result: result
+    get: get
+    floor: floor
+    ore: ore
+    block: block
+    building: building
+    at: at
+    codefloorfield_get_the_floor_name_of_the: |
+      {code:floor:field} 获取指定坐标的地表名称
+      {br}{code:ore:field} 获取指定坐标的矿石名称
+      {br}{code:block:field} 获取指定坐标的方块名称
+      {br}{code:building:field} 获取指定坐标的建筑引用
+  set_block:
+    title: 设置地块 (Set Block)
+    content: 在指定坐标处设置地块
+    content2: |
+      {code:set:field} 设置类型，可选值如下：
+      {br}{span:codefloorfield_set_the_floor_to_the_spec:spin}
+      {br}{code:to:field} 要设置的地块内容名称，名称可在{link:environment:#environment}中查看
+      {br}{code:at:field} 分别为 x 和 y 坐标
+      {br}{code:team:field} 方块所属队伍，可填入队伍名称或 0 - 255 之间的数字
+    set: set
+    floor: floor
+    ore: ore
+    block: block
+    to: to
+    at: at
+    team: team
+    environment: 环境
+    codefloorfield_set_the_floor_to_the_spec: |
+      {code:floor:field} 在指定坐标处将地板设置为指定名称
+      {br}{code:ore:field} 在指定坐标处将矿脉设置为指定名称
+      {br}{code:block:field} 在指定坐标处将方块设置为指定名称
+  spawn_unit:
+    title: 生成单位 (Spawn Unit)
+    content: 在指定坐标处生成单位
+    content2: |
+      {code:result:field} 输出结果，即单位引用
+      {br}{code:spawn:field} 要生成的单位内容名称，名称可在{link:units:#units}中查看
+      {br}{code:at:field} 分别为 x 和 y 坐标
+      {br}{code:team:field} 生成单位所属的队伍，可填入队伍名称或 0 - 255 之间的数字
+      {br}{code:rot:field} 旋转角度，即单位生成时的朝向（单位为度），参考：360/0 为向右，90 为向上
+    result: result
+    spawn: spawn
+    at: at
+    team: team
+    rot: rot
+    units: 单位
+  apply_status:
+    title: 施加状态 (Apply Status)
+    content: 向单位施加状态效果
+    content2: |
+      {code:apply:field} 或 {code:clear:field}，决定是施加还是清除该状态效果
+      {br}{code:wet:field} 要施加到单位的状态效果
+      {br}{code:to:field} 目标单位，即单位引用
+      {br}{code:for:field} 状态的持续时间
+    apply: apply
+    clear: clear
+    wet: wet
+    to: to
+    for: for
+  weather_sense:
+    title: 检查天气 (Weather Sense)
+    content: |
+      检查当前天气是否为指定天气类型，返回布尔值。
+      {br}{img:image/weather_sense.png:_}
+      {br}{code:weather:field}：要检查的天气类型。
+    weather: weather
+  weather_set:
+    title: 设置天气 (Weather Set)
+    content: |
+      将当前天气状态设置为指定类型。
+      {br}{img:image/weather_set.png:_}
+      {br}{code:weather:field}：要为地图设置的天气类型。
+    weather: weather
+  spawn_wave:
+    title: 生成波次 (Spawn Wave)
+    content: '{span:TOADD:toadd}'
+    TOADD: TO ADD
+  set_rule:
+    title: 设置规则 (Set Rule)
+    content: 设置游戏规则，这与地图编辑器中的游戏设置相同。
+    content2: |
+      currentWaveTime
+      {br}{span:change_the_current_wave_timer_in_seconds:spin}
+      {br}waveTimer
+      {br}{span:TOADD:toadd}
+      {br}waves
+      {br}{span:TOADD:toadd}
+      {br}wave
+      {br}{span:set_wave_number:spin}
+      {br}waveSpacing
+      {br}{span:change_the_timer_for_the_next_wave_in_se:spin}
+      {br}waveSending
+      {br}{span:TOADD:toadd}
+      {br}attackMode
+      {br}{span:TOADD:toadd}
+      {br}enemyCoreBuildRadius
+      {br}{span:set_how_large_the_radius_of_the_no_build:spin}
+      {br}dropZoneRadius
+      {br}{span:set_how_large_the_annihilation_radius_ar:spin}
+      {br}unitCap
+      {br}{span:set_the_cap_of_unit_that_can_be_construc:spin}
+      {br}mapArea
+      {br}{span:set_the_size_of_the_playable_field_in_th:spin}
+      {br}lightning
+      {br}{span:boolean_whether_to_enable_lightning_or_n:spin}
+      {br}ambientLight
+      {br}{span:set_the_dark_part_of_light_colors_in_oth:spin}
+      {br}cangameover
+      {br}
+      {br}solarMultiplier
+      {br}{span:set_the_multiplier_solar_panels_produce_:spin}
+      {br}dragMultiplier
+      {br}
+      {br}ban
+      {br}
+      {br}unban
+      {br}
+      {br}unitBuildSpeed
+      {br}{span:set_the_build_speed_of_units:spin}
+      {br}unitMineSpeed
+      {br}{span:set_the_mine_speed_of_units:spin}
+      {br}unitHealth
+      {br}{span:set_the_multiplier_of_unit_health_does_n:spin}
+      {br}unitCost
+      {br}{span:set_multiplier_of_unit_construction_cost:spin}
+      {br}unitDamage
+      {br}{span:set_the_multiplier_of_unit_damage:spin}
+      {br}blockHealth
+      {br}{span:set_the_multiplier_of_block_health:spin}
+      {br}blockDamage
+      {br}{span:set_the_multiplier_of_block_damage_turre:spin}
+      {br}rtsMinWeight
+      {br}{span:TOADD:toadd}
+      {br}rtsMinSquad
+      {br}{span:TOADD:toadd}
+    TOADD: TO ADD
+    x: x
+    y: y
+    width: width
+    height: height
+    damage_calculation: 伤害计算
+    change_the_current_wave_timer_in_seconds: 修改当前波次的倒计时（单位：秒）
+    set_wave_number: 设置波次编号
+    change_the_timer_for_the_next_wave_in_se: 修改下一波次的间隔时间（单位：秒）
+    set_how_large_the_radius_of_the_no_build: 设置敌方核心周围禁建区的半径
+    set_how_large_the_annihilation_radius_ar: 设置敌方敌人出生点周围湮灭区（即死区）的半径
+    set_the_cap_of_unit_that_can_be_construc: 设置可建造的单位上限
+    set_the_size_of_the_playable_field_in_th: |
+      设置地图 / 区块中可游玩区域的大小
+      {br}从左下角开始计算
+      {br}{code:x:field} 与 {code:y:field} 为相对于 0,0 的偏移量
+      {br}{code:width:field} 与 {code:height:field} 为从偏移量开始计算的地图尺寸
+    boolean_whether_to_enable_lightning_or_n: 布尔值，决定是否启用光照；若禁用，地图中所有区域（实心墙体除外）都将完全明亮
+    set_the_dark_part_of_light_colors_in_oth: 设置光照颜色中的“暗部”，换句话说就是改变阴影的颜色
+    set_the_multiplier_solar_panels_produce_: 设置太阳能板的发电倍率
+    set_the_build_speed_of_units: 设置单位的建造速度
+    set_the_mine_speed_of_units: 设置单位的采矿速度
+    set_the_multiplier_of_unit_health_does_n: |
+      设置单位生命值倍率；这实际上并不会改变单位的最大生命值，而是提高其抗性，
+      实际受到的伤害 =（受到的伤害 / unitHealth）
+      关于“受到的伤害”请查看{link:damage_calculation:#damage-calculation}
+    set_multiplier_of_unit_construction_cost: 设置单位造价倍率
+    set_the_multiplier_of_unit_damage: 设置单位伤害倍率
+    set_the_multiplier_of_block_health: 设置方块生命值倍率
+    set_the_multiplier_of_block_damage_turre: 设置方块伤害倍率（炮塔、爆炸等）
+  flush_message:
+    title: 显示消息 (Flush Message)
+    content: 将文本缓冲区中的内容显示在玩家屏幕上，会等待上一条消息显示完毕后再显示。
+    content2: |
+      {br}{br}{code:announce:field}（显示在屏幕中央）
+      {br}{img:image/message.png:_}
+      {br}{br}{code:notify:field}（显示在屏幕顶部）
+      {br}{img:image/message 3.png:_}
+      {br}{br}{code:toast:field}
+      {br}{img:image/message 4.png:_}
+      {br}{br}{code:mission:field}
+      {br}{img:image/message 2.png:_}
+      {br}{br}- 新增字段 {code:success:field}
+    announce: announce
+    notify: notify
+    toast: toast
+    mission: mission
+    success: success
+  cutscene:
+    title: 镜头控制 (Cutscene)
+    content: |
+      操控游戏镜头，处于该模式下玩家无法移动或进行交互。
+      {br}镜头控制本身没有持续时间，会一直保持，直到执行 {code:cutscene_stop:wp} 为止。
+      {br}{span:codepanfield_moves_the_camera_to_the_spe:spin}
+    cutscene_stop: cutscene stop
+    pan: pan
+    zoom: zoom
+    stop: stop
+    codepanfield_moves_the_camera_to_the_spe: |
+      {code:pan:field} 以指定速度将镜头平移至指定坐标。
+      {br}{code:zoom:field} 缩放镜头，取值范围为 0 到 1；虽然可以填更大的值，但会受到游戏本身的限制（与你手动缩放镜头的上下限相同）。如果未与 {code:pan:field} 配合使用，则默认会缩放到 (0, 0) 坐标处。
+      {br}{code:stop:field} 停止之前的镜头控制。
+  effect:
+    title: 粒子效果 (Effect)
+    content: |
+      在地图世界中显示一个粒子效果，你可以点击 `warn` 查看所有可用的效果。
+      {br}{span:TOADD:toadd}
+    TOADD: TOADD
+  explosion:
+    title: 爆炸效果 (Explosion)
+    content: |
+      {img:image/v8_explosion.png:mwidth85vw}
+      {br}制造一次爆炸。
+    content2: |
+      {code:team:field} 爆炸所属的队伍，爆炸不会伤害友方建筑
+      {br}{code:x:field} {code:y:field} 创建爆炸的坐标
+      {br}{code:radius:field} 爆炸范围，超出此半径的建筑不会受到伤害
+      {br}{code:damage:field} 爆炸造成的伤害
+      {br}{code:air:field} 是否对空造成伤害，true 表示伤害空中目标（空中单位、升空单位等）
+      {br}{code:ground:field} 是否对地造成伤害，true 表示伤害地面目标（地面单位、建筑等）
+      {br}{code:pierce:field} 是否穿透建筑；若为 false，则爆炸与建筑之间需要有视线连通，被遮挡的建筑不会受到伤害
+      {br}{code:effect:field} 是否显示爆炸的视觉效果
+    team: team
+    x: x
+    y: y
+    radius: radius
+    damage: damage
+    air: air
+    ground: ground
+    pierce: pierce
+    effect: effect
+  set_rate:
+    title: 设置速率 (Set Rate)
+    content: 设置处理器的运行速度，单位为每 tick（游戏刻）执行的指令数，1 秒 = 60 tick。
+  fetch:
+    title: 获取对象 (Fetch)
+    content: |
+      按索引获取 {code:unit:field}/{code:player:field}/{code:core:field}/{code:building:field}，
+      并将其引用输出到 {code:result:variable}。
+      {br}或者使用 {code:unitcount:field}/{code:playercount:field}/{code:corecount:field}/{code:buildcount:field}，
+      {br}获取它们各自在地图上的总数量（存活/现存）。
+    unit: unit
+    player: player
+    core: core
+    building: building
+    result: result
+    unitcount: unitCount
+    playercount: playerCount
+    corecount: coreCount
+    buildcount: buildCount
+    content2: |
+      {code:team:field} 指定要获取哪支队伍的对象，使用内容名称，例如 {code:sharded:content-name}
+      {br}{code:item:field} 索引值，从 0 开始，0 表示第一个对象
+      {br}{br}当某个对象被销毁时，最后一个对象的索引会填补被销毁对象的索引。
+      {br}例如：你有 10 条编号为 1–10 的传送带，若 #5 传送带被拆除，
+      {br}#10 传送带就会变成 #5，之后新建的传送带则会成为 #10。
+    team: team
+    sharded: '@sharded'
+    item: '#'
+  sync:
+    title: 网络同步 (Sync)
+    content: 在所有设备之间同步一个变量。主要用于多人游戏，以避免出现不同步问题。
+  set_flag:
+    title: 设置 flag (Set Flag)
+    content: |
+      设置一个全局 flag（全局变量），其值只能为 0 或 1（true 或 false）。
+      {br}flag 名称需要用 ` " ` 括起来。
+      {br}该 flag 可以在地图中的任何位置通过 {code:get_flag:wp} 指令读取。
+    get_flag: get flag
+  get_flag:
+    title: 获取 flag (Get Flag)
+    content: |
+      读取由 {code:set_flag:wp} 创建的 flag（变量），
+      {br}获取该 flag 的内容，
+      {br}并将结果写入 {code:result:variable} 变量。
+    set_flag: set flag
+    result: result
+  set_prop:
+    title: 设置属性 (Set Prop)
+    content: |
+      {img:image/set prop.png:mwidth85vw}
+      {br}设置单位或建筑的属性
+      {code:of:field} 单位/建筑引用
+      {br}{code:to:field} 目标值
+      {br}{span:TOADD:toadd}
+    TOADD: TOADD
+    of: of
+    to: to
+    list:
+      x:
+        title: '@x'
+        content: 设置对象的 x 坐标
+      y:
+        title: '@y'
+        content: 设置对象的 y 坐标
+      velocityx:
+        title: '@velocityX'
+        content: 设置对象在 x 轴上的速度
+      velocityy:
+        title: '@velocityY'
+        content: 设置对象在 y 轴上的速度
+      rotation:
+        title: '@rotation'
+        content: 设置对象的旋转角度，遵循 Mindustry 角度系统
+      speed:
+        title: '@speed'
+        content: 设置对象的最大速度
+      armor:
+        title: '@armor'
+        content: null
+      health:
+        title: '@health'
+        content: 设置对象的当前生命值（非最大生命值）
+      shield:
+        title: '@shield'
+        content: null
+      team:
+        title: '@team'
+        content: null
+      flag:
+        title: '@flag'
+        content: null
+      totalpower:
+        title: '@totalPower'
+        content: null
+      payloadtype:
+        title: '@payloadType'
+        content: null
+      bullettime:
+        title: '@bulletTime'
+        content: null
+      bulletlifetime:
+        title: '@bulletLifetime'
+        content: null
+  play_sound:
+    title: 播放音效 (Play Sound)
+    content: |
+      {img:image/play sound.png:_}
+      {br}从游戏音效（sfx）中播放声音，包含游戏内所有的 .ogg 文件，可在 sounds 文件夹中找到。
+      {br}{code:volume:field} 控制播放声音的音量。
+      {br}{code:pitch:field} 改变播放声音的音高。
+      {br}计算公式为：pitch = 2 ^ ([半音变化] / 12)。
+      {br}例如 @sfx-press 的音调为 c4，要将其升至 c5（升高 12 个半音）：
+      {br}2 ^ (12 / 12) = 2
+      {br}或 c6：2 ^ (24 / 12) = 4
+      {br}或 c3：2 ^ (-12 / 12) = 0.5
+      {br}{code:pan:field} 将声音向左或向右声道偏移
+      {br}{code:limit:field} 若为 true，当同一帧内已播放过该音效时阻止重复播放，避免出现刺耳爆音
+    volume: volume
+    pitch: pitch
+    pan: pan
+    limit: limit
+  make_marker:
+    title: 创建地图标记 (Marker)
+    content: |
+      创建一个地图标记 (Marker)。
+      {br}Marker 是地图上用于向玩家展示内容的实体。例如，当你框选单位（Shift + 拖拽点击）时，单位周围会出现一个菱形框，这就是一个 Marker；当你命令单位移动时出现的路径线，也属于 Marker；新手教程开头的悬浮文字同样是 Marker。
+      {br}
+      {br}{code:id:field} 是 Marker 的数字编号，ID 为 32 位有符号整数，取值范围为 -2147483648 到 2147483647；超出此范围的数值会被限制在该边界内。
+      {br}例如，2147483647 和 2147483648 都会被视为 2147483647。
+      {br}不过请注意，Marker 的总数量上限为 20,000 个。
+      {br}
+      {br}上述由游戏自身创建的 Marker 不会与玩家创建的 Marker 相互干扰。
+      {br}目前 {code:replace:field} 参数存在一个 bug，可能会错误地替换掉指定 ID 以外的其他 Marker。
+      {br}
+      {br}{code:x:field}、{code:y:field}
+      {br}Marker 的位置坐标，以 Marker 的中心作为原点。
+      {br}
+      {br}{code:replace:field} 决定此 Marker 是否替换先前具有相同 ID 的已有 Marker。
+      {br}建议保持为 false 即可。
+      {br}
+      {br}{code:shapetext:field}
+      {br}一个上方带有文本的矩形图形。
+      {br}
+      {br}{code:point:field}
+      {br}一个不断扩散的红色圆圈。
+      {br}
+      {br}{code:shape:field}
+      {br}一个矩形图形。
+      {br}
+      {br}{code:text:field}
+      {br}一段带有半透明黑色背景的文本。
+      {br}
+      {br}{code:line:field}
+      {br}一条直线。
+      {br}
+      {br}{code:texture:field}：创建一个用于显示纹理（Texture）的 Marker。
+      {br}初始状态下不可见，直到使用 {code:setmarker_texture:wp} 定义其纹理。
+      {br}纹理可以是游戏内任何可用的贴图资源。
+      {br}
+      {br}{code:quad:field}：四边形（即 4 条边的多边形）。
+      {br}一个四边形拥有 4 个顶点和 4 条边。
+      {br}每个顶点的位置都可以通过 {code:setmarker_posi:wp} 进行设置。
+      {br}初始纹理为纯白色，可使用 {code:setmarker_texture:wp} 指定纹理，
+      {br}随后还需通过 {code:setmarker_uvi:wp} 进一步定义纹理在四边形内的映射位置。
+    id: id
+    replace: replace
+    x: x
+    y: y
+    shapetext: shapeText
+    point: point
+    shape: shape
+    text: text
+    line: line
+    texture: Texture
+    setmarker_texture: setmarker texture
+    quad: Quad
+    setmarker_posi: setmarker posi
+    setmarker_uvi: setmarker uvi
+  set_marker:
+    title: 设置地图标记 (Marker)
+    content: |
+      {img:image/v8_setmarker.png:_}
+      {br}设置指定 id 的 Marker 属性。
+      {br}{br}在 {code:setmarker:wp} 的任意字段中填入 {code:null}，并{b:not}会将其改为 0，而是会保留该 Marker 原先的数值。
+      {br}
+      {br}{code:remove:field}
+      {br}移除该 Marker
+      {br}
+      {br}{code:world:field}
+      {br}
+      {br}
+      {br}{code:minimap:field}
+      {br}
+      {br}
+      {br}{code:autoscale:field}
+      {br}根据玩家镜头缩放比例自动缩放 Marker 的大小
+      {br}
+      {br}{code:pos:field}
+      {br}重新定位 Marker 的位置
+      {br}
+      {br}{code:endpos:field}
+      {br}用于设置 {code:line:field} Marker 另一端的位置
+      {br}
+      {br}{code:drawlayer:field}
+      {br}设置 Marker 所在的绘制图层；数值越大，越会覆盖在数值较小的对象上方
+      {br}如果你熟悉编程，这有时也被称为“z-index”
+      {br}
+      {br}{code:color:field}
+      {br}设置 Marker 的颜色
+      {br}
+      {br}{code:radius:field}
+      {br}
+      {br}
+      {br}{code:stroke:field}
+      {br}
+      {br}
+      {br}{code:rotation:field}
+      {br}
+      {br}
+      {br}{code:shape:field}
+      {br}
+      {br}
+      {br}{code:arc:field}
+      {br}
+      {br}
+      {br}{code:flushtext:field}
+      {br}
+      {br}
+      {br}{code:fontsize:field}
+      {br}
+      {br}
+      {br}{code:textheight:field}
+      {br}
+      {br}
+      {br}{code:labelflags:field}
+      {br}
+      {br}
+      {br}{code:texture:field}：设置 Marker 的纹理贴图。
+      {br}{code:printflush:field} 参数为布尔值：
+      {br}当为 true 时，会使用文本缓冲区中的内容作为名称；
+      {br}否则使用 {code:name:field} 参数。
+      {br}名称可以是游戏内容名称，例如 {code:router:content-name} 或 {code:surgealloy:content-name}；如果不生效，请改用文件名。
+      {br}也可以直接使用文件名，例如 {code:itemcopper} 或 {code:spritesnoisepng}；
+      {br}使用文件名时，必须严格按照上述格式书写（包含引号），而{b:not_like} {code:spritesnoisepng} 或 {code:spritesnoisepng2}。
+      {br}文件名可在以下位置查阅：{link:httpsgithubcomanukenmindustrytreemasterc:https://github.com/Anuken/Mindustry/tree/master/core/assets-raw/sprites}
+      {br}
+      {br}{code:name:field} 参数现在也支持建筑引用，因此你可以通过将逻辑显示屏的建筑引用填入 {code:name:field} 参数，把 Marker 的纹理设置为逻辑显示屏的内容，例如 {code:setmarker_texture_0_0_display1_0:wp}。
+      {br}内容是实时同步的，这意味着如果逻辑显示屏的内容发生变化，Marker 的纹理也会实时改变。
+      {br}
+      {br}{code:texturesize:field}
+      {br}
+      {br}
+      {br}{code:posi:field}，设置四边形（quad）各顶点的位置，坐标为世界 x、y 坐标
+      {br}索引范围为 0-3
+      {br}每个索引代表一个顶点
+      {br}
+      {br}{code:uvi:field}，设置纹理各顶点相对于四边形的位置（带索引的 UV 映射）
+      {br}索引范围为 0-3
+      {br}每个索引代表一个顶点，示例：
+      {br}#0 (0,0)
+      {br}#1 (1,0)
+      {br}#2 (1,1)
+      {br}#3 (0,1)
+      {br}这会把纹理的各个顶点精确放置在四边形顶点所在的位置，也就是说纹理会随四边形的形状拉伸或变形
+      {br}
+      {br}{code:colori:field}，与 uvi 类似；如果将不同索引设为不同颜色，颜色会在各顶点之间产生渐变
+      {br}索引范围为 0-3
+      {br}每个索引代表一个顶点，示例：
+      {br}#0 (0,0)
+      {br}#1 (1,0)
+      {br}#2 (1,1)
+      {br}#3 (0,1)
+      {br}
+      {br}{code:color:field}，更改 Marker 的颜色。
+      {br}color 仅对 Marker 进行着色（tint），
+      {br}这意味着对于本身已有颜色的 Marker，例如将纹理的颜色设为白色不会产生影响，它仍会显示为原始纹理颜色；
+      {br}由于四边形本身没有颜色，因此它会完全呈现为所指定的颜色。
+      {br}{br}{span:TOADD:toadd}
+    setmarker: setmarker
+    remove: remove
+    world: world
+    minimap: minimap
+    autoscale: autoscale
+    pos: pos
+    endpos: endPos
+    drawlayer: drawLayer
+    color: color
+    radius: radius
+    stroke: stroke
+    rotation: rotation
+    arc: arc
+    flushtext: flushText
+    fontsize: fontSize
+    textheight: textHeight
+    labelflags: labelFlags
+    printflush: printFlush
+    name: name
+    router: '@router'
+    surgealloy: '@surge-alloy'
+    itemcopper: '"item-copper"'
+    spritesnoisepng: sprites/noise.png
+    spritesnoisepng2: '@sprites/noise.png'
+    setmarker_texture_0_0_display1_0: setmarker texture 0 0 display1 0
+    texturesize: textureSize
+    posi: posi
+    uvi: uvi
+    colori: colori
+    httpsgithubcomanukenmindustrytreemasterc: https://github.com/Anuken/Mindustry/tree/master/core/assets-raw/sprites
+    not: 不会
+    not_like: 而不是像
+    null: 'null'
+    line: line
+    shape: shape
+    texture: Texture
+  locale_print:
+    title: 本地化输出 (Locale Print)
+    content: |
+      将地图本地化语言包中的某项属性输出到文本缓冲区，
+      通过根据玩家所选语言显示对应的本地化文本，即可制作多语言地图。
+      {br}本地化语言包可在地图编辑器中访问：{code:map_info} -> {code:locale_bundles}
+      {br}{img:image/localeprint.png:_}
+      {br}在左侧添加所需的语言，每种语言可以拥有不同的属性；点击右侧的 {code:add} 即可添加属性。
+      {br}每个属性包含一个名称和一个值。名称就是你在 {code:locale_print:wp} 指令中填写的内容，随后 {code:locale_print:wp} 指令会根据玩家的语言获取该属性的值，并将其放入文本缓冲区，之后即可像平常一样通过 {code:print_flush:draw} 刷新输出。
+      {br}
+      {br}例如，如果你在英语中有一个名为 {code:welcome} 的属性，就可以执行 {code:locale_print_welcome:wp}，这会把 {code:welcome} 的属性值放入处理器的文本缓冲区。如果玩家的语言是英语，这里就会输出 {code:welcome_this_text_will_appear_for_player}。
+      {br}
+      {br}创建新属性时，它通常会自动复制到你添加的所有语言中，除非你在本地化语言包菜单顶部关闭了 {code:apply_changes_to_all_locales:field}。
+      如果某种语言缺少其他语言已有的属性，那么拥有该属性的语言里的这一项会显示黄色边框，表示你选中的语言列表中存在缺少该名称属性的语言。此时如果尝试对其执行 {code:locale_print:wp}，它会默认回退使用英语中的属性值；如果英语中也没有该属性，则会输出 {code:localename}。
+      {br}属性上的蓝色边框表示该属性的值在不同语言之间是相同的。
+      {br}下面是一个示例：
+      {br}{img:image/localeprintexample.png:_}
+      {br}
+      {br}属性值支持与普通 {code:print:draw} 相同的格式，例如占位符 {code:placeholders}、颜色标签 {code:red} 以及换行符 {code:n}。
+      {br}
+      {br}对于移动设备，你可以在属性名称末尾加上 {code:mobile}，例如 {code:welcomemobile}。如果玩家使用的是移动设备，{code:locale_print_welcome:wp} 指令会优先查找以 {code:mobile} 结尾的属性并显示它；如果不存在，则会改用普通的 {code:welcome} 属性。
+    map_info: 地图信息 (Map Info)
+    locale_bundles: 本地化语言包 (Locale Bundles)
+    add: 添加 (add)
+    locale_print: locale print
+    print_flush: print flush
+    welcome: welcome
+    locale_print_welcome: locale print "welcome"
+    welcome_this_text_will_appear_for_player: Welcome（此文本将显示给使用英语的玩家）
+    apply_changes_to_all_locales: 将更改应用到所有语言 (Apply Changes To All Locales)
+    print: print
+    red: '[red]'
+    n: \n
+    mobile: .mobile
+    welcomemobile: welcome.mobile
+    localename: ???{name}???
+    placeholders: '{0}'
+bleeding_edge:
+  title: 前沿版 (Bleeding Edge / BE 版)
+  content: |
+    前沿版（Bleeding Edge）是 Mindustry 的最新测试版本，类似于抢先体验版或 Beta 测试版。
+    {br}BE 版本可在 {link:httpsgithubcomanukenmindustrybuilds:https://github.com/Anuken/MindustryBuilds} 查看和下载。
+    {br}更多信息请参阅 {link:cardillan:https://github.com/cardillan/mindcode/wiki/Changes-to-Mindustry-Logic} 的 GitHub Wiki。
+  TOADD: TOADD
+  httpsgithubcomanukenmindustrybuilds: https://github.com/Anuken/MindustryBuilds
+  cardillan: Cardillan
+  title2: '{delete:2}'
+extras:
+  title: 补充与杂项
+  content: 这里收集了一些极少数人可能会遇到的冷门问题。
+  mindustry_coordinate_system:
+    title: Mindustry 坐标系
+    content: |
+      与传统笛卡尔坐标系将坐标点放在网格交点（方块边缘）不同，Mindustry 选择将方块的正中心作为该坐标的中心点。
+      {br}{img:image/coordinate system.png:_}
+      {br}游戏本质上仍使用笛卡尔坐标系，只是整体偏移了 0.5。
+      {br}此外，游戏默认将 (0, 0) 设在世界的最左下角，这意味着所有战役模式地图以及大多数自定义地图（编辑器中可自定义坐标偏移）的可游玩区域坐标始终为正数。
+  configure_turns_to_config:
+    title: '{hl:configure:aq} 会自动变为 {hl:config:aq}'
+    content: |
+      在 v6 中，{hl:config:aq} 属性曾被重命名为 {hl:configure:aq}。为了保持对旧代码的向后兼容性，
+      游戏会自动将 {hl:configure:aq} 替换为 config。
+      {br}如果你把它用作变量名，逻辑依然可以正常运行，只是无法再保留“{hl:configure:aq}”这个词了。
+      {br}这一规则在游戏内直接编写和从文本导入时均适用。
+    config: config
+    configure: configure
+  you_cannot_spawn_scathe_missile:
+    title: '{delete:1:0}'
+    content: |
+      若要生成一枚创伤 (Scathe) 导弹，你需要先生成一个能够搭载载荷的单位，然后使用 {code:setprop:wp} 与 {code:scathemissle:content-name} 将该单位的载荷设为创伤 (Scathe) 导弹，接着让该单位放下载荷，最后击毁该单位。
+      {br}你也可以通过 setprop 修改创伤 (Scathe) 导弹的属性。
+      {br}使用 {code:fetch:wp} 并将 `unit` 参数设为 {code:scathemissile:content-name}，即可获取创伤 (Scathe) 导弹的引用。
+      {br}随后将该引用传入 {code:setprop:wp} 指令，就能设置导弹的各项属性。
+    setprop: setprop
+    scathemissle: '@scathe-missle'
+    fetch: fetch
+    scathemissile: '@scathe-missile'
+  modded_items_and_draw_image:
+    title: 模组物品与绘制图像 (draw image)
+    content: 游戏不会为模组物品生成逻辑图标，这意味着你无法使用 draw image 指令将其绘制出来。
+  ai_chatbot_doenst_understand_mlog:
+    title: AI 聊天机器人并不理解 Mlog
+    content: |
+      像 ChatGPT / Copilot / Aria 这类 AI 聊天机器人无法编写也不理解 Mlog；据我所知，目前还没有哪个 AI 能够可靠地辅助你编写 Mlog。
+  getting_unit_cap:
+    title: 获取单位上限
+    content: |
+      目前还没有一种能够稳定获取单位上限的方法，但存在变通方案。假设默认单位上限未被修改，你可以统计地图上有多少座核心以及各自的类型；只要知道这两项信息，将所有核心的“最大活跃单位数”相加即可得出单位上限。
+      初代核心的单位上限为 8，进阶核心为 16，终极核心为 24，这些信息都可以在游戏内的详情菜单中查看。
+      {br}不过在{link:be_version:#bleeding-edge}中，新增了一个可读取属性 {link:maxunits:#max-units}，可以直接返回单位上限，但该属性目前尚未在稳定版中推出。
+    be_version: 前沿版（BE 版）
+    maxunits: '{code:maxUnits:field}'
+    maxUnits: '@maxUnits'
+  v6_unit_control_with_logic:
+    title: 用逻辑复现 v6 单位控制
+    content: |
+      你无法用逻辑 100% 复现 v6 的单位控制。编队和射击是可以实现的，但辅助单位无法再像 v6 中那样帮你建造。虽然并不完美，但 RTS 控制方式已经是目前最好的选择了。
+  damage_calculation:
+    title: 伤害计算
+    content: |
+      每个单位都有护甲值。在大多数情况下，伤害只是简单地减去护甲值，计算公式为：
+      {br}实际受到的伤害 = max(伤害 * 0.1, 伤害 - 护甲)
+      {br}示例：
+      {br}单位 = 死星，护甲 = 9
+      {br}敌方炮塔 = 蓝瑟，伤害 = 140
+      {br}
+      {br}实际受到的伤害 = max(140 * 0.1, 140 - 9)
+      {br}实际受到的伤害 = max(14, 131)
+      {br}实际受到的伤害 = 131
+  math:
+    title: 数学基础
+    content: 数学在每一种编程语言中都很有用。由于涉及的知识点太多，这里只讲解在 Mindustry 中最常用的部分。
+    list:
+      trigonometry:
+        title: 三角函数
+        content: "{br}正弦（Sine）\n{br}根据角度计算一个点沿 Y 轴移动的距离。\n{br}例如：想象一根长度为 1 的时钟指针（箭头），当前指向 3 点钟方向，我们将其记为 0°。\n{br}现在将箭头逆时针旋转 45°，此时箭头指向 1 点和 2 点之间（1:30）。\n{br}在箭头的尖端放置一个点。\n{br}仅看 Y 轴方向，从时钟中心到该点的长度是多少？\n{br}这就是 sin(45°) 的结果，即 0.707106...。\n{br}余弦（Cosine）的作用相同，只是改为计算 X 轴方向。\n{br}{br}利用这一点，你可以基于另一个点来绘制新点。\n{br}例如，你想在某个单位正前方绘制一个点，只需先读取（sensor）它的 {hl:_@rotation:yel}，并计算其正弦和余弦值。\n{br}新点的计算公式为：\n{hl:formula1:bg-lg} 和 \n{hl:formula2:bg-lg}\n{br}其中 \n\n\n{hl:Xcurrent:bg-lg} 和 \n{hl:Ycurrent:bg-lg} 是单位的当前位置，你可以通过读取其 \n{hl:_@x:yel} 和 {hl:_@y:yel} 来获取。\n{br}这会在单位正前方距离恰好为 1 的位置绘制一个点；如果要增加距离，只需将正弦和余弦的输出结果乘以对应倍数：\n{br}\n{hl:formula3:bg-lg} 和 {hl:formula4:bg-lg}，与之前一样将其加到单位当前位置上，即可在单位正前方距离恰好为 5 的位置绘制一个点。\n"
+        formula1: Xnew = Xcurrent + Cos({hl:_@rotation:bg-g-yel})
+        formula2: Ynew = Ycurrent + Sin({hl:_@rotation:bg-g-yel})
+        formula3: 5*Cos(@rotation)
+        formula4: 5*Sin(@rotation)
+        Xcurrent: Xcurrent
+        Ycurrent: Ycurrent
+        _@rotation: '@rotation'
+        _@x: '@x'
+        _@y: '@y'
+      lerp:
+        title: 线性插值 (LERP)
+        content: |
+          {br}在 Mindustry 中，它主要用于获取两个已知点之间的某个点，通用公式为：
+          {br}{raw:<mark class="lg">X<sub>new</sub> = (1 - t) * X<sub>1</sub> + t * X<sub>2</sub></mark>}
+          {br}{raw:<mark class="lg">Y<sub>new</sub> = (1 - t) * Y<sub>1</sub> + t * Y<sub>2</sub></mark>}
+          {br}{raw:其中 X<sub>1</sub> 和 Y<sub>1</sub>} 是第一个已知点，
+          {br}{raw:X<sub>2</sub> 和 Y<sub>2</sub>} 是第二个已知点。
+          {br}t 是从一个点到另一个点的比例；例如，如果你想获取两点的中点，将 t 设为 0.5。
+          {br}如果你想获取距离起点 75% 处的点，将 t 设为 0.75。
+      vectors:
+        title: 向量
+        content: |
+          {br}{link:Vector:https://en.wikipedia.org/wiki/Euclidean_vector}由两个属性定义：方向（Direction）和模长（大小，Magnitude）
+          {br}方向表示向量所指的位置
+          {br}模长表示向量的长度
+          {br}例如：一个方向为 (1, 0) 的向量，由于其 X 分量为 1、Y 分量为 0，
+          这意味着该向量正指向右侧，模长为 1
+          {br}我们如何知道这一点？
+          {br}假设向量的起点为 (0, 0)，然后以方向作为位置画出另一个点 (1, 0)，现在你有了 2 个点，从向量起点向第二个点画一条线/箭头，就能知道向量指向何方
+          {br}要计算模长，我们需要进行如下运算：
+          {br}{raw:<mark class="lg">模长 = √(D<sub>x</sub>)<sup>2</sup> + (D<sub>y</sub>)<sup>2</sup></mark>}
+          {br}或者你也可以使用 Mindustry 的内置指令
+          {raw:<mark class="op">op len</mark>，填入 D<sub>x</sub> 和 D<sub>y</sub>}
+          {br}
+          {br}对于空间中的 2 个点，如何得到从一个点指向另一个点的向量？
+          {br}记住，向量本质上就是一个从一点指向另一点的量
+          {br}点 A：(10, 10)，点 B：(15, 20)，假设你想得到从 A 指向 B 的向量
+          {br}你只需要计算从 A 到 B 的位移，只需将两点对应的分量相减即可轻松算出
+          {br}{raw:C = (B<sub>x</sub> - A<sub>x</sub>), (B<sub>y</sub> - A<sub>y</sub>)}
+          {br}C = (5, 10)，就是这样，C 现在就是一个向量
+          {br}如果你将 C 加到 A 上，A 的位置就会变成 B；再加一次，它就会来到另一个点 (20, 30)
+          {br}
+          {br}向量有什么用？想象你有一个球，你以例如 10 单位/秒的速度将它竖直向上抛，
+          这个球现在就拥有一个 (0, 10) 的向量，向量可以用来描述物体的速度
+          {br}在编程中，当你想要移动一个点时，与现实世界不同，你无法以无限高的精度移动物体，
+          你只能按步进移动（通常是每个 tick（游戏刻））。如果你想让它每秒向右移动 12 个单位，很简单，只需每秒给你的点加上 (12, 0) 即可。你可能会觉得这看起来像是在瞬移跳跃而不是平滑移动，嗯，在数字世界中我们确实无法让物体像现实中那样完全连续地运动
+          只是“移动”的错觉，因此你会希望以更小的幅度、更高的频率连续将向量加到坐标点上，比如每秒 60 次。
+          你需要每隔 1/60 秒将 (0.2, 0) 加到你的坐标点上，才能让它在 1 秒内移动 12 个单位。
+        Vector: 向量
+  self_linking_processor:
+    title: 将处理器连接到自身
+    content: |
+      通常情况下 {code:control_enabled_this_0:control} 不会生效，但如果将处理器连接到它自身，它就会起作用。
+      {br}要将处理器连接到自身，你需要修改蓝图文件，或者使用控制台执行：
+      {br}{code:varsworldtilex_ybuildlinksaddnew_logicbl}
+      {br}将 x 和 y 替换为该处理器的坐标，然后粘贴到控制台中，这就会让处理器连接到它自身。
+      {br}现在 {code:control_enabled_this_0:control} 就能正常工作了。
+      {br}这可能还有其他用途，但我目前还没有发现；如果你发现了，欢迎联系我以便我更新此处内容。
+    control_enabled_this_0: control enabled @this 0
+    varsworldtilex_ybuildlinksaddnew_logicbl: Vars.world.tile(x, y).build.links.add(new LogicBlock.LogicLink(x, y, "processor1", true))
+built_in_variables_full:
+  global:
+    waveNumber:
+      title: '@waveNumber'
+      content: 当前波次编号。
+    waveTime:
+      title: '@waveTime'
+      content: 下一波次的当前倒计时。
+    derelict:
+      title: '@derelict'
+      content: 废墟队（derelict）。
+    sharded:
+      title: '@sharded'
+      content: 黄队 / 碎片队（sharded）。
+    crux:
+      title: '@crux'
+      content: 红队 / 酷斯拉（crux）。
+    malis:
+      title: '@malis'
+      content: 紫队（malis）。
+    green:
+      title: '@green'
+      content: 绿队（green）。
+    blue:
+      title: '@blue'
+      content: 蓝队（blue）。
+    solid:
+      title: '{delete}'
+      content: '{delete:0:1}'
+    block:
+      title: '@block'
+      content: '-'
+    server:
+      title: '@server'
+      content: |
+        如果代码运行在服务器或单人游戏中，则返回 True，否则返回 false。
+        {br}仅在世界处理器中有效。
+    client:
+      title: '@client'
+      content: |
+        如果代码运行在连接到服务器的客户端上，则返回 True。
+        {br}仅在世界处理器中有效。
+    clientunit:
+      title: '@clientUnit'
+      content: |
+        {b:title} 表示当前由玩家控制的单位；如果玩家正在控制某个单位，{code:title:variable} 就是该单位；当玩家控制建筑时同样适用。
+        返回对象引用。
+        这是一个非同步变量（因客户端而异），取决于玩家（客户端）本身，也就是说在多人游戏中，每个玩家以及服务器各自的 {code:title:variable} 都会有所不同。
+        {br}仅在世界处理器中有效。
+    clientlocale:
+      title: '@clientLocale'
+      content: |
+        {b:title} 显示玩家的语言区域设置，例如 "en_US"，返回字符串。这是一个非同步变量，取决于玩家（客户端），意味着在多人游戏中，每位玩家和服务器各自的 {code:title:variable} 值都会不同。
+        {br}仅在世界处理器中生效。
+    clientname:
+      title: '@clientName'
+      content: |
+        {b:title} 显示玩家的名称，返回字符串。这是一个非同步变量，取决于玩家（客户端），意味着在多人游戏中，每位玩家和服务器各自的 {code:title:variable} 值都会不同。
+        {br}仅在世界处理器中生效。
+    clientteam:
+      title: '@clientTeam'
+      content: |
+        {b:title} 显示玩家的队伍 ID，返回数字。这是一个非同步变量，取决于玩家（客户端），意味着在多人游戏中，每位玩家和服务器各自的 {code:title:variable} 值都会不同。
+        {br}仅在世界处理器中生效。
+    clientmobile:
+      title: '@clientMobile'
+      content: |
+        {b:title} 显示玩家是否正在使用移动设备，返回布尔值。这是一个非同步变量，取决于玩家（客户端），意味着在多人游戏中，每位玩家和服务器各自的 {code:title:variable} 值都会不同。
+        {br}仅在世界处理器中生效。
+    clientMusicPlaying:
+      title: '@clientMusicPlaying'
+      content: |
+        {b:title} 显示玩家客户端当前是否正在播放音乐，返回布尔值。这是一个非同步变量，取决于玩家（客户端），意味着在多人游戏中，每位玩家和服务器各自的 {code:title:variable} 值都会不同。
+        {br}仅在世界处理器中生效。
+    clientCurrentMusic:
+      title: '@clientCurrentMusic'
+      content: |
+        {b:title} 显示玩家客户端当前正在播放的音乐曲目，返回字符串。这是一个非同步变量，取决于玩家（客户端），意味着在多人游戏中，每位玩家和服务器各自的 {code:title:variable} 值都会不同。
+        字符串为来自 {link:httpsgithubcomAnukenMindustrytreemastercoreassetsmusic:https://github.com/Anuken/Mindustry/tree/master/core/assets/music} 的文件名
+        {br}仅在世界处理器中生效。
+      httpsgithubcomAnukenMindustrytreemastercoreassetsmusic: https://github.com/Anuken/Mindustry/tree/master/core/assets/music
+    manifold:
+      title: '@manifold'
+      content: '-'
+    assembly_drone:
+      title: '@assembly-drone'
+      content: '-'
+    turret_unit_build_tower:
+      title: '@turret-unit-build-tower'
+      content: '-'
+    blockCount:
+      title: '@blockCount'
+      content: 游戏中不同方块类型的总数
+    unitCount:
+      title: '@unitCount'
+      content: 游戏中不同单位类型的总数
+    itemCount:
+      title: '@itemCount'
+      content: 游戏中不同物品类型的总数
+    liquidCount:
+      title: '@liquidCount'
+      content: 游戏中不同液体类型的总数
+  sensors:
+    totalItems:
+      title: '@totalItems'
+      content: |
+        目标当前持有的物品总数；返回整数
+    firstItem:
+      title: '@firstItem'
+      content: |
+        目标当前持有的第一种物品
+        {br}返回物品名称，例如 @copper、@lead、@surge-alloy
+    totalLiquids:
+      title: '@totalLiquids'
+      content: |
+        目标当前持有的液体总量（单位）；返回数值
+    totalPower:
+      title: '@totalPower'
+      content: |
+        单个电池中当前存储的电量，返回数值；也可用于检查方块是否已通电，返回布尔值
+    itemCapacity:
+      title: '@itemCapacity'
+      content: |
+        目标可容纳的最大物品容量（例如仓库的返回值为 1000，尽管它能为每种物品各存储 1000）；返回数值，该信息也可在游戏内信息菜单中查看
+    liquidCapacity:
+      title: '@liquidCapacity'
+      content: |
+        目标可容纳的最大液体容量（单位）；返回数值，该信息也可在游戏内信息菜单中查看
+    powerCapacity:
+      title: '@powerCapacity'
+      content: |
+        单个电池可存储的最大电量；返回数值，该信息也可在游戏内信息菜单中查看
+    powerNetStored:
+      title: '@powerNetStored'
+      content: |
+        当前电网（所有相连电池）中存储的总电量；返回数值
+    powerNetCapacity:
+      title: '@powerNetCapacity'
+      content: |
+        当前电网中所有电池可存储的最大总电量；返回数值
+    powerNetIn:
+      title: '@powerNetIn'
+      content: |
+        当前电网中所有发电机（任何发电建筑）的总发电功率；返回数值
+    powerNetOut:
+      title: '@powerNetOut'
+      content: |
+        当前电网的总耗电功率（负载，任何用电建筑）；返回数值
+    ammo:
+      title: '@ammo'
+      content: |
+        炮塔当前可发射的弹药次数，不一定等同于炮塔内的物品总数
+    ammoCapacity:
+      title: '@ammoCapacity'
+      content: |
+        炮塔可容纳的最大物品（弹药）数量；返回数字。
+    currentAmmoType:
+      title: '@currentAmmoType'
+      content: |
+        返回炮塔当前使用的弹药类型。
+        {br}示例：
+        {br}{code:sensor_result_currentammotype_in_duo1:control}
+        {br}当 {code:duo1:variable} 使用铜作为弹药时，将返回 {code:copper:content-name}。
+      sensor_result_currentammotype_in_duo1: sensor result = @currentAmmoType in duo1
+      duo1: duo1
+      copper: '@copper'
+    health:
+      title: '@health'
+      content: |
+        对象的当前生命值；返回数字。
+    maxHealth:
+      title: '@maxHealth'
+      content: |
+        对象的最大生命值；返回数字。
+    heat:
+      title: '@heat'
+      content: |
+        对象的热量值，例如钍反应堆或力场投影仪的热量；返回数字。
+    efficiency:
+      title: '@efficiency'
+      content: "方块基于其资源供给的运行效率。例如，某方块需要 100 电力但实际只有 50，则返回 0.5；需要 15 液体但只有 7，则返回 0.46；返回数字。\n{br}不受地块类型影响，例如熔融岩石上的热能发电机或冰面上的抽水机（仍返回 1）。\n    \n"
+    progress:
+      title: '@progress'
+      content: |
+        对象的进度值，例如发射台冷却进度、厄兆冷却进度；返回 0–1 之间的数字。
+    timescale:
+      title: '@timescale'
+      content: |
+        受加速对象（被超速投影仪或超速穹顶加速）的速度倍率；返回数字。1 为正常值，1.5 为超速投影仪加速，2.5 为超速穹顶加速。
+    rotation:
+      title: '@rotation'
+      content: |
+        对象的旋转角度；返回 0–360 的度数。360/0 为向右，90 为向上，180 为向左，270 为向下。
+        {br}对于方块而言：0 为向右，1 为向上，2 为向左，3 为向下。
+    x:
+      title: '@x'
+      content: |
+        对象的 X 坐标位置；返回数字。
+    y:
+      title: '@y'
+      content: |
+        对象的 Y 坐标位置；返回数字。
+    velocityX:
+      title: '@velocityX'
+      content: |
+        对象的 X 轴速度，单位为格/秒。
+        {br}示例：
+        {br}{code:sensor_vx_unit_velocityx:wp}
+        {br}将 {code:unit:variable} 的速度作为数值返回到 {code:vx:variable}，单位为格/秒。
+        {br}也可以将其视为向量，
+        {br}通过 {code:op_len:op} 对 {code:unit:variable} 的 {code:velocityx:content-name} 和 {code:velocityy:content-name} 进行运算，即可获取单位的当前速度。
+        {br}该变量也可用于 {code:setprop:wp}。
+      sensor_vx_unit_velocityx: sensor vx @unit @velocityX
+      vx: vx
+      op_len: op len
+      velocityx: '@velocityX'
+      velocityy: '@velocityY'
+      setprop: setprop
+      unit: '@unit'
+    velocityY:
+      title: '@velocityY'
+      content: |
+        对象的 Y 轴速度，单位为格/秒。
+        {br}示例：
+        {br}{code:sensor_vx_unit_velocityy:wp}
+        {br}将 {code:unit:variable} 的速度（格/秒）作为数值返回给 {code:vy:variable}
+        {br}也可以将其视为向量，
+        {br}通过对 {code:unit:variable} 的 {code:velocityx:content-name} 和 {code:velocityy:content-name} 使用 {code:op_len:op}，即可得到单位当前的速率
+        {br}该变量也可在 {code:setprop:wp} 中使用
+      sensor_vx_unit_velocityy: sensor vy @unit @velocityY
+      vy: vy
+      op_len: op len
+      velocityx: '@velocityX'
+      velocityy: '@velocityY'
+      setprop: setprop
+      unit: '@unit'
+    shootX:
+      title: '@shootX'
+      content: |
+        对象当前瞄准目标的 X 坐标值；返回数字。若用于玩家，则返回玩家的光标位置。
+    shootY:
+      title: '@shootY'
+      content: |
+        对象当前瞄准目标的 Y 坐标值；返回数字。若用于玩家，则返回玩家的光标位置。
+    cameraX:
+      title: '@cameraX'
+      content: |
+        对象摄像机位置的 x 坐标；返回数值。用于玩家时返回其摄像机位置；若对象没有摄像机则返回 0；若用于无效对象则返回 null。
+    cameraY:
+      title: '@cameraY'
+      content: |
+        对象摄像机位置的 y 坐标；返回数值。用于玩家时返回其摄像机位置；若对象没有摄像机则返回 0；若用于无效对象则返回 null。
+    cameraWidth:
+      title: '@cameraWidth'
+      content: |
+        对象摄像机视野的宽度；返回数值。用于玩家时返回其摄像机视野宽度；若对象没有摄像机则返回 0；若用于无效对象则返回 null。
+    cameraHeight:
+      title: '@cameraHeight'
+      content: |
+        对象摄像机视野的高度；返回数值。用于玩家时返回其摄像机视野高度；若对象没有摄像机则返回 0；若用于无效对象则返回 null。
+    size:
+      title: '@size'
+      content: |
+        对象的尺寸；返回数值，例如 厄兆 为 4，因为它是 4x4 建筑，相关信息也可在游戏内的信息菜单中查看。
+        {br}也可以返回字符串的长度
+        {br}{code:sensor_length_size_in_mindustry:control}
+        {br}将返回 9
+      sensor_length_size_in_mindustry: sensor length = @size in "Mindustry"
+    solid:
+      title: '@solid'
+      content: |
+        对象的实体属性（普通陆地单位是否不可通过该建筑）
+        {br}示例：
+        {br}{code:sensor_s_conveyor1_solid:wp}
+        {br}返回的 {code:isSolid:variable} 为 0
+        {br}而例如墙体则返回 1
+      sensor_s_conveyor1_solid: sensor isSolid conveyor1 @solid
+      isSolid: isSolid
+    dead:
+      title: '@dead'
+      content: |
+        对象是否已死亡/被摧毁；返回布尔值，1 为已死亡，0 为存活。
+    range:
+      title: '@range'
+      content: |
+        对象的射程/作用范围；返回数字。该信息也可在游戏内的详情菜单中查看。
+    shooting:
+      title: '@shooting'
+      content: |
+        对象是否正在射击；返回布尔值，1 表示正在射击，0 表示未射击。
+    boosting:
+      title: '@boosting'
+      content: |
+        对象是否正在助推；返回布尔值，1 表示正在助推，0 表示未助推。
+    mineX:
+      title: '@mineX'
+      content: |
+        如果单位正在采矿，返回该单位采矿位置的 x 坐标值；否则返回 -1。
+    mineY:
+      title: '@mineY'
+      content: |
+        如果单位正在采矿，返回该单位采矿位置的 y 坐标值；否则返回 -1。
+    mining:
+      title: '@mining'
+      content: |
+        单位是否正在采矿；返回布尔值，1 表示正在采矿，0 表示未采矿。
+    speed:
+      title: '@speed'
+      content: |
+        对象的最大速度，单位为格/秒；返回数值，相关信息也可在游戏内的信息菜单中查看。如需获取对象当前的实际移动速度，请使用 @velocityX 和 @velocityY。
+    team:
+      title: '@team'
+      content: |
+        对象所属的队伍；返回整数，1 为黄队（sharded），2 为红队（crux）……Mindustry 中共有 256 个可用队伍：
+        {br}    0 = @derelict
+        {br}    1 = @sharded
+        {br}    2 = @crux
+        {br}    3 = @malis
+        {br}    4 = @green
+        {br}    5 = @blue
+        {br}    6 - 255 = 未命名队伍
+    type:
+      title: '@type'
+      content: |
+        返回对象的{link:content_name:#contentname}（并非引用），例如路由器会返回 `@router`，而不是字符串。
+      content_name: 内容名称
+    flag:
+      title: '@flag'
+      content: |
+        对象的标记（flag）；返回数字，可使用 `ucontrol flag` 为单位设置标记。
+    controlled:
+      title: '@controlled'
+      content: |
+        检查单位是否处于被控制状态，返回值如下：
+        {br}        0，如果单位未被任何对象控制
+        {br}        @ctrlProcessor 或 1，如果单位被处理器控制
+        {br}        @ctrlPlayer 或 2，如果单位被玩家控制
+        {br}        @ctrlCommad（注：正确拼写为 @ctrlCommand）或 3，如果单位受到玩家指令控制
+    controller:
+      title: '@controller'
+      content: |
+        返回控制者的引用：如果由处理器控制，则返回该处理器的建筑引用；否则返回该单位自身的引用。
+    name:
+      title: '@name'
+      content: |
+        对象的名称，返回字符串。
+    payloadCount:
+      title: '@payloadCount'
+      content: |
+        单位当前携带的载荷数量，返回整数。
+    payloadType:
+      title: '@payloadType'
+      content: |
+        载荷的名称（仅返回最后拾取的载荷），返回内容名称。
+    totalPayload:
+      title: '@totalPayload'
+      content: |
+        返回单位当前携带的总载荷。
+        {br}按地块面积计算，因此一个 2x2 的方块计为 4。
+        {br}示例：
+        {br}{code:sensor_result_totalpayload_in_unit:control}
+        {br}例如当 {code:unit:variable} 携带一面铜墙时，将返回 4。
+        {br}如果携带的是单位，则返回该单位的尺寸面积；例如战锤（mace）的尺寸为 1.25 x 1.25，即 1.5625。
+        {br}即所有携带载荷的尺寸之和。
+      unit: '@unit'
+      sensor_result_totalpayload_in_unit: sensor result = @totalPayload in @unit
+    payloadCapacity:
+      title: '@payloadCapacity'
+      content: |
+        返回单位的载荷容量。
+        {br}示例：
+        {br}{code:sensor_result_payloadcapacity_in_unit:control}
+        {br}当 {code:unit:variable} 为天枢（oct）时，将返回 30.25。
+      sensor_result_payloadcapacity_in_unit: sensor result = @payloadCapacity in @unit
+      unit: '@unit'
+    id:
+      title: '@id'
+      content: |
+        返回{link:content_name:#contentname} ID，返回类型为整数
+        {br}（{link:reference:#building-reference} {b:does_not} 具有 @id）
+      content_name: 内容名称
+      reference: 引用
+      does_not: 不
+    enabled:
+      title: '@enabled'
+      content: |
+        对象是否已启用，返回布尔值；1 表示已启用，0 表示已禁用
+    config:
+      title: '@config'
+      content: |
+        对象的配置信息，例如分类器的物品名称
+    color:
+      title: '@color'
+      content: |
+        照明器的颜色，返回打包颜色值
+        {br}也可以读取 {code:content_item:content-name} 的颜色，例如 {code:copper:content-name} 或 {code:lead:content-name}
+      content_item: '@content-item'
+      copper: '@copper'
+      lead: '@lead'
+    memoryCapacity:
+      title: '@memoryCapacity'
+      content: |
+        返回所选内存元 / 内存库的容量。
+        {br}示例：
+        {br}{code:sensor_memory_memorycapacity_in_bank1:control}
+        {br}将返回 bank1 的内存容量，即 512。
+      sensor_memory_memorycapacity_in_bank1: sensor memory = @memoryCapacity in bank1
+    displayHeight:
+      title: '@displayHeight 与 @displayWidth'
+      content: 返回逻辑显示屏的高度和宽度，单位为像素。
+    bufferUsage:
+      title: '@bufferUsage'
+      content: |
+        返回该逻辑显示屏绘图缓冲区中当前的指令数量，适用于检查何时执行刷新绘图缓冲区（drawflush）。
+        {br}
+        用于信息板时，也会返回总字符串 / 字符长度（但不是文本缓冲区的长度）。
+    operations:
+      title: '@operations'
+      content: |
+        返回自地图重新加载以来，在某逻辑显示屏上执行 drawflush 的次数（可用于检测显示屏是否需要重绘）。
+    buildX:
+      title: '@buildX'
+      content: |
+        如果单位正在建造建筑，则返回当前建造地块的 x 坐标；否则返回 null。
+    buildY:
+      title: '@buildY'
+      content: |
+        如果单位正在建造建筑，则返回当前建造地块的 y 坐标；否则返回 null。
+    building:
+      title: '@building'
+      content: |
+        如果用于单位，当单位正在建造某个建筑时，返回正在建造建筑的{link:block_reference:#building-reference}（例如 {code:build11234:field}、{code:build23456:field} 等）。
+        {br}如果用于建筑（即{link:block_reference:#building-reference}，例如 {code:build11234:field}），则返回该地块建成后所属类型的{link:content_name:#contentname}（例如 {code:conveyor:content-name}、{code:router:content-name} 等）。
+        这与 @type 不同：@type 仅返回该地块的{link:content_name:#contentname}，若将 @type 用于 build#1234，只会返回 {code:build1:content-name}。
+        {br}示例：
+        {br}{code:sensor_bref_unit_building:control}
+        {br}{code:sensor_btype_bref_building:control}
+        {br}当 {code:unit:variable} 正在建造一个路由器时，会在 {code:bref:variable} 中返回该建筑的建筑引用，并在 {code:btype:variable} 中返回 {code:router:content-name}。
+      build11234: build1#1234
+      build23456: build2#3456
+      conveyor: '@conveyor'
+      router: '@router'
+      build1: '@build1'
+      sensor_bref_unit_building: sensor bRef @unit @building
+      sensor_btype_bref_building: sensor bType bRef @building
+      unit: '@unit'
+      bref: bRef
+      btype: bType
+      block_reference: 建筑引用
+      content_name: 内容名称
+    breaking:
+      title: '@breaking'
+      content: |
+        如果用于单位，当单位正在解构某个建筑时，返回正在被解构建筑的{link:block_reference:#building-reference}（例如 {code:build11234:field}、{code:build23456:field} 等）。
+        {br}如果用于建筑（即{link:block_reference:#building-reference}，例如 {code:build11234:field}），则返回布尔值，表示该建筑当前是否正在被解构。
+        {br}示例：
+        {br}{code:sensor_bref_unit_breaking:control}
+        {br}{code:sensor_isbreaking_building_breaking:control}
+        {br}当 {code:unit:variable} 正在解构一个路由器时，会在 {code:bref:variable} 中返回该建筑的建筑引用，并在 {code:isbreaking:variable} 中返回 true。
+      build11234: build1#1234
+      build23456: build2#3456
+      sensor_bref_unit_breaking: sensor bRef @unit @breaking
+      sensor_isbreaking_building_breaking: sensor isBreaking @building @breaking
+      isbreaking: isBreaking
+      block_reference: 建筑引用
+      unit: '@unit'
+      bref: bRef
+    maxUnits:
+      title: '@maxUnits'
+      content: |
+        返回队伍可拥有的最大单位数量。只能从核心读取。
+        {br}{code:example:control}
+      example: sensor cap core1 @maxUnits
+building_groups:
+  title: 建筑分组
+  core:
+    title: 核心 (core)
+    list: |
+      @core-shard
+      {br}@core-foundation
+      {br}@core-nucleus
+      {br}@core-bastion
+      {br}@core-citadel
+      {br}@core-acropolis
+  storage:
+    title: 存储 (storage)
+    list: |
+      @container
+      {br}@vault
+      {br}@reinforced-container
+      {br}@reinforced-vault
+  generator:
+    title: 发电 (generator)
+    list: |
+      @combustion-generator
+      {br}@steam-generator
+      {br}@differential-generator
+      {br}@chemical-combustion-chamber
+      {br}@pyrolysis-generator
+      {br}@impact-reactor
+      {br}@thorium-reactor
+      {br}@solar-panel
+      {br}@solar-panel-large
+      {br}@thermal-generator
+      {br}@turbine-condenser
+      {br}@flux-reactor
+  turret:
+    title: 炮塔 (turret)
+    list: |
+      @build-tower
+      {br}@duo
+      {br}@scatter
+      {br}@scorch
+      {br}@hail
+      {br}@wave
+      {br}@lancer
+      {br}@arc
+      {br}@parallax
+      {br}@swarmer
+      {br}@salvo
+      {br}@segment
+      {br}@tsunami
+      {br}@fuse
+      {br}@ripple
+      {br}@cyclone
+      {br}@foreshadow
+      {br}@spectre
+      {br}@meltdown
+      {br}@breach
+      {br}@diffuse
+      {br}@sublimate
+      {br}@titan
+      {br}@disperse
+      {br}@afflict
+      {br}@lustre
+      {br}@scathe
+      {br}@smite
+      {br}@malign
+  factory:
+    title: 工厂 (factory)
+    list: |
+      @graphite-press
+      {br}@multi-press
+      {br}@silicon-smelter
+      {br}@silicon-crucible
+      {br}@kiln
+      {br}@plastanium-compressor
+      {br}@phase-weaver
+      {br}@surge-smelter
+      {br}@cryofluid-mixer
+      {br}@pyratite-mixer
+      {br}@blast-mixer
+      {br}@melter
+      {br}@spore-press
+      {br}@pulverizer
+      {br}@coal-centrifuge
+      {br}@silicon-arc-furnace
+      {br}@electrolyzer
+      {br}@atmospheric-concentrator
+      {br}@carbide-crucible
+      {br}@slag-centrifuge
+      {br}@surge-crucible
+      {br}@Cyanogen-synthesizer
+      {br}@phase-synthesizer
+      {br}@cultivator
+      {br}@vent-condenser
+  repair:
+    title: 维修点 (repair)
+    list: |
+      @repair-point
+      {br}@repair-turret
+      {br}@unit-repair-turret
+  battery:
+    title: 电池 (battery)
+    list: |
+      @battery
+      {br}@battery-large
+  reactor:
+    title: 反应堆 (reactor)
+    list: |
+      @thorium-reactor
+      {br}@impact-reactor
+  drill:
+    title: 钻头 (drill)
+    list: |
+      @mechanical-drill
+      {br}@pneumatic-drill
+      {br}@laser-drill
+      {br}@blast-drill
+      {br}@plasma-bore
+      {br}@large-plasma-bore
+      {br}@impact-drill
+      {br}@eruption-drill
+      {br}@cliff-crusher
+      {br}@large-cliff-crusher
+  shield:
+    title: 护盾 (shield)
+    list: '@force-projector'
