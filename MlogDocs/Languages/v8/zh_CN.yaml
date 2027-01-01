@@ -409,8 +409,8 @@ glossary:
     variables: 变量
   blreference:
     title: 方块或单位引用
-    content: "每个方块和单位都有一个唯一的引用，因此可以彼此区分开来，\n在内部它们看起来像 {code:messagere_ference} 或 {code:poly_reference}，\n这些在原版中通常无法直接查看，但会出现在 {link:vars_tab:#vars-tab} 中，右侧一列会以关键字“building”标示，不过你无法看到具体的引用编号（即 {code:refnum} 部分）。\n{br}在游戏中，这些引用存储在类似 {link:building_variable:#links} \n或 {link:unit:#unit} 的变量中，\n也可以写入普通变量。\n"
-    messagere_ference: message#98257
+    content: "每个方块和单位都有一个唯一的引用，因此可以彼此区分开来，\n在内部它们看起来像 {code:message_reference} 或 {code:poly_reference}，\n这些在原版中通常无法直接查看，但会出现在 {link:vars_tab:#vars-tab} 中，右侧一列会以关键字“building”标示，不过你无法看到具体的引用编号（即 {code:refnum} 部分）。\n{br}在游戏中，这些引用存储在类似 {link:building_variable:#links} \n或 {link:unit:#unit} 的变量中，\n也可以写入普通变量。\n"
+    message_reference: message#98257
     poly_reference: poly#49178
     vars_tab: vars 变量栏
     refnum: '#982...'
@@ -537,11 +537,11 @@ basic_concept:
       this:
         title: '@this'
         content: |
-          {b:this} 显示该处理器的{link:buil_ref:#building-reference}，
+          {b:this} 显示该处理器的{link:build_ref:#building-reference}，
           例如：任何使用建筑引用的地方都可以用它替换，所以对于当前处理器，
           你可以用 {code:this:variable} 来代替 {code:proc1:variable}
         this: '@this'
-        buil_ref: 建筑引用
+        build_ref: 建筑引用
         proc1: processor1
       unit:
         title: '{link:unit:#unit}'
@@ -703,9 +703,9 @@ instructions:
     title: 读取 (Read)
     content: |
       从指定对象中读取一个值。该指令可以：
-      {br}从内存元中读取值。
-      {br}从其他处理器中读取变量值。
-      {br}直接读取字符串，并返回对应字符的 UTF-16 十进制编码值。
+      {br}• 从内存元中读取值。
+      {br}• 从其他处理器中读取变量值。
+      {br}• 直接读取字符串，并返回对应字符的 UTF-16 十进制编码值。
       {br}
       {img:image/read.png:mwidth85vw}
       {br}
@@ -732,8 +732,8 @@ instructions:
     title: 写入 (Write)
     content: |
       将某个值写入指定对象。该指令可以：
-      {br}向内存元写入数值。
-      {br}写入或修改另一个处理器上的变量值。
+      {br}• 向内存元写入数值。
+      {br}• 写入或修改另一个处理器上的变量值。
       {br}
       {img:image/write.png:mwidth85vw}
       {br}
@@ -939,8 +939,8 @@ instructions:
           {br}格式化指令也可以直接传入字符串。
       emoji:
         title: 表情符号 / 图标
-        content: "虽然与 Mlog 关系不大，但也值得一提。\n{br}\nMindustry 使用了 Unicode 私用区（Private Use Area）中的特定范围，这些字符可以在源代码中找到：\n{link:link_text:https://github.com/Anuken/Mindustry/blob/9eb8492f4ab8daf15685128229489b7229cc1048/core/assets/icons/icons.properties#L4}\n{br}\n具体如下：{br}\n                                               \n                                                \n                                                \n                                                \n                                                \n                                                \n                                                \n                                                \n                                                \n                                                \n                                                \n                                                \n                                                \n                             \n{br}\n这些字符在你眼中可能只显示为方框，但在粘贴到游戏里时实际上是有效字符。\n{br}除此之外，Mindustry 也支持部分公开的 Unicode 字符，但具体包含哪些以及范围尚不明确；尝试粘贴不受支持的字符时将什么都不会显示。\n{br}以下是它们在游戏中的效果：\n{br}{img:image/unicode.png:mwidth75vw}\n"
-        link_text: https://github.com/Anuken/Mindustry/blob/9eb8492f4ab8daf15685128229489b7229cc1048/core/assets/icons/icons.properties#L4
+        content: "虽然与 Mlog 关系不大，但也值得一提。\n{br}\nMindustry 使用了 Unicode 私用区（Private Use Area）中的特定范围，这些字符可以在源代码中找到：\n{link:link_text:https://github.com/Anuken/Mindustry/blob/b3e8aa9294e90954ada9983fff6dda1640e40b00/core/assets/icons/icons.properties}\n{br}\n具体如下：{br}\n                                               \n                                                \n                                                \n                                                \n                                                \n                                                \n                                                \n                                                \n                                                \n                                                \n                                                \n                                                \n                                                \n                             \n{br}\n这些字符在你眼中可能只显示为方框，但在粘贴到游戏里时实际上是有效字符。\n{br}除此之外，Mindustry 也支持部分公开的 Unicode 字符，但具体包含哪些以及范围尚不明确；尝试粘贴不受支持的字符时将什么都不会显示。\n{br}以下是它们在游戏中的效果：\n{br}{img:image/unicode.png:mwidth75vw}\n"
+        link_text: https://github.com/Anuken/Mindustry/blob/b3e8aa9294e90954ada9983fff6dda1640e40b00/core/assets/icons/icons.properties
   printflush:
     title: 打印文本 (Print Flush)
     content: |
@@ -1338,8 +1338,8 @@ instructions:
     content: |
       根据 ID 查询物品、液体、单位、方块或队伍类型。
       {br}每种类型的总数可以通过以下内置常量获取：
-      {br}{code:unitcount:content-name} / {code:itemCount:content-name} / {code:liquidCount:content-name} / {code:blockCount:content-name}，它们分别是：
-      {br}{hl:_56:yel} / {hl:_20:yel} / {hl:_11:yel} / {hl:_261:yel}（截至 v146），均为常量。
+      {br}{code:unitCount:content-name} / {code:itemCount:content-name} / {code:liquidCount:content-name} / {code:blockCount:content-name}，它们分别是：
+      {br}{hl:_56:yel} / {hl:_20:yel} / {hl:_11:yel} / {hl:_262:yel}（截至 v160），均为常量。
       {br}若要进行反向操作（由对象获取 ID），请读取该对象的 {code:id:content-name} 属性。
       {br}示例：
       {br}{img:image/lookup1.png:mwidth85vw}
@@ -1348,14 +1348,14 @@ instructions:
       {br} {code:lead_count:variable control} 现在是一个包含 {code:vault1:variable control}（仓库）中铅数量的变量。
       {br}查询指令通常与{link:incremetvar:#incrementing-variable}配合使用。
       {br}ID 列表可在{link:appendix:#appendix}中查看。
-    unitcount: '@unitcount'
+    unitCount: '@unitCount'
     itemCount: '@itemCount'
     liquidCount: '@liquidCount'
     blockCount: '@blockCount'
     _56: '56'
     _20: '20'
     _11: '11'
-    _261: '261'
+    _262: '262'
     id: '@id'
     result: result
     lead: '@lead'
@@ -1966,10 +1966,10 @@ world_logic:
   title: 世界逻辑
   content: |
     世界处理器是用于控制世界行为的处理器，它拥有普通处理器的所有指令以及额外的世界指令。
-    {br}它们拥有无限连接范围。
-    {br}它们可以连接并控制所有建筑，包括敌方建筑。
-    {br}它们可以绑定并控制所有单位，包括敌方单位。
-    {br}世界处理器的最大 IPT（每刻指令数）为 500，可通过 {code:setrate:wp} 进行设置。
+    {br}• 它们拥有无限连接范围。
+    {br}• 它们可以连接并控制所有建筑，包括敌方建筑。
+    {br}• 它们可以绑定并控制所有单位，包括敌方单位。
+    {br}• 世界处理器的最大 IPT（每刻指令数）为 1000，可通过 {code:setrate:wp} 进行设置。
   setrate: 设置速率 (Set Rate)
   how_to_get_world_processor:
     title: 如何获取世界处理器
@@ -2663,10 +2663,7 @@ extras:
   getting_unit_cap:
     title: 获取单位上限
     content: |
-      目前还没有一种能够稳定获取单位上限的方法，但存在变通方案。假设默认单位上限未被修改，你可以统计地图上有多少座核心以及各自的类型；只要知道这两项信息，将所有核心的“最大活跃单位数”相加即可得出单位上限。
-      初代核心的单位上限为 8，进阶核心为 16，终极核心为 24，这些信息都可以在游戏内的详情菜单中查看。
-      {br}不过在{link:be_version:#bleeding-edge}中，新增了一个可读取属性 {link:maxunits:#max-units}，可以直接返回单位上限，但该属性目前尚未在稳定版中推出。
-    be_version: 前沿版（BE 版）
+      V8 新增了一个可读取属性 {link:maxunits:#max-units}，可以直接返回单位上限。
     maxunits: '{code:maxUnits:field}'
     maxUnits: '@maxUnits'
   v6_unit_control_with_logic:

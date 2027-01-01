@@ -391,13 +391,13 @@ foreword:
         {br} Reddit ({link:redditlink:https://www.reddit.com/user/Far_Kale588/}) 
         {br} or make an issue {link:linkhere:https://github.com/Yrueii/Yrueii.github.io/issues}
         {br}
-        {br} if you have any question about mlog, whether it is technical help or general question feel free to ask them on
+        {br} If you have any questions about mlog (whether technical help or general questions), feel free to ask on
         {br} {link:discordlink:https://discord.gg/mindustry} in the #logic channel (I'm also here regularly)
         {br} there will be plenty of people that can help you.
         {br}
-        {br} There are some missing information in this documentation, which are identified by {code:toadd:yel}, 
+        {br} There is some missing information in this documentation, which is identified by {code:toadd:yel}, 
         {br} for people who want to contribute and complete them you can search for it by pressing 
-        {code:ctrl:key} + {code:f:key}, or {code:findinpage:yel} for mobile devices
+        {code:ctrl:key} + {code:f:key}, or {code:findinpage:yel} for mobile devices.
     redditlink: u/Far_Kale558
     discordlink: Official Mindustry Discord 
     toadd: "TO ADD#"
@@ -413,20 +413,20 @@ introduction:
         Mindustry Logic (mlog) is a scripting language added in v6 for the purpose of introducing more advanced automation and strategy into the game.
         It is heavily inspired by Assembly languages, therefore the language is a low level language making it harder to understand (low level being low to machine language (Assembly, C, etc) and far from human language,
         high level language example are (Python, javaScript, C#, etc). 
-        if you have previous programming experience it's very easy to learn but people who are entirely new to programming might find this a little confusing.
+        If you have previous programming experience it's very easy to learn but people who are entirely new to programming might find this a little confusing.
     content2: |
         Fun fact, it is turing complete (meaning you can literally do anything a real computer can, although the practicality is questionable), 
         it is often used for more advanced automation (telling units what to do, disabling/enabling blocks, and more), 
         For more advanced people, they like to mess around just for fun making stuff that are not actually useful to campaign like games, emulators, renderings, etc.
     content3: |
-        mlog is not necessary for the completion of campaign , it is very optional, often the time you spent coding will be more than if you just do it manually..
+        mlog is not necessary for the completion of campaign, it is very optional, often the time you spent coding will be more than if you just do it manually.
 
 glossary:
     title: Glossary
     title2: Data types
     integers:
         title: Integers
-        content1: "are whole numbers, meaning no decimal, 1,2,3, are integers, 1.001, are not."
+        content1: "are whole numbers, meaning no decimals. 1,2 and 3 are integers, 1.001 and 3.14 are not."
         intlimit: integer limitations
         content2: |
             The largest integer that can be represented accurately in a single number in Mindustry (double-precision floating-point format) is {hl:maxpower:yel}, which equals to {hl:maxvalue:yel}
@@ -444,18 +444,17 @@ glossary:
         content: "A data type that can have 1 of 2 states, true or false, 0 or 1."
     strings:
         title: Strings
-        content: "a sequence of characters, different from {link:variables:#variables}, in mlog strings are enclosed by \" (quotation mark) (\"Hello, world\" is a string)."
+        content: "A sequence of characters, different from {link:variables:#variables}, in mlog strings are enclosed by \" (quotation mark) (\"Hello, world\" is a string)."
         variables: Variables
     blreference:
         title: Block or Unit Reference
         content: |
-            every block and unit has a unique reference, so every block and unit can be differentiated from each other, 
-            internally they look like {code:messagere_ference} or {code:poly_reference}, 
+            Every block and unit has a unique reference, so every block and unit can be differentiated from each other, 
+            internally they look like {code:message_reference} or {code:poly_reference}, 
             these are not normally viewable in vanilla, but they do appear in the {link:vars_tab:#vars-tab}, indicated by the keyword "building" on the right column, but you cannot see the exact reference number (the {code:refnum} part).
-            {br}in game these references are stored in a variable like {link:building_variable:#links},
-            or {link:unit:#unit}, 
-            they can also be written to a normal variable
-        messagere_ference: message#98257
+            {br}In-game these references are stored in a variable like {link:building_variable:#links} / {link:unit:#unit}, 
+            or written to a normal variable.
+        message_reference: message#98257
         poly_reference: poly#49178
         vars_tab: vars tab
         refnum: "#982..."
@@ -464,9 +463,9 @@ glossary:
     contentname: 
         title: Content name
         content: |
-            in-game content/item names, like {code:copper:content-name}, {code:surge:content-name}, {code:antumbra:content-name} kebab case naming, and case sensitive {br}these are {b:not} variables, these are {b:values} that can be stored in variables 
+            In-game content/item names, like {code:copper:content-name}, {code:surge:content-name}, {code:antumbra:content-name} kebab case naming, and case sensitive. {br}These are {b:not} variables, these are {b:values} that can be stored in variables.
             {br}
-            {br}content name can be found in the {link:appendix:#appendix}
+            {br}Content names can be found in the {link:appendix:#appendix}.
         copper: "@copper"
         surge: "@surge-alloy"
         antumbra: "@antumbra"
@@ -478,11 +477,11 @@ basic_concept:
     title: Basic concept
     processors:
         title: Processors
-        content: There are 3 types of Logic Processors, Micro processor, Logic processor, and Hyper processor, each have different speeds and range (Information can be found in the game’s info menu). 
+        content: "There are 3 types of Logic Processors: Micro processor, Logic processor, and Hyper processor. Each has a different speed and range (Details can be found in the game’s info menu)."
     processors_ui:
         title: Processor’s UI
         content: |
-            when opening a processor by clicking the pencil icon: 
+            When opening a processor by clicking the pencil icon: 
             {br} {img:image/ui3.png:left130} 
             {br} you will be prompted to this screen:
             {br} {img:image/ui.png:false}
@@ -497,11 +496,11 @@ basic_concept:
             {br} {code:Content:field} is a {link:Content_name:#contentname}
             {br} {code:Building:field} is a {link:Building_Reference:#building-reference}
             {br} {code:Building:field} is a {link:Unit_Reference:#building-reference}
-            {br} the {code:edit} button ({img:image/ui5.png:top15 width120}) opens a menu to export/import codes
+            {br} the {code:edit} button ({img:image/ui5.png:top15 width120}) opens a menu to export/import code:
             {br} {img:image/ui2.png:width300 left160 mtop20}
-            {br} when clicking “Copy to Clipboard” it will copy the code of the processor to your clipboard, 
-                unlike a schematic, mlog code are plain readable text, {link:more_info:#writing-in-text-editor}
-            {br} this mlog code can be pasted into a processor again using the "import from clipboard"
+            {br} Clicking “Copy to Clipboard” will copy the code of the processor to your clipboard. 
+                Unlike schematics, mlog code is stored as plain readable text, {link:more_info:#writing-in-text-editor}
+            {br} This mlog code can be pasted into a processor again using the "import from clipboard".
         add: add
         vars: vars
         edit: edit
@@ -517,28 +516,28 @@ basic_concept:
         Building_Reference: Building Reference
         Unit_Reference: Unit Reference
     how_processor_run_its_code:
-        title: How Processor run its code
+        title: How Processors run code
         content: |
-                They Always run Instruction from top to bottom 1 at a time
+                Processors always execute instructions from top to bottom, 1 at a time.
                 You can only jump and wait, you cannot make it run from bottom to top for example.
                 Here is a visualization:
                 {br} {video:image/print1.mp4:width700}
                 {br} with jumps:
                 {br} {video:image/vis jump.mp4:_}
-                {br} When the processor reach the end of its instruction it will go back to 0, repeating the loop indefinitely
+                {br} When the processor reaches the end of the program it will go back to the first instruction, repeating the loop indefinitely.
     links:
         title: Links
         content: | 
             You can link a building to the processor by clicking the processor 
-            (you can see a circle, this is the processor range) and clicking the building
+            (the circle is the processor range) and clicking the building:
             {br} {img:image/link.png:width600}
 
             {br} {code:display1:variable}
             is now a variable that can be used in the processor, it stores a {link:builref:#building-reference} 
-            is also sometimes called a “building variable”,
-            {br}building variable cannot be overwritten by any means, 
-            {br}in other words, you cannot use this variable to put in an output of an instruction
-            {br}however you can copy the its contents to another variable, Like {code:example1:op}
+            is also sometimes called a “building variable”.
+            {br}Building variables cannot be overwritten by any means.
+            {br}In other words, you cannot put the output of an instruction in this variable.
+            {br}However, you can copy its contents to another variable, like {code:example1:op}
             {br}the variable {code:mybuild:variable} is now the same as {code:display1:variable}, meaning you can use it the same way,
             {br}however {code:mybuild:variable} is an independent variable (your variable) now, this means it also acts like a normal variable,
             for example if the display block that is linked to the processor is destroyed the variable {code:display1:variable} will be null, 
@@ -557,19 +556,19 @@ basic_concept:
             {br} {img:image/set x 10.png:_}
             {br}
             {br} This will make {code:x:variable} a variable, this variable can be used for all 
-                sort of different things, for example, the {code:operation:op} instruction
+                sort of different things, for example, the {code:operation:op} instruction:
             {br}
             {br} {img:image/operation.png:_}
             {br}
             {br} Because {code:x:variable op} is {hl:ten:yel}
             this operation means {hl:ten:yel} + {hl:five:yel}, and the result of it is written to the {code:result:variable op} variable, 
-            meaning {code:result:variable op} is now {hl:fifteen:yel}. Of course it doesn’t have to be "result", you can write anything for it, 
-            different people write their variable differently, some chooses to write arbitrary words/letters like “peach” 
-            and others simply write “x+5”, whatever you choose is up to you, just keep in mind you have to remember them.
+            meaning {code:result:variable op} is now {hl:fifteen:yel}. Of course it doesn’t have to be named "result", you can name it anything, 
+            different people name their variables differently, some choose to use arbitrary words/letters like “peach” 
+            and others simply use “x+5”, whatever you choose is up to you, just keep in mind you have to remember them.
             {br}
-            {br} an {hl:undefined:red} variable will have {hl:null:red} as their default value and this gets coerced to {hl:zero:yel}.
+            {br} An {hl:undefined:red} variable will have {hl:null:red} as its default value and this gets coerced to {hl:zero:yel}.
             {br}
-            {br}a processor doesn't have a limit on how many variables it can have, however a processor has a 1000 instruction limit
+            {br} A processor doesn't have a limit on how many variables it can have, however a processor has a 1000 instruction limit.
 
         set: set
         op: op
@@ -586,10 +585,10 @@ basic_concept:
         increment:
             title: Incrementing Variable
             content: |
-                Increment is the act or process of increasing
+                Incrementing is the act or process of increasing
                 {br} {img:image/increment.png:_}
-                {br} Since processor loops, this will increase {code:x:variable op} by {hl:one:yel} every loop, as time goes on x will 
-                get bigger and bigger. This is what’s called incrementing a variable
+                {br} Since processors loop, this will increase {code:x:variable op} by {hl:one:yel} every loop, as time goes on x will 
+                get bigger and bigger. This is called incrementing a variable.
             x: x
             one: "1"
 
@@ -597,8 +596,8 @@ basic_concept:
         title: Built In Variables
         content: |
             Built in variables are variables that have their value determined by the game, 
-            but can also change. they are preceded by “@”, here are lists of built in variables 
-            (if you’re just starting out you don’t have to read all of this you can always come back):
+            but can also change. They are prefixed with “@”, here is a list of built in variables 
+            (if you’re just starting out, you don’t have to read all of this, you can always come back):
         list:
             counter: 
                 title: "@counter"
@@ -621,12 +620,12 @@ basic_concept:
             this:
                 title: "@this"
                 content: |
-                    {b:this} shows the {link:buil_ref:#building-reference} 
+                    {b:this} shows the {link:build_ref:#building-reference} 
                     for that processor, example: anything that
                     uses building reference can be replaced by this, so instead of
-                    {code:proc1:variable} you can write {code:this:variable} for this processor
+                    {code:proc1:variable} you can write {code:this:variable} for this processor.
                 this: "@this"
-                buil_ref: Building Reference
+                build_ref: Building Reference
                 proc1: processor1
             unit:
                 title: "{link:unit:#unit}"
@@ -634,22 +633,22 @@ basic_concept:
                 content: |
                     {b:unit} shows the current unit that is stored in the processor as the 
                     result of the {code:unit_bind:unit} instruction. 
-                    For more information go {link:control_unit:#controlling-units}
+                    For more information go to {link:control_unit:#controlling-units}
                 unit_bind: unit bind
                 control_unit: Controlling Units
             thisxy:
                 title: "@thisx and @thisy"
-                content: Like the name suggest, both shows the coordinates location of the processor respectively
+                content: As the names suggest, they show the x and y coordinates of the processor respectively.
             mapwh:
                 title: "@mapw and @maph"
                 content: |
-                    These shows the map width and map height, for example if your map width is 300 {code:mapw:variable} will be equal 300
+                    These show the map width and height respectively, for example if your map is 300 tiles wide {code:mapw:variable} will be 300.
                 mapw: "@mapw"
             link: 
                 title: "@links"
                 content: |
                     {b:links} shows the number of links the processor has, example: if you have
-                    3 buildings linked to the processor {code:display1:variable}, {code:display2:variable}, {code:display3:variable}, {code:links:variable} will be {hl:three:yel}
+                    3 buildings linked to the processor {code:display1:variable}, {code:display2:variable}, {code:display3:variable}, {code:links:variable} will be {hl:three:yel}.
                 links: "@links"
                 display1: display1
                 display2: display2
@@ -658,16 +657,16 @@ basic_concept:
             ipt:
                 title: "@ipt"
                 content: |
-                    ipt stands for instruction per tick, this shows how many instruction a 
-                    processor run in a single tick 1 second is 60 ticks
+                    ipt stands for instructions per tick, it shows how many instructions a 
+                    processor run in a single tick. 1 second is 60 ticks.
             time:
                 title: "@time, @tick, @second and @minute"
                 content: |
                     Shows the playtime of the current save, this is updated every frame, NOT every time the processor checks for it
-                    {br} {code:time:variable} in millisecond 
-                    {br} {code:tick:variable} in tick(1/60th of a second)
-                    {br} {code:second:variable} in second
-                    {br} {code:minutes:variable} in minute
+                    {br} {code:time:variable} is in milliseconds
+                    {br} {code:tick:variable} is in ticks (1/60th of a second)
+                    {br} {code:second:variable} is in seconds
+                    {br} {code:minutes:variable} is in minutes
                 time: "@time"
                 tick: "@tick"
                 second: "@second"
@@ -679,9 +678,9 @@ basic_concept:
     constant:
         title: Constants
         content: |
-            Constant, they are like variable but you can’t write to them, their value are predetermined, 
-            for example {code:pi:variable}, like the name suggest it is pi π (  , 3.14159….), here are the list of constant 
-            (if you’re just starting out you don’t have to read all of this, you can always come back):
+            Constants are like variables but you can’t write to them, their values are predetermined, 
+            for example {code:pi:variable}, like its name suggests it is pi π (3.14159….), here is the list of constants 
+            (if you’re just starting out, you don’t have to read all of this, you can always come back):
         pi: "@pi"
         list:
             _null: 
@@ -692,7 +691,7 @@ basic_concept:
                 title: "{b:_true} and {b:_false}"
                 _true: "true"
                 _false: "false"
-                content: true and false are booleans, they are interpreted to 1 and 0
+                content: true and false are booleans, they are interpreted as 1 and 0 respectively
             pi:
                 title: "{b:_pi}"
                 _pi: "@pi"
@@ -700,7 +699,7 @@ basic_concept:
             e:
                 title: "{b:_e}"
                 _e: "@e"
-                content: Mathematical constant e (2,71828…)
+                content: Mathematical constant e (2.71828…)
             degtorad:
                 title: "{b:_degtorad}"
                 _degtorad: "@degToRad"
@@ -712,11 +711,11 @@ basic_concept:
     buffers:
         title: Buffers
         content: |
-            Internally there is a Text buffer and a Draw buffer in each processor, 
-            when you use print or draw, when the processor runs it, it will store it in the buffer.
+            Internally there is a Text buffer and a Draw buffer in each processor. 
+            When the processor runs print or draw, it will store it in the buffer.
             Example: if you {code:printfrog:draw} the word {code:frog} will be stored in the text buffer, 
-            then to get that word to a message block you have to use {code:printflush:draw} which transfer 
-            the items in the text buffer to the message block
+            then to get that word to a message block you have to use {code:printflush:draw} which transfers 
+            the contents of the text buffer to the message block
             {br}
             {br} {img:image/print.png:width700}
             {br} {img:image/darw ex.png:width700}
@@ -730,7 +729,7 @@ basic_concept:
             flushing more than {hl:_1024:yel} items in a single tick will result in excess items being lost. 
             However, when a display is off-screen (scrolled out of view), it is not updated at all. 
             This means if a program continues drawing while the display is off-screen, the buffer can fill up, 
-            causing some operations to be lost even if the rate remained within the {hl:_1024:yel}-per-tick limit while the display was visible
+            causing some operations to be lost even if the rate remained within the {hl:_1024:yel}-per-tick limit while the display was visible.
             {br}
             {br}
             The text buffer has a {hl:_400:yel} character limit, for example “frog” is 4 characters. 
@@ -747,14 +746,15 @@ blocks:
         title: Message
         content: |
             Is used with Print and Print Flush, can also be manually written by clicking it and clicking the pencil icon.
-            {br}has 400 characters limit (including spaces)
-            {br}will only show its text when hovered
+            {br}Has 400 characters limit (including spaces).
+            {br}Shows its text when hovered over.
 
     switch:
         title: Switch
         content: |
             Has 2 states, enabled and disabled / 1 and 0, state can be read using Sensor 
             instruction, and can also be controlled with Control instruction.
+            Can also be manually toggled by clicking it.
 
     display:
         title: Display and Large Display
@@ -767,26 +767,26 @@ blocks:
     cell:
         title: Memory Cell and Memory Bank
         content: |
-            A cell can store up to 64 values, but only numbers, while Bank can store up to 512 values
+            A Cell can store up to 64 values, while Bank can store up to 512 values.
             {br} How it works:
-            {br} Let’s use a cell as an example, imagine it is like a numbered storage boxes
+            {br} Let’s use a cell as an example, imagine it as many numbered storage boxes:
             {img:image/cell.png:mwidth85vw}
             {br} {br}
-                the number below are called addresses, since a cell can store up to 
-                64 values that means there are 64 addresses in a cell, from  #0 to #63
-                you can then store a number in this line of boxes by an address, for example 
-                if you want to store a number to box number #3 you would write:
+                The numbers below are called addresses, since a cell can store up to 
+                64 values that means there are 64 addresses in a cell, from #0 to #63.
+                You can then store numbers in these boxes using an addresses, for example 
+                if you want to store the number {hl:_1838:yel} in box number #3 you would write:
             {br} {br}
             {img:image/ex write.png:mwidth85vw}
             {br} {br}
-                this will store the number {hl:_1838:yel} to box number #3, you then can read it again using {code:read:draw}
+                This will store the number {hl:_1838:yel} to box number #3, you then can read it again using {code:read:draw}:
             {br} {br}
             {img:image/read 1.png:mwidth85vw}
             {br} {br}
-                this will read whatever inside box number #3 ({hl:_1838:yel}) and put it in a variable 
-                called {code:result:variable draw}, therefore {code:result:variable draw} is now {hl:_1838:yel}
+                This will read whatever is inside box number #3 ({hl:_1838:yel}) and put it in a variable 
+                called {code:result:variable draw}, therefore {code:result:variable draw} is now {hl:_1838:yel}.
                 {br} {br}
-                the largest integer that can be stored in a single address is related to {link:integerlimitations:#integers}
+                The largest integer that can be stored in a single address is related to {link:integerlimitations:#integers}
             {br}
         _1838: "1838"
         read: read
@@ -798,18 +798,33 @@ instructions:
         title: Read
         content: |
             Read a value from a certain object. this instruction can:
-            {br}Read a value from a cell.
-            {br}Read a variable value from other processor.
-            {br}Read strings directly and returning UTF-16 decimal value.
+            {br}• Read a value from a memory block.
+            {br}• Read a variable value from another processor.
+            {br}• Read characters as UTF-16 decimal values from strings.
             {br}
             {img:image/read.png:mwidth85vw}
             {br}
             {code:result:variable draw} is your variable name
             {br} {code:cell1:variable draw} is where to get the value from, a {link:builref:#building-reference}, for example {code:bank1:variable} for banks, {code:processor1:variable} for processors.
             {br}{code:at:field} is location within the object you are reading from. 
-            {br}for example, a cells can store up to 64 values, this means there are  64 available addresses, starting at {hl:_0:yel}, meaning {hl:_0:yel} - {hl:_63:yel}. If there is a value of {hl:_10:yel} at {hl:_0:yel} in {code:cell1:variable draw}, then if you put {hl:_0:yel} in the {code:at:field} field the {code:result:variable draw} variable will be {hl:_10:yel}.
-            {br}For reading variables from other processor you have to put that variable name in a string and on the {code:at:field} field. for example there is a variable in {code:processor1:variable} called {code:that_variable:variable}, you need to put {code:processor1:variable} on the second field and {code:that_variable1:variable draw} (with quotes) on the {code:at:field} field, {code:result:variable draw} will then return whatever the value of {code:that_variable:variable} currently in {code:processor1:variable}.
-            {br}For reading strings simply put {code:strings:variable} on the second field (where {code:cell1:variable draw} currently is on the picture above) and index on the {code:at:field} field. For example if you put {code:strings:variable} then {hl:_0:yel} on the {code:at:field} field then {code:result:variable draw} will return {hl:_115:yel} because the UTF-16 decimal value of "s" is {hl:_115:yel}
+            {br}{br}
+            For example, a cell can store up to 64 values, this means there are 64 available addresses, 
+            starting at {hl:_0:yel}, meaning {hl:_0:yel} - {hl:_63:yel}. 
+            If the value at #{hl:_0:yel} in {code:cell1:variable draw} is {hl:_10:yel} 
+            and you put {hl:_0:yel} in the {code:at:field} field, 
+            the {code:result:variable draw} variable will be {hl:_10:yel}.
+            {br}
+            For reading variables from another processor,
+            you have to put that variable name in a string and on the {code:at:field} field. 
+            For example, if there is a variable in {code:processor1:variable} called {code:that_variable:variable}, 
+            you need to put {code:processor1:variable} on the second field 
+            and {code:that_variable1:variable draw} (with quotes) on the {code:at:field} field. 
+            {code:result:variable draw} will then return whatever the value of {code:that_variable:variable} currently is in {code:processor1:variable}.
+            {br}
+            For reading strings, simply put {code:strings:variable} on the second field (where {code:cell1:variable draw} currently is on the picture above) 
+            and index on the {code:at:field} field. 
+            For example, if you put {code:strings:variable} on the second field and {hl:_0:yel} on the {code:at:field} field, 
+            then {code:result:variable draw} will return {hl:_115:yel} because the UTF-16 decimal value of "s" is {hl:_115:yel}.
         result: result
         cell1: cell1
         bank1: bank1
@@ -826,17 +841,25 @@ instructions:
     write:
         title: Write
         content: |
-            Write a value from a certain object. this instruction can:
-            {br}write a value from to cell.
-            {br}write/change the value of a variable on other processor.
+            Write a value to a certain object. this instruction can:
+            {br}• Write a value to a memory block.
+            {br}• Write/change the value of a variable on another processor.
             {br}
             {img:image/write.png:mwidth85vw}
             {br}
             {code:result:variable draw} is your variable name
             {br} {code:cell1:variable draw} is where to write the value to, a {link:builref:#building-reference}, for example {code:bank1:variable} for banks, {code:processor1:variable} for processors.
             {br}{code:at:field} is location within the object you are writing to. 
-            {br}for example, a cells can store up to 64 values, this means there are  64 available addresses, starting at {hl:_0:yel}, meaning {hl:_0:yel} - {hl:_63:yel}. if you put {hl:_0:yel} in the {code:at:field} field that value in that cell will change to whatever the value of {code:result:variable draw} variable will is.
-            {br}For writing variables to other processor you have to put that variable name in a string and on the {code:at:field} field. for example there is a variable in {code:processor1:variable} called {code:that_variable:variable}, you need to put {code:processor1:variable} on the second field and {code:that_variable1:variable draw} (with quotes) on the {code:at:field} field, then the value of {code:that_variable:variable} will then be changed to whatever the value of {code:result:variable draw} currently is.
+            {br}{br}
+            For example, a cell can store up to 64 values, this means there are 64 available addresses, starting at {hl:_0:yel}, meaning {hl:_0:yel} - {hl:_63:yel}. 
+            If you put {hl:_0:yel} in the {code:at:field} field that value in that cell will change to whatever the value of {code:result:variable draw} variable is.
+            {br}
+            For writing variables to another processor, 
+            you have to put that variable name in a string and in the {code:at:field} field. 
+            For example, if there is a variable in {code:processor1:variable} called {code:that_variable:variable}, 
+            you need to put {code:processor1:variable} on the second field 
+            and {code:that_variable1:variable draw} (with quotes) on the {code:at:field} field. 
+            The value of {code:that_variable:variable} in {code:processor1:variable} will then be changed to whatever the value of {code:result:variable draw} currently is.
         result: result
         cell1: cell1
         bank1: bank1
@@ -860,23 +883,23 @@ instructions:
             content: |
                 Sets the entire screen to a specific color{br}
                 {img:image/draw clear.png:mwidth80vw}{br}
-                RGB stands for Red,Green,Blue{br}
-                Value can be from 0 (dimmest) to 255 (brightest){br}
-                Example: 255, 255, 255 is White
+                RGB stands for Red, Green and Blue respectively.{br}
+                Each value can be from 0 (dimmest) to 255 (brightest).{br}
+                Example: 255, 255, 255 is White.
         color:
             title: Color
             content: |
-                Sets the color of the next upcoming draw isntruction{br}
+                Sets the color of the next upcoming draw instruction{br}
                 {img:image/draw color.png:mwidth80vw}{br}
-                RGBA stands for Red,Green,Blue,Alpha
+                RGBA stands for Red, Green, Blue, and Alpha respectively.
                 {br}To put it simply Alpha is Opacity, it is how opaque the next draw instruction will be
-                {br}0 is 0% and 255 is 100% opaque
-                {br}Value can be from 0 (dimmest) to 255 (brightest)
+                {br}0 is 0% and 255 is 100% opaque.
+                {br}Each value can be from 0 (dimmest) to 255 (brightest).
         col:
-            title: col
+            title: Col
             content: |
-                Same as color, but use hex color code instead of RGB color code
-                {br}Usually used with the {link:packcolor:#pack-color} instruction
+                Same as color, but uses hex color code instead of RGB color code.
+                {br}Usually used with the {link:packcolor:#pack-color} instruction.
             packcolor: Pack Color
             
         stroke:
@@ -885,10 +908,10 @@ instructions:
         line:
             title: Line
             content: |
-                Draws a line from one coordinates to another coordinates{br}
+                Draws a line from one set of coordinates to another set of coordinates{br}
                 {img:image/draw line.png:mwidth80vw}{br}
                 {code:x:field}, {code:y:field} is the first set of coordinates{br}
-                {code:x2:field}, {code:y2:field} is the second sets of coordinates
+                {code:x2:field}, {code:y2:field} is the second set of coordinates
             x: x
             x2: x2
             y: y
@@ -941,15 +964,15 @@ instructions:
         print:
             title: Print
             content: |
-                Draw text from the print buffer. only ASCII characters allowed. clears the print buffer. still needs to be draw flushed.
+                Draw text from the print buffer. only ASCII characters allowed. Clears the Text buffer. Still needs to be draw flushed.
                 {img:image/drawprint.png:mwidth80vw}
                 {br}{code:x:field} where the origin of the text will be in the x axis.
                 {br}{code:y:field} where the origin of the text will be in the y axis.
                 {br}{code:align:field} where to draw the text relative to the origin.
-                {br}for example for {code:bottomleft:content-name} the text will be on the top left relative to the position of the origin, so the origin is on the bottom left of the text, this means the text will grow to the right.
-                {br}for {code:center:content-name} the origin will be in the middle of the text, this means the text will grow equally to the right and left.
-                {br}as far as i know, there isn't an option to make the text larger, but you can use draw scale, but this just enlarges it, it doesn't make the text
-                higher resolution
+                {br}For example for {code:bottomleft:content-name} the text will be on the top right relative to the position of the origin, so the origin is on the bottom left of the text, this means the text will grow to the right.
+                {br}For {code:center:content-name} the origin will be in the middle of the text, this means the text will grow equally to the right and left.
+                {br}As far as i know, there isn't an option to make the text larger, but you can use draw scale, but this just enlarges it, it doesn't make the text
+                higher resolution.
             x: x
             y: y
             align: align
@@ -979,7 +1002,6 @@ instructions:
             nomod: cannot draw modded items!
             dagger: "@dagger"
             copper: "@copper"
-            be: Bleeding Edge
             x: x
             y: y    
             image: image
@@ -988,25 +1010,25 @@ instructions:
         translate:
             title: Translate
             content: |
-                Translate / offset the display coordinates, this instruction is cumulative, meaning it translate it by the specified number every flush.
-                {br}example: you draw something at 20, 20, running and flushing translate 10,10 will offset the display coordinates by 10, so your (draw at 20,20) is now appeared as it was drawn on 30,30.
-                {br}like said above it is cumulative, if you run and flush translate 10, 10 again it will offset it again by 10, so your (draw at 20,20) is now appeared as it was drawn on 40,40.
-                {br}also is stored in the display like any other draw instruction, meaning if other processors draw to that display it will also be translated.
-                {br}to reset it use draw reset.
+                Translate / offset the display coordinates. This instruction is cumulative, meaning it applies again the effect every call, causing the effect to stack.
+                {br}Example: you draw something at 20, 20, running and flushing translate 10, 10 will offset the display coordinates by 10, so your (draw at 20, 20) appears as if it was drawn at 30, 30.
+                {br}As mentioned above it is cumulative, so if you run and flush translate 10, 10 again it will offset it again by 10, so your (draw at 20, 20) appears as if it was drawn at 40, 40.
+                {br}It is stored in the display like any other draw instruction, meaning if other processors draw to that display it will also be translated.
+                {br}To reset it use draw reset.
         scale:
             title: Scale
             content: |
-                scale the display coordinates / zooms it, this is also cumulative and stored in the display like translate.
-                {br}example: you draw a rectangle at 20, 20 with width and height of 20, 20, if you draw scale 2, 2 the rectangle will appear 2 times bigger / appeared as it was drawn with width and height of 40, 40.
-                {br}if you run and flush scale 2, 2 again it will scale it again by 2 times again.
-                {br}running scale 1,2 will work as you expected, scaling the y while not scaling the x.
+                Scale the display coordinates / zooms it, this is also cumulative and stored in the display like translate.
+                {br}Example: you draw a rectangle at 20, 20 with width and height of 20, 20, if you draw scale 2, 2 the rectangle will appear 2 times bigger / appeared as it was drawn with width and height of 40, 40.
+                {br}If you run and flush scale 2, 2 again it will scale it again by 2 times again.
+                {br}Running scale 1, 2 will scale the y axis but not scale the x axis.
         rotate:
             title: Rotate
             content: |
-                rotate the display coordinates by a degree, also cumulative and stored in the display like translate and scale.
+                Rotate the display coordinates by a degree, also cumulative and stored in the display like translate and scale.
         reset:
             title: Reset
-            content: "resets all previous translate,scale,and rotate / will make your display coordinates normal / as it was like a new one."
+            content: Resets all previous translate, scale, and rotate / will make your display coordinates normal / as if it were a new display.
 
     drawflush:
         title: Draw Flush
@@ -1014,8 +1036,8 @@ instructions:
     print:
         title: Print
         content: |
-            Prints the specified value to the text buffer, can print both text and variables
-            {br}however you cannot print text and variable in 1 instruction, you have to use multiple instruction
+            Prints the specified value to the text buffer, can print both text and variables.
+            {br}However, you cannot print both text and variable in 1 instruction, you have to use multiple instructions instead.
         list: 
             linebreak: 
                 title: "\\n"
@@ -1026,23 +1048,23 @@ instructions:
             colors:
                 title: Printing colors “{b:brackets}"
                 content: |
-                    You can change printed colors with [ ], example{br}
+                    You can change printed colors with [ ], example:{br}
                     {img:image/print color.png:mwidth80vw}{br}
-                    You can either put color names or hexadecimal color code{br}
-                    Example of HEX color code is {code:FF0000} for red, you can simply search “hex color picker” on google to choose your own color
+                    You can either put color names or hexadecimal color code.{br}
+                    Example of HEX color code is {code:FF0000} for red, you can simply google “hex color picker” to choose your own color.
                 brackets: " [ ] "
                 FF0000: "#FF0000"
             format:
                 title: Formats
                 content: |
-                    allows you to print variables in a string, instead of using multiple prints instruction
-                    {br}the pattern is \{0-9\}
+                    Allows you to print variables in a string, instead of using multiple print instructions.
+                    {br}The pattern is \{0-9\}
                     {br}
-                    {br}example:
+                    {br}Example:
                     {br}{img:image/format.png:_}
                     {img:image/format 1.png:_}
-                    {br}the first format will take \{0\} and the second format will take \{1\}.
-                    {br}can only go up to 9.
+                    {br}The first format will take \{0\} and the second format will take \{1\}.
+                    {br}Can only go up to 9.
                     {br}Format can also take strings directly.
             emoji:
                 title: Emoji/icons
@@ -1051,7 +1073,7 @@ instructions:
                     {br}
                     Mindustry utilizes a specific range within the private use area of Unicode, these can be found on 
                     the source code :
-                    {link:link_text:https://github.com/Anuken/Mindustry/blob/9eb8492f4ab8daf15685128229489b7229cc1048/core/assets/icons/icons.properties#L4}
+                    {link:link_text:https://github.com/Anuken/Mindustry/blob/26b66f9bdbd3a77b32f10f3cb350a9a737d5f012/core/assets/icons/icons.properties}
                     {br}
                     which are: {br}
                                                                    
@@ -1074,26 +1096,26 @@ instructions:
                     , attempting to paste unsuported characters will just show nothing.
                     {br}Here what they look like in game:
                     {br}{img:image/unicode.png:mwidth75vw}
-                link_text: https://github.com/Anuken/Mindustry/blob/9eb8492f4ab8daf15685128229489b7229cc1048/core/assets/icons/icons.properties#L4
+                link_text: https://github.com/Anuken/Mindustry/blob/26b66f9bdbd3a77b32f10f3cb350a9a737d5f012/core/assets/icons/icons.properties
     printflush:
         title: Print Flush
         content: |
             Flush the queued print instruction(s) from the text {link:buffer:#buffers} to 
             the specified message block with its building reference, {b:will_erase} previous message on the message block
         buffer: buffer
-        will_erase: will erases
+        will_erase: will erase
     getlink:
         title: Get Link
         content: |
-            {code:getlink:control} gets the link of the processor linked building{br}
-            example : you have 2 buildings linked to the processor, {code:duo1:variable} and {code:duo2:variable}{br}
+            {code:getlink:control} gets the link of the processor linked building.{br}
+            Example: if you have 2 buildings linked to the processor, {code:duo1:variable} and {code:duo2:variable}{br}
             getlink {code:result:variable} #0 will get you {code:duo1:variable} and {br}
             getlink {code:result:variable} #1 will get you {code:duo2:variable}{br}
-            The order is based on the order you link the buildings{br}
-            The buildings reference is then {code:result:variable}{br}
+            The order is based on the order you link the buildings.{br}
+            The building's reference is then {code:result:variable}.{br}
             {img:image/getlink.png:height400}{img:image/getlink 2.png:height400}{br}
             Using it with numbers is pretty useless, they are usually used with incrementing variables as its index, 
-            this way you can get multiple buildings without writing every building reference (message1,2,3….)
+            this way you can get multiple buildings without writing every building reference (message1,2,3…).
         getlink: Get Link
         duo1: duo1
         duo2: duo2
@@ -1108,9 +1130,9 @@ instructions:
             enabled:
                 title: Enabled
                 content: |
-                    Enabled or disable a building, can be 0 or 1 or true and false
+                    Enable or disable a building, can be 0 or 1 or true and false
                     {br}{img:image/control enabled.png:_}
-                    {br}{code:of:field} a {link:blockref:#building-reference}
+                    {br}{code:of:field} is a {link:blockref:#building-reference}
                     {br}{code:to:field} (state), {hl:_1:yel} / {hl:_true:yel} enable, {hl:_0:yel} / {hl:_false:yel} disable, 
                     {br}when disabling a processor it pauses code execution until re-enabled again, resuming at the line number where it was disabled
                     {br}{link:disabledblocks:#dblockbehaviour}
@@ -1149,7 +1171,7 @@ instructions:
                 title: Config
                 content: |
                     Change the configuration of buildings, 
-                    {br}for example :
+                    {br}For example :
                     {br}sorter config, by putting {link:itemname:#contentname} to the {code:to:field} arguments, eg {code:copper:content-name}, {code:lead:content-name}, {code:surgealloy:content-name}
                     {br}unit factory config, by putting {link:unitname:#contentname} to the {code:to:field} arguments, eg {code:flare:content-name}, {code:dagger:content-name}, 
                     unit factory only supports units it meant to create, if you put other unit name that it cant create it will just deselect all unit
@@ -1164,7 +1186,7 @@ instructions:
             color:
                 title: Color
                 content: |
-                    Change the color of Illuminator block
+                    Change the color of Illuminator block.
                     Usually used with {link:packcolor:#pack-color}
                 packcolor: pack color
     radar:
@@ -1194,11 +1216,11 @@ instructions:
             Sensor / get / read data from an object, usually buildings or units with their reference
             {br}{img:image/sensor.png:mwidth88vw}
             {br}{code:result:variable control} is your named variable
-            {br}{code:copper:content-name} is what data to get from the specified object, can be a unit or a building. (click the pencil icon beside it for a list of sensorable data alternatively see {link:Sensors:#sensors} for a list with explanation on each one) 
+            {br}{code:copper:content-name} is what data to get from the specified object, can be a unit or a building. (click the pencil icon beside it for a list of sensorable data, alternatively see {link:Sensors:#sensors} for a list with explanation on each one). 
             {br}{code:block1:variable control} building reference, it is what object to get the data from, can also be a {link:unitref:#controlling-units}
             {br}Example:
             {br}{img:image/sensor 1.png:mwidth88vw}
-            {br}This will get the amount of copper in {code:vault1:variable control}, the number will be stored in the variable {code:result:variable control}, let’s say the vault has 10 coppers, therefore {code:result:variable control} will be 10
+            {br}This will get the amount of copper in {code:vault1:variable control}, the number will be stored in the variable {code:result:variable control}, let’s say the vault has 10 coppers, therefore {code:result:variable control} will be 10.
         result: result
         copper: "@copper"
         Sensors: Sensors
@@ -1338,7 +1360,7 @@ instructions:
             angle :
                 title: angle
                 content: |
-                    Angle of {link:vector:#vectors} in degrees,usually used like: Angle = ((x1-x2) (y1-y2))
+                    Angle of {link:vector:#vectors} in degrees, usually used like: Angle = ((x1-x2) (y1-y2))
                     {br}internally the code does:
                     {br}ang1 = atan2(a,b) * 180/π (convert into degrees)
                     {br}{hl:_result:aq} = {
@@ -1356,8 +1378,8 @@ instructions:
             angleDiff :
                 title: angle diff
                 content: |
-                    Absolute distance between to angles in degrees, usually used like: angdiff = (ang1)(ang2)
-                    {br}innternally the code does:
+                    Absolute distance between 2 angles in degrees, usually used like: angdiff = (ang1)(ang2)
+                    {br}internally the code does:
                     {br}a = a % 360
                     {br}b = b % 360
                     {br}d1 = (a - b + 360) % 360
@@ -1476,8 +1498,8 @@ instructions:
         content: |
             Look up an item/liquid/unit/block/team type by ID.
             {br}Total counts of each type can be accessed with:
-            {br}{code:unitcount:content-name} / {code:itemCount:content-name} / {code:liquidCount:content-name} / {code:blockCount:content-name}, which is : 
-            {br}{hl:_56:yel} / {hl:_20:yel} / {hl:_11:yel} / {hl:_261:yel} (as of v146), respectively, they are a constant.
+            {br}{code:unitCount:content-name} / {code:itemCount:content-name} / {code:liquidCount:content-name} / {code:blockCount:content-name}, which is : 
+            {br}{hl:_56:yel} / {hl:_20:yel} / {hl:_11:yel} / {hl:_262:yel} (as of v160), respectively, they are a constant.
             {br}For the inverse operation, sensor {code:id:content-name} of the object
             {br}Example:
             {br}{img:image/lookup1.png:mwidth85vw}
@@ -1486,14 +1508,14 @@ instructions:
             {br} {code:lead_count:variable control} is now a variable containing number of lead in {code:vault1:variable control}
             {br}Lookup are usually used with an {link:incremetvar:#incrementing-variable}
             {br}Lists of IDs can be found in the {link:appendix:#appendix}
-        unitcount: "@unitcount"
+        unitCount: "@unitCount"
         itemCount: "@itemCount"
         liquidCount: "@liquidCount"
         blockCount: "@blockCount"
         _56: "56"
         _20: "20"
         _11: "11"
-        _261: "261"
+        _262: "262"
         id: "@id"
         result: result
         lead: "@lead"
@@ -1508,6 +1530,7 @@ instructions:
             Packs RGBA color into a single number, is usually used with  {code:drawcollink:draw} and {link:controlcolor:#control-color}
             {br} Since it's a single number it can be stored to 1 address on {link:cells:#cell}, 
             instead of 4 addresses with the usual RGBA, making reading and writing a lot easier too.
+            {br}
             {img:image/pack color.png:mwidth85vw}
             {br} {link:RGBA:#draw} is their respective color, can also be directly written with a 
             number, value is from 0 (dimmest) to 1 (brightest)
@@ -1567,8 +1590,8 @@ instructions:
     jump:
         title: Jump
         content: |
-            Jump to a line number on the processor with a condition
-            {br}if condition are true jump to the specified line, if false does not jump (continuing to instruction below it
+            Jump to a line number on the processor with a condition.
+            {br}If condition is true jump to the specified line, if false does not jump (continuing to instruction below it)
 
         list:
             equal:
@@ -1645,15 +1668,15 @@ controlling_units:
         boosting:
             title: Boosting
             content: |
-                Some ground units can boost, boosting allows them to fly over anything air units can, albeit slower, these units are: Nova, Pulsar, Quasar, and Vela
+                Some ground units can boost, boosting allows them to fly over anything air units can, albeit slower, these units are: Nova, Pulsar, Quasar, and Vela.
         payload:
             title: Payload
             content: |
                 Payload is a block/unit that is not physically placed in the world, they are either on a conveyor or picked up by unit,
                 {br}however if you save its reference prior to making it a payload up you can still sensor data from it like {code:x:content-name} and {code:y:content-name}, although {code:dead:content-name} will be true.
-                {br}unit's payload capacity can be found in-game's info menu
-                {br}Example: 3x3  means the unit can carry 9 of 1x1 blocks, 2 of 2x2 blocks and, 1 of 3x3 blocks
-                {br}for units its the same, a mace size is 1.25 x 1.25 meaning it will take 1.5625 block worth of space as payload
+                {br}A unit type's payload capacity can be found in the in-game info menu.
+                {br}Example: 3x3 means the unit can carry 9 of 1x1 blocks, 2 of 2x2 blocks and, 1 of 3x3 blocks.
+                {br}For units it's the same, a mace's size is 1.25 x 1.25 meaning it will take 1.5625 blocks worth of space as payload.
             x: "@x"
             y: "@y"
             dead: "@dead"
@@ -1688,9 +1711,9 @@ controlling_units:
         title: Unit Control
         content: |
             Unit control, controls exactly {b:one} unit in the {code:unit:variable} variable, 
-            it does NOT controls all binded units.
-            {br}It might seem that way because processor loops, everytime it loops {code:ubind:unit} it binds a new unit and controls it, it does this very fast that it looks like its controlling all unit at once. 
-            {br}it also does NOT wait for task completion before running the next {code:unitcontrol:unit} instruction (for example using move and expecting the instructions after that move to only be executed after the unit arrives at the destination),
+            it does NOT control all binded units.
+            {br}It might seem that way because processor loops, everytime it loops {code:ubind:unit} it binds a new unit and controls it, it does this very fast so it looks like it is controlling all units at once. 
+            {br}It also does NOT wait for task completion before running the next {code:unitcontrol:unit} instruction (for example using move and expecting the instructions after that move to only be executed after the unit arrives at the destination),
             Like the visualization you see above, the processor doesn’t care what instruction you put in it, it will just run it regardless, it is not smart, you have to specify it yourself.
         one: one
         unit: "@unit"
@@ -2072,27 +2095,27 @@ advanced:
     writing_in_text_editor:
         title: "Writing in text editor"
         content: |
-            Mlog are essentially plain text, this means you can use any text editor to write mlog, including Notepad
+            Mlog is essentially plain text, this means you can use any text editor to write mlog, including Notepad.
             {br}Here are some things that makes it easier to write in plain text:
-            {br}In these example i will be using Visual Studio Code with “Mindustry Logic” extension
+            {br}In these examples I will be using Visual Studio Code with “Mindustry Logic” extension
             {br}
-            {br}a new VS Code extension for Mlog is available at “{link:mindustry_logic_for_vscode:https://marketplace.visualstudio.com/items?itemName=JeanJPNM.mlogls-vscode}”, made by JeanJPNM
+            {br}A new VS Code extension for Mlog is available at “{link:mindustry_logic_for_vscode:https://marketplace.visualstudio.com/items?itemName=JeanJPNM.mlogls-vscode}”, made by JeanJPNM
             . This extension brings actual support for mlog, like syntax highlighting, intellisense, diagnostic messages, and more, if you’re writing with VSCode I recommend checking this out.
         mindustry_logic_for_vscode: "Mindustry Logic for VSCode"
 
-        title2: "Lables"
-        content2: "Labels are replacement for jumps number, this way you can write freely without needing to worry about jump numbers"
+        title2: "Labels"
+        content2: "Labels are a replacement for jump line number, this way you can write freely without needing to worry about jump line numbers."
         title3: "Comments"
-        content3: "Comments will be removed when importing the code to the game"
+        content3: "Comments will be removed when importing the code to the game."
         title4: "Combining lines"
-        content4: "You can combine lines with “ ; “"
+        content4: "You can combine lines with “ ; ”."
         title5: "Tabs and newlines"
-        content5: "Tabs and newlines will also be removed when importing the code to the game, this is just for better readability"
+        content5: "Tabs and newlines will also be removed when importing the code to the game, this is just for better readability."
         content6: "List of mlog {link:instruction_in_text_form:#text-form-instruction}"
         instruction_in_text_form: "instruction in text form"
     transpiler:
         title: Transpiler
-        content: Transpiler is a program that translate programming language to another programming language
+        content: A transpiler is a program that translates a programming language to another programming language.
 
     mods:
         title: Mods
@@ -2152,11 +2175,11 @@ advanced:
 world_logic:
     title: "World Logic"
     content: |
-        World processor are processor that controls how the world behave, they have every instruction a normal processor have plus world instruction
-        {br}They have unlimited range
-        {br}They can link and control every buildings including enemy’s
-        {br}they can bind and control every units including enemy’s
-        {br}Maximum IPT of a world processor is 500, which can be set using {code:setrate:wp}
+        World processors are processors that control how the world behaves, they have every instruction a normal processor have as well as world instructions.
+        {br}• They have unlimited range
+        {br}• They can link and control every building, including enemy buildings.
+        {br}• They can bind and control every unit, including enemy units.
+        {br}• Maximum IPT of a world processor is 1000, which can be set using {code:setrate:wp}
     setrate: "Set Rate"
     how_to_get_world_processor:
         title: "How to get World Processor"
@@ -2869,10 +2892,7 @@ extras:
     getting_unit_cap:
         title: "Getting unit cap"
         content: |
-            There currently no way of getting the unit cap consistently, there are workarounds however, assuming the default cap isn’t changed you can count how many cores there are in the map and what type it is, if you know both of those you can get the unit cap by summing up all of those core(s) ‘Max Active Unit’
-            Shard has a unit cap of 8, foundation is 16, and nucleus is 24, info of which can be found in the game’s info menu
-            {br}on {link:be_version:#bleeding-edge} however, there is a new sensor property {link:maxunits:#max-units} that returns the unit cap directly, but it is not available in the stable version yet.
-        be_version: Bleeding edge version
+            There is a new sensor property {link:maxunits:#max-units} that returns the unit cap directly.
         maxunits: "{code:maxUnits:field}"
         maxUnits: "@maxUnits"
     v6_unit_control_with_logic:

@@ -378,8 +378,8 @@ glossary:
     variables: 变量
   blreference:
     title: 方块或单位引用
-    content: "每个方块和单位都有一个唯一的引用，因此可以彼此区分开来，\n在内部它们看起来像 {code:messagere_ference} 或 {code:poly_reference}，\n这些在原版中通常无法直接查看，但会出现在 {link:vars_tab:#vars-tab} 中，右侧一列会以关键字“building”标示，不过你无法看到具体的引用编号（即 {code:refnum} 部分）。\n{br}在游戏中，这些引用存储在类似 {link:building_variable:#links} \n或 {link:unit:#unit} 的变量中，\n也可以写入普通变量。\n"
-    messagere_ference: message#98257
+    content: "每个方块和单位都有一个唯一的引用，因此可以彼此区分开来，\n在内部它们看起来像 {code:message_reference} 或 {code:poly_reference}，\n这些在原版中通常无法直接查看，但会出现在 {link:vars_tab:#vars-tab} 中，右侧一列会以关键字“building”标示，不过你无法看到具体的引用编号（即 {code:refnum} 部分）。\n{br}在游戏中，这些引用存储在类似 {link:building_variable:#links} \n或 {link:unit:#unit} 的变量中，\n也可以写入普通变量。\n"
+    message_reference: message#98257
     poly_reference: poly#49178
     vars_tab: vars 变量栏
     refnum: '#982...'
@@ -507,11 +507,11 @@ basic_concept:
       this:
         title: '@this'
         content: |
-          {b:this} 显示该处理器的{link:buil_ref:#building-reference}，
+          {b:this} 显示该处理器的{link:build_ref:#building-reference}，
           例如：任何使用建筑引用的地方都可以用它替换，所以对于当前处理器，
           你可以用 {code:this:variable} 来代替 {code:proc1:variable}
         this: '@this'
-        buil_ref: 建筑引用
+        build_ref: 建筑引用
         proc1: processor1
       unit:
         title: '{link:unit:#unit}'
@@ -845,8 +845,8 @@ instructions:
         content: '{delete:0}'
       emoji:
         title: 表情符号 / 图标
-        content: "虽然与 Mlog 关系不大，但也值得一提。\n{br}\nMindustry 使用了 Unicode 私用区（Private Use Area）中的特定范围，这些字符可以在源代码中找到：\n{link:link_text:https://github.com/Anuken/Mindustry/blob/9eb8492f4ab8daf15685128229489b7229cc1048/core/assets/icons/icons.properties#L4}\n{br}\n具体如下：{br}\n                                               \n                                                \n                                                \n                                                \n                                                \n                                                \n                                                \n                                                \n                                                \n                                                \n                                                \n                                                \n                                                \n                             \n{br}\n这些字符在你眼中可能只显示为方框，但在粘贴到游戏里时实际上是有效字符。\n{br}除此之外，Mindustry 也支持部分公开的 Unicode 字符，但具体包含哪些以及范围尚不明确；尝试粘贴不受支持的字符时将什么都不会显示。\n{br}以下是它们在游戏中的效果：\n{br}{img:image/unicode.png:mwidth75vw}\n"
-        link_text: https://github.com/Anuken/Mindustry/blob/9eb8492f4ab8daf15685128229489b7229cc1048/core/assets/icons/icons.properties#L4
+        content: "虽然与 Mlog 关系不大，但也值得一提。\n{br}\nMindustry 使用了 Unicode 私用区（Private Use Area）中的特定范围，这些字符可以在源代码中找到：\n{link:link_text:https://github.com/Anuken/Mindustry/blob/26b66f9bdbd3a77b32f10f3cb350a9a737d5f012/core/assets/icons/icons.properties}\n{br}\n具体如下：{br}\n                                               \n                                                \n                                                \n                                                \n                                                \n                                                \n                                                \n                                                \n                                                \n                                                \n                                                \n                                                \n                                                \n                             \n{br}\n这些字符在你眼中可能只显示为方框，但在粘贴到游戏里时实际上是有效字符。\n{br}除此之外，Mindustry 也支持部分公开的 Unicode 字符，但具体包含哪些以及范围尚不明确；尝试粘贴不受支持的字符时将什么都不会显示。\n{br}以下是它们在游戏中的效果：\n{br}{img:image/unicode.png:mwidth75vw}\n"
+        link_text: https://github.com/Anuken/Mindustry/blob/26b66f9bdbd3a77b32f10f3cb350a9a737d5f012/core/assets/icons/icons.properties
   printflush:
     title: 打印文本 (Print Flush)
     content: |
@@ -1762,10 +1762,10 @@ world_logic:
   title: 世界逻辑
   content: |
     世界处理器是用于控制世界行为的处理器，它拥有普通处理器的所有指令以及额外的世界指令。
-    {br}它们拥有无限连接范围。
-    {br}它们可以连接并控制所有建筑，包括敌方建筑。
-    {br}它们可以绑定并控制所有单位，包括敌方单位。
-    {br}世界处理器的最大 IPT（每刻指令数）为 500，可通过 {code:setrate:wp} 进行设置。
+    {br}• 它们拥有无限连接范围。
+    {br}• 它们可以连接并控制所有建筑，包括敌方建筑。
+    {br}• 它们可以绑定并控制所有单位，包括敌方单位。
+    {br}• 世界处理器的最大 IPT（每刻指令数）为 500，可通过 {code:setrate:wp} 进行设置。
   setrate: 设置速率 (Set Rate)
   how_to_get_world_processor:
     title: 如何获取世界处理器
