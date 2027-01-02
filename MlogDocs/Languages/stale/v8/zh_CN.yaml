@@ -1,0 +1,19 @@
+version: v8
+language: zh_CN
+source: en.yaml
+stale:
+  - key: foreword.content1
+    status: outdated
+    english: "This documentation was written mostly by me, and translations are community\
+      \ driven contributions. \nIf you have any corrections, additions, or suggestions,\
+      \ please feel free to contact me to discuss them.\nyou can DM me on:\n{br} Discord\
+      \ (Yruei), you can find me on the mindustry discord server {link:discordlink:https://discord.gg/mindustry}.\n\
+      {br} or make an issue {link:linkhere:https://github.com/Yrueii/Yrueii.github.io/issues}\n\
+      {br}\n{br} if you have any question about mlog, whether it is technical help\
+      \ or general question feel free to ask them on\n{br} {link:discordlink:https://discord.gg/mindustry}\
+      \ in the #logic channel.\n{br} there will be plenty of people that can help\
+      \ you.\n{br}\n{br} There are some missing information in this documentation,\
+      \ which are identified by {code:toadd:yel}, \n{br} for people who want to contribute\
+      \ and complete them you can search for it by pressing \n{code:ctrl:key} + {code:f:key},\
+      \ or {code:findinpage:yel} for mobile devices\n"
+removed: []

@@ -1,0 +1,27 @@
+version: v7
+language: zh_CN
+source: en.yaml
+stale:
+  - key: foreword.content1
+    status: outdated
+    english: "This documentation was written mostly by me, and translations are community\
+      \ driven contributions. \nIf you have any corrections, additions, or suggestions,\
+      \ please feel free to contact me to discuss them.\nyou can DM me on:\n{br} Discord\
+      \ (Yruei), you can find me on the mindustry discord server {link:discordlink:https://discord.gg/mindustry}.\n\
+      {br} or make an issue {link:linkhere:https://github.com/Yrueii/Yrueii.github.io/issues}\n\
+      {br}\n{br} if you have any question about mlog, whether it is technical help\
+      \ or general question feel free to ask them on\n{br} {link:discordlink:https://discord.gg/mindustry}\
+      \ in the #logic channel.\n{br} there will be plenty of people that can help\
+      \ you.\n{br}\n{br} There are some missing information in this documentation,\
+      \ which are identified by {code:toadd:yel}, \n{br} for people who want to contribute\
+      \ and complete them you can search for it by pressing \n{code:ctrl:key} + {code:f:key},\
+      \ or {code:findinpage:yel} for mobile devices\n{br}\n{br}{raw:<span style=\"\
+      color: yellow;\">Regarding v8:</span>}\n{br}There's a language button on the\
+      \ top left corner to switch between v7 and v8 documentation, currently by default\
+      \ this page is v7, as v8 is still in progress, but you can still change to v8\
+      \ if you want. \n{br}As v8 just become official recently, it will take some\
+      \ time to fully update the documentation, but I will try to update it as soon\
+      \ as possible. If you want to help with the v8 documentation please don't hesitate\
+      \ to contact me, it can be just a curation of information to a pull request,\
+      \ anything that can make the process faster is appreciated. Thanks in advance!\n"
+removed: []
