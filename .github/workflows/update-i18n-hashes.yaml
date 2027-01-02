@@ -1,0 +1,54 @@
+name: Update i18n hash manifests
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+      - actions
+    paths:
+      - 'MlogDocs/Languages/**/*.yaml'
+
+concurrency:
+  group: update-i18n
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  update-i18n:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          # full history is needed to diff the pushed commit
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install pyyaml
+
+      - name: Stamp changed language files and check translations
+        run: python3 .github/scripts/i18n_hash.py auto
+
+      - name: Commit and push if changed
+        run: |
+          git config --global user.name 'github-actions[bot]'
+          git config --global user.email 'github-actions[bot]@users.noreply.github.com'
+
+          if [[ -n $(git status --porcelain) ]]; then
+            git add .github/scripts/languages MlogDocs/Languages/stale
+            git commit -m "Update i18n hash manifests and staleness reports [automated]"
+            git fetch origin
+            git rebase origin/$GITHUB_REF_NAME
+            git push
+            echo "Changes committed and pushed"
+          else
+            echo "No changes detected"
+          fi

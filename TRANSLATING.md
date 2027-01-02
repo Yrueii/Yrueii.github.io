@@ -24,6 +24,30 @@ These value usually do not need to be translated, but depending on language tran
 If possible please do not modify tokens directly, you can move them if needed,  
 If modifying tokens is necessary please read [Token Format](#token-format) below
 
+## Outdated Translations
+
+When a translation's English text changes, the affected keys become
+**outdated** in the language files that have not been updated yet:
+
+- the site shows the English text for those keys until you update them
+- a key stays outdated even when other keys change, until its own value is
+  updated
+- once you update a key's translation, the translated text shows again
+
+To see which keys are outdated in your language, open
+`MlogDocs/Languages/stale/<version>/<lang>.yaml`, e.g.
+`MlogDocs/Languages/stale/v8/fr.yaml`. Each entry lists the key path, its
+status (`outdated` or `missing`) and the current English text.
+
+To fix them, update those keys in `MlogDocs/Languages/<version>/<lang>.yaml`.
+Keys listed under `removed` no longer exist in `en.yaml`, you can delete them
+from your translation.
+
+This file is generated automatically, do not edit it by hand.
+
+For the technical details see `.github/scripts/i18n_hash.py`.
+
+
 ## Token Format
 When modifying tokens or keys avoid using hyphens; use underscores or camelCase instead.
 
