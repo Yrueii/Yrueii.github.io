@@ -315,16 +315,14 @@ table_of_contents:
 foreword:
   title: 前言
   content1: |
-    这份文档主要由我个人撰写，因此难免存在不够准确或有所遗漏之处。
-    由于英语并非我的母语，若有任何拼写或语法错误，还请多多包涵。
+    这份文档主要由我个人撰写，翻译内容均由社区贡献。
     如果你有任何勘误、补充或建议，随时欢迎联系我一起探讨。
     你可以通过以下方式私信我：
-    {br} Discord（Yruei）
-    {br} Reddit（{link:redditlink:https://www.reddit.com/user/Far_Kale588/}）
+    {br} Discord（Yruei），你可以在 Mindustry 官方 Discord 服务器 {link:discordlink:https://discord.gg/mindustry} 中找到我。
     {br} 或者在 {link:linkhere:https://github.com/Yrueii/Yrueii.github.io/issues} 提交 issue
     {br}
     {br} 如果你对 mlog 有任何疑问，无论是技术求助还是常规问题，都欢迎前往
-    {br} {link:discordlink:https://discord.gg/mindustry} 的 #logic 频道提问（我也经常在那里出没），
+    {br} {link:discordlink:https://discord.gg/mindustry} 的 #logic 频道提问，
     {br} 那里有很多热心人可以帮到你。
     {br}
     {br} 本文档中还有一些尚待补全的内容，均已用 {code:toadd:yel} 标出。
@@ -1712,10 +1710,16 @@ advanced:
     instruction_in_text_form: 文本形式指令
   transpiler:
     title: 转译器
-    content: 转译器是一种将某一种编程语言翻译为另一种编程语言的程序。
+    content: |
+      转译器是一种将某一种编程语言翻译为另一种编程语言的程序。
+      {br}（{hl:disclaimer:yel}）：
+    disclaimer: 免责声明：本人与以下项目并无关联，请自行斟酌使用
   mods:
     title: 模组
-    content: 这些模组几乎不添加新的游戏内容，它们的目的只是增强逻辑功能体验，而不是扩充新的逻辑指令。
+    content: |
+      这些模组几乎不添加新的游戏内容，它们的目的只是增强逻辑功能体验，而不是扩充新的逻辑指令。
+      {br}（{hl:disclaimer:yel}）：
+    disclaimer: 免责声明：本人与以下项目并无关联，使用第三方模组请自行斟酌
     list:
       yr2:
         title: yr2 Logic Debugger
@@ -2744,10 +2748,12 @@ extras:
     title: 聊天机器人并不能保证可靠地写出 Mlog
     content: |
       聊天机器人，此处特指只有搜索网页功能的 Web/App 端 AI。其对 Mlog 的编码能力主要来源于不可靠的世界知识和搜索出来的部分网页。虽然较好的模型可以输出可运行的简单 Mlog，但是复杂的 Mlog 任务目前只有 Agent 可以完成。
-      {br}若考虑使用 Agent 写 Mlog，最好给它 Mindustry 的源码。据此 AI 会自己搭建测试环境。使用已封装的脚手架通常能提升效率，例如 {link:mlogcli:https://github.com/DeterMination-Wind/MlogCli}、{link:mlogdevkit:https://github.com/DeterMination-Wind/MindustryDevKit} 或 {link:mlogskill:https://github.com/nosbhghggg/Mindustry-logic-skill}。
+      {br}若考虑使用 Agent 写 Mlog，最好给它 Mindustry 的源码。据此 AI 会自己搭建测试环境。使用已封装的脚手架通常能提升效率，例如（{hl:disclaimer:yel}）：
+      {br}{link:mlogcli:https://github.com/DeterMination-Wind/MlogCli}、{link:mlogdevkit:https://github.com/DeterMination-Wind/MindustryDevKit} 或 {link:mlogskill:https://github.com/nosbhghggg/Mindustry-logic-skill}。
     mlogcli: MlogCli
     mlogdevkit: Mlog开发工具集
     mlogskill: Mlog Skill
+    disclaimer: 免责声明：本人与以下项目并无关联，请自行斟酌使用
   getting_unit_cap:
     title: 获取单位上限
     content: |
