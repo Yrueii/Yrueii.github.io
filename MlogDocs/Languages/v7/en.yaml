@@ -334,16 +334,14 @@ table_of_contents:
 foreword:
     title: Foreword
     content1: |
-        This documentation was written mostly by me, so there may be inaccuracies or omissions. 
-        As English is not my first language, I apologize for any spelling or grammar errors. 
+        This documentation was written mostly by me, and translations are community driven contributions. 
         If you have any corrections, additions, or suggestions, please feel free to contact me to discuss them.
-        you can DM me on 
-        {br} Discord (Yruei) 
-        {br} Reddit ({link:redditlink:https://www.reddit.com/user/Far_Kale588/}) 
+        you can DM me on:
+        {br} Discord (Yruei), you can find me on the mindustry discord server {link:discordlink:https://discord.gg/mindustry}.
         {br} or make an issue {link:linkhere:https://github.com/Yrueii/Yrueii.github.io/issues}
         {br}
         {br} if you have any question about mlog, whether it is technical help or general question feel free to ask them on
-        {br} {link:discordlink:https://discord.gg/mindustry} in the #logic channel (I'm also here regularly)
+        {br} {link:discordlink:https://discord.gg/mindustry} in the #logic channel.
         {br} there will be plenty of people that can help you.
         {br}
         {br} There are some missing information in this documentation, which are identified by {code:toadd:yel}, 
