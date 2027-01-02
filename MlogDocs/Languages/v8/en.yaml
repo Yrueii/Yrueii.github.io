@@ -2095,11 +2095,17 @@ advanced:
         instruction_in_text_form: "instruction in text form"
     transpiler:
         title: Transpiler
-        content: Transpiler is a program that translate programming language to another programming language
+        content: | 
+            Transpiler is a program that translate programming language to another programming language
+            {br}({hl:disclaimer:yel}):
+        disclaimer: "Disclaimer: I'm not associated with these projects, so use with discretion"
 
     mods:
         title: Mods
-        content: these mods add little to none new content, their purpose is to enhance logic, not add to them
+        content: |
+            these mods add little to none new content, their purpose is to enhance logic, not add to them
+            {br}({hl:disclaimer:yel}):
+        disclaimer: "Disclaimer: I'm not associated with these projects, so use external mods with discretion"
         list:
             yr2:
                 title: yr2 Logic Debugger
@@ -2885,10 +2891,13 @@ extras:
         title: "AI chatbots cannot reliably write Mlog"
         content: |
             "Chatbots" here specifically refers to web or app-based AI assistants that only have web search capabilities. Their Mlog coding ability mainly relies on unreliable world knowledge and fragments from web search results. While stronger models can produce working simple Mlog, complex Mlog tasks can currently only be completed by coding agents.
-            {br}If you plan to use an AI agent to write Mlog, it is best to provide it with the Mindustry source code so it can set up its own test environment. Using pre-packaged tooling and scaffolds usually improves efficiency, such as {link:mlogcli:https://github.com/DeterMination-Wind/MlogCli}, {link:mlogdevkit:https://github.com/DeterMination-Wind/MindustryDevKit}, or {link:mlogskill:https://github.com/nosbhghggg/Mindustry-logic-skill}.
+            {br}If you plan to use an AI agent to write Mlog, it is best to provide it with the Mindustry source code so it can set up its own test environment. Using pre-packaged tooling and scaffolds usually improves efficiency, 
+            to name a few ({hl:disclaimer:yel}):
+            {br}{link:mlogcli:https://github.com/DeterMination-Wind/MlogCli}, {link:mlogdevkit:https://github.com/DeterMination-Wind/MindustryDevKit}, or {link:mlogskill:https://github.com/nosbhghggg/Mindustry-logic-skill}.
         mlogcli: MlogCli
         mlogdevkit: MindustryDevKit
         mlogskill: Mlog Skill
+        disclaimer: "Disclaimer: I'm not associated with these projects, so use with discretion"
     getting_unit_cap:
         title: "Getting unit cap"
         content: |
