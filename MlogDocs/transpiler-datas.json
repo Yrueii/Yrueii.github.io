@@ -1,4 +1,4 @@
-{"date_updated": "2026-12-28 04:45:33", "repos": [
+{"date_updated": "2027-01-02 04:49:57", "repos": [
 {
   "html_url": "https://github.com/cardillan/mindcode",
   "short_name": "Mindcode",
@@ -13,8 +13,8 @@
   "short_name": "Pyndustric",
   "description": "A Python compiler for Mindustry's logic processors assembly language",
   "owner": "Lonami",
-  "updated_at": "2026-10-18T04:41:00Z",
-  "stargazers_count": 60
+  "updated_at": "2027-01-01T07:49:54Z",
+  "stargazers_count": 59
 }
 ,
 {
